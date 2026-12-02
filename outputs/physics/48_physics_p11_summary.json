@@ -1,0 +1,109 @@
+{
+  "experiment": "P1.1: 2D Gray-Scott Reaction-Diffusion Discovery & Sparse Acceleration",
+  "regimes": [
+    {
+      "regime_name": "Steady Solitons",
+      "F": 0.03,
+      "k": 0.062,
+      "mean_wound": 0.00079,
+      "wound_gini": 0.5059,
+      "s1_rmse": 0.00146,
+      "hybrid_rmse": 0.0011,
+      "brake_rate": 0.0118,
+      "sparse_s2_savings": 0.9882,
+      "predicted_regime_class": "STEADY EQUILIBRIUM",
+      "scale_r2": {
+        "1": 0.9721,
+        "2": 0.9725,
+        "4": 0.9738,
+        "8": 0.9742,
+        "16": 0.9608
+      },
+      "scale_persistence": {
+        "1": 0.9982,
+        "2": 0.9982,
+        "4": 0.9983,
+        "8": 0.9981,
+        "16": 0.9911
+      }
+    },
+    {
+      "regime_name": "Mitosis (Dividing)",
+      "F": 0.0367,
+      "k": 0.0649,
+      "mean_wound": 0.001,
+      "wound_gini": 0.6383,
+      "s1_rmse": 0.00217,
+      "hybrid_rmse": 0.00139,
+      "brake_rate": 0.0294,
+      "sparse_s2_savings": 0.9706,
+      "predicted_regime_class": "STEADY EQUILIBRIUM",
+      "scale_r2": {
+        "1": 0.9825,
+        "2": 0.983,
+        "4": 0.9843,
+        "8": 0.9859,
+        "16": 0.9857
+      },
+      "scale_persistence": {
+        "1": 0.9965,
+        "2": 0.9966,
+        "4": 0.9969,
+        "8": 0.9972,
+        "16": 0.9979
+      }
+    },
+    {
+      "regime_name": "Coral Labyrinth",
+      "F": 0.0545,
+      "k": 0.062,
+      "mean_wound": 0.00075,
+      "wound_gini": 0.5223,
+      "s1_rmse": 0.00157,
+      "hybrid_rmse": 0.00113,
+      "brake_rate": 0.0073,
+      "sparse_s2_savings": 0.9927,
+      "predicted_regime_class": "STEADY EQUILIBRIUM",
+      "scale_r2": {
+        "1": 0.9831,
+        "2": 0.9834,
+        "4": 0.9841,
+        "8": 0.9852,
+        "16": 0.9792
+      },
+      "scale_persistence": {
+        "1": 0.9992,
+        "2": 0.9992,
+        "4": 0.9992,
+        "8": 0.9988,
+        "16": 0.9974
+      }
+    },
+    {
+      "regime_name": "Turbulent Waves",
+      "F": 0.018,
+      "k": 0.051,
+      "mean_wound": 0.01451,
+      "wound_gini": 0.5752,
+      "s1_rmse": 0.0246,
+      "hybrid_rmse": 0.00379,
+      "brake_rate": 0.7644,
+      "sparse_s2_savings": 0.2356,
+      "predicted_regime_class": "TURBULENT WAVES / CHAOS",
+      "scale_r2": {
+        "1": 0.5564,
+        "2": 0.5671,
+        "4": 0.6005,
+        "8": 0.665,
+        "16": 0.7042
+      },
+      "scale_persistence": {
+        "1": 0.7902,
+        "2": 0.7952,
+        "4": 0.8111,
+        "8": 0.8414,
+        "16": 0.8601
+      }
+    }
+  ]
+}

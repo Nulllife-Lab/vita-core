@@ -1,0 +1,52 @@
+[package]
+name = "vita_ruliology_wgpu"
+version = "0.1.0"
+edition = "2024"
+authors = ["Francis Renzaho <frank@nulllife.dev>"]
+license = "AGPL-3.0-only"
+repository = "https://github.com/Nulllife-Lab/vita-core"
+description = "VITA Level-2 to Level-4: Native Rust + wgpu (Vulkan) 2D/3D Ruliology & Trillion-Scale 3+1D Discrete Spacetime Engine"
+
+[[bin]]
+name = "vita_ruliology_wgpu"
+path = "src/main.rs"
+
+[[bin]]
+name = "vita_ruliology_3d_evo"
+path = "src/bin/vita_ruliology_3d_evo.rs"
+
+[[bin]]
+name = "vita_hypergraph_screener"
+path = "src/bin/vita_hypergraph_screener.rs"
+
+[[bin]]
+name = "vita_continuum_gravity"
+path = "src/bin/vita_continuum_gravity.rs"
+
+[[bin]]
+name = "vita_spacetime_1m"
+path = "src/bin/vita_spacetime_1m.rs"
+
+[[bin]]
+name = "vita_spacetime_1t_evo"
+path = "src/bin/vita_spacetime_1t_evo.rs"
+
+[[bin]]
+name = "vita_known_physics_lab"
+path = "src/bin/vita_known_physics_lab.rs"
+
+[[bin]]
+name = "vita_spacetime_ds3_evo"
+path = "src/bin/vita_spacetime_ds3_evo.rs"
+
+[dependencies]
+wgpu = "24"
+pollster = "0.4"
+bytemuck = { version = "1.21", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

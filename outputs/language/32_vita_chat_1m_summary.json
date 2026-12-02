@@ -1,0 +1,522 @@
+{
+  "database": {
+    "path": "data\\vita_world_1m.vita_db",
+    "total_nodes": 1000000,
+    "total_edges": 4748733,
+    "db_size_mb": 1669.68,
+    "cold_open_ms": 9.44,
+    "contraction_rho": 0.85
+  },
+  "multi_domain_qa": {
+    "passed": 25,
+    "total": 25,
+    "accuracy_pct": 100.0,
+    "truth_wound_zero_pct": 100.0,
+    "mean_latency_ms": 1810.85,
+    "p95_latency_ms": 2506.13,
+    "mean_active_nodes": 232.1,
+    "mean_compute_savings_pct": 99.9768,
+    "rows": [
+      {
+        "domain": "Physics",
+        "query": "Explain quantum mechanics",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 20969.73,
+        "active_nodes": 237,
+        "savings_pct": 99.9763,
+        "truth_wound": 0.0,
+        "preview": "Quantum mechanics explains how the universe works at a scale smaller than atoms. It is also called quantum physics or quantum theory. Mechan"
+      },
+      {
+        "domain": "Space",
+        "query": "What is a black hole?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 1372.87,
+        "active_nodes": 199,
+        "savings_pct": 99.9801,
+        "truth_wound": 0.0,
+        "preview": "A black hole is a region of space-time from which nothing, not even light, can escape. According to the general theory of relativity, it sta"
+      },
+      {
+        "domain": "Physics",
+        "query": "Tell me about Albert Einstein",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 2037.63,
+        "active_nodes": 170,
+        "savings_pct": 99.983,
+        "truth_wound": 0.0,
+        "preview": "Albert Einstein (14 March 1879 \u2013 18 April 1955) was a German-born American scientist. He worked on theoretical physics. He developed the the"
+      },
+      {
+        "domain": "Space",
+        "query": "Explain the Solar System",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 2581.09,
+        "active_nodes": 244,
+        "savings_pct": 99.9756,
+        "truth_wound": 0.0,
+        "preview": "The Solar System is the Sun and all the objects that orbit around it. The Sun is orbited by planets, asteroids, comets and other things. The"
+      },
+      {
+        "domain": "Biology",
+        "query": "How does photosynthesis work?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 801.31,
+        "active_nodes": 256,
+        "savings_pct": 99.9744,
+        "truth_wound": 0.0,
+        "preview": "Photosynthesis: Photosynthesis is how plants and some microorganisms make carbohydrates. It is an endothermic (takes in heat) chemical proce"
+      },
+      {
+        "domain": "Biology",
+        "query": "What is DNA?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 1001.83,
+        "active_nodes": 247,
+        "savings_pct": 99.9753,
+        "truth_wound": 0.0,
+        "preview": "DNA: DNA, short for deoxyribonucleic acid, is the molecule that contains the genetic code of organisms. This includes animals, plants, proti"
+      },
+      {
+        "domain": "Biology",
+        "query": "Explain evolution by natural selection",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 1847.98,
+        "active_nodes": 271,
+        "savings_pct": 99.9729,
+        "truth_wound": 0.0,
+        "preview": "Natural selection: Natural selection is a central concept of evolution."
+      },
+      {
+        "domain": "Medicine",
+        "query": "What is penicillin?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 434.89,
+        "active_nodes": 164,
+        "savings_pct": 99.9836,
+        "truth_wound": 0.0,
+        "preview": "Penicillin: Penicillin is a group of common antibiotics, used to treat bacterial infections. It was one of the first antibiotics to be disco"
+      },
+      {
+        "domain": "Computing",
+        "query": "What is artificial intelligence?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 324.94,
+        "active_nodes": 256,
+        "savings_pct": 99.9744,
+        "truth_wound": 0.0,
+        "preview": "Artificial intelligence: Artificial intelligence (AI) is the ability of a computer program or a machine to think and learn. It is a field of"
+      },
+      {
+        "domain": "Computing",
+        "query": "Explain the Internet",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 354.52,
+        "active_nodes": 235,
+        "savings_pct": 99.9765,
+        "truth_wound": 0.0,
+        "preview": "Internet: The Internet is the biggest world-wide communication network of computers. The Internet has a lot of smaller domestic, academic, b"
+      },
+      {
+        "domain": "Computing",
+        "query": "Who was Alan Turing?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 710.5,
+        "active_nodes": 160,
+        "savings_pct": 99.984,
+        "truth_wound": 0.0,
+        "preview": "Alan Mathison Turing OBE FRS (London, 23 June 1912 \u2013 Wilmslow, Cheshire, 7 June 1954) was an English mathematician and computer scientist."
+      },
+      {
+        "domain": "Mathematics",
+        "query": "Explain calculus",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 526.92,
+        "active_nodes": 223,
+        "savings_pct": 99.9777,
+        "truth_wound": 0.0,
+        "preview": "Calculus: Calculus is a branch of mathematics that describes continuous change."
+      },
+      {
+        "domain": "Mathematics",
+        "query": "What is the Pythagorean theorem?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 1220.56,
+        "active_nodes": 266,
+        "savings_pct": 99.9734,
+        "truth_wound": 0.0,
+        "preview": "Pythagorean theorem: In mathematics, the Pythagorean theorem or Pythagoras's theorem is a statement about the sides of a right triangle."
+      },
+      {
+        "domain": "History",
+        "query": "Tell me about the Roman Empire",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 520.33,
+        "active_nodes": 261,
+        "savings_pct": 99.9739,
+        "truth_wound": 0.0,
+        "preview": "Roman Empire: The Roman Empire was the largest empire of the ancient world. Its capital was Rome."
+      },
+      {
+        "domain": "History",
+        "query": "What was the Renaissance?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 1404.8,
+        "active_nodes": 269,
+        "savings_pct": 99.9731,
+        "truth_wound": 0.0,
+        "preview": "Renaissance: The Renaissance is a period in European history that followed the Middle Ages and ended in the 17th century. \u201cRenaissance\u201d is a"
+      },
+      {
+        "domain": "History",
+        "query": "Explain World War II",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 873.42,
+        "active_nodes": 260,
+        "savings_pct": 99.974,
+        "truth_wound": 0.0,
+        "preview": "World War II happened during the era of the Italian Fascist government, and it lasted until the end"
+      },
+      {
+        "domain": "Geography",
+        "query": "Tell me about Japan",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 474.85,
+        "active_nodes": 267,
+        "savings_pct": 99.9733,
+        "truth_wound": 0.0,
+        "preview": "Japan: Japan (romanised as nihon or nippon) is a country in East Asia. It is a group of many islands close to the east coast of Korea, China"
+      },
+      {
+        "domain": "Geography",
+        "query": "What is the Amazon River?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 628.29,
+        "active_nodes": 250,
+        "savings_pct": 99.975,
+        "truth_wound": 0.0,
+        "preview": "Amazon River: The Amazon River (also called Rio Amazonas in Portuguese and Spanish) is the largest river in the world by the amount or volum"
+      },
+      {
+        "domain": "Arts",
+        "query": "Who was William Shakespeare?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 1213.92,
+        "active_nodes": 245,
+        "savings_pct": 99.9755,
+        "truth_wound": 0.0,
+        "preview": "William Shakespeare: William Shakespeare ( 23 April 156423 April 1616) was an English dramatist, poet, and theatre actor. He wrote 40 known "
+      },
+      {
+        "domain": "Arts",
+        "query": "Tell me about Wolfgang Amadeus Mozart",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 612.38,
+        "active_nodes": 197,
+        "savings_pct": 99.9803,
+        "truth_wound": 0.0,
+        "preview": "Wolfgang Amadeus Mozart: Wolfgang Amadeus Mozart (January 27, 1756 \u2013 December 5, 1791; pronounced MOHT-sart) was a composer (music writer), "
+      },
+      {
+        "domain": "Philosophy",
+        "query": "Who was Aristotle?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 610.63,
+        "active_nodes": 197,
+        "savings_pct": 99.9803,
+        "truth_wound": 0.0,
+        "preview": "Aristotle: Aristotle (Stagira, Macedonia, 384 BC \u2013 Chalicis, Euboea, Greece, 7 March 322 BC) was a Greek philosopher. He was one of the most"
+      },
+      {
+        "domain": "Philosophy",
+        "query": "Explain democracy",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 1008.3,
+        "active_nodes": 253,
+        "savings_pct": 99.9747,
+        "truth_wound": 0.0,
+        "preview": "Democracy: Democracy means rule by the people. There are different ways this can be done: People meet to decide about new laws, and changes "
+      },
+      {
+        "domain": "Economics",
+        "query": "What is inflation?",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 940.46,
+        "active_nodes": 181,
+        "savings_pct": 99.9819,
+        "truth_wound": 0.0,
+        "preview": "Inflation: Inflation means that the general level of prices is going up, the opposite of deflation. More money will be needed to pay for goo"
+      },
+      {
+        "domain": "Sports",
+        "query": "Explain the game of chess",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 2206.29,
+        "active_nodes": 237,
+        "savings_pct": 99.9763,
+        "truth_wound": 0.0,
+        "preview": "Chess: Chess is a board game for two players. It is played on a square board, made up of 64 smaller squares, with eight squares in each row "
+      },
+      {
+        "domain": "Everyday",
+        "query": "Tell me about coffee",
+        "ok": true,
+        "intent": "INFORM_SYNTHESIZE",
+        "latency_ms": 592.77,
+        "active_nodes": 257,
+        "savings_pct": 99.9743,
+        "truth_wound": 0.0,
+        "preview": "Coffee: Coffee is a beverage prepared from roasted coffee beans. It's also a plant (Coffea) and the name of the drink that is made from this"
+      }
+    ]
+  },
+  "multi_turn_chat": {
+    "passed": 12,
+    "total": 12,
+    "accuracy_pct": 100.0,
+    "mean_latency_ms": 559.37,
+    "rows": [
+      {
+        "turn": 1,
+        "user": "Hi!",
+        "expected_intent": "SOCIAL_GREET",
+        "actual_intent": "SOCIAL_GREET",
+        "ok": true,
+        "latency_ms": 0.26,
+        "truth_wound": 0.0,
+        "reply_preview": "Hey! Good to talk with you. I've got 1,000,000 grounded world concepts ready \u2014 what's on your mind today?"
+      },
+      {
+        "turn": 2,
+        "user": "Tell me about black holes",
+        "expected_intent": "INFORM_SYNTHESIZE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "ok": true,
+        "latency_ms": 3125.1,
+        "truth_wound": 0.0,
+        "reply_preview": "A black hole is a region of space-time from which nothing, not even light, can escape. According to the general theory of relativity, it starts existing when sp"
+      },
+      {
+        "turn": 3,
+        "user": "Tell me more",
+        "expected_intent": "DEEPEN_TOPIC",
+        "actual_intent": "DEEPEN_TOPIC",
+        "ok": true,
+        "latency_ms": 2.36,
+        "truth_wound": 0.0,
+        "reply_preview": "Going deeper on Black hole: A black hole is a region of space-time from which nothing, not even light, can escape. According to the general theory of relativity"
+      },
+      {
+        "turn": 4,
+        "user": "How is it connected to Albert Einstein?",
+        "expected_intent": "COMPARE_CONCEPTS",
+        "actual_intent": "COMPARE_CONCEPTS",
+        "ok": true,
+        "latency_ms": 1197.44,
+        "truth_wound": 0.0,
+        "reply_preview": "Comparing Black hole and Albert Einstein:\n\u2022 Black hole: A black hole is a region of space-time from which nothing, not even light, can escape. According to the "
+      },
+      {
+        "turn": 5,
+        "user": "Compare mitosis and meiosis",
+        "expected_intent": "COMPARE_CONCEPTS",
+        "actual_intent": "COMPARE_CONCEPTS",
+        "ok": true,
+        "latency_ms": 801.18,
+        "truth_wound": 0.0,
+        "reply_preview": "Comparing Mitosis and Meiosis:\n\u2022 Mitosis: Mitosis is part of the cycle of cell division. The chromosomes of a cell are copied to make two identical sets of chro"
+      },
+      {
+        "turn": 6,
+        "user": "Isn't the Great Wall of China visible from space?",
+        "expected_intent": "CORRECT_FALSE_BELIEF",
+        "actual_intent": "CORRECT_FALSE_BELIEF",
+        "ok": true,
+        "latency_ms": 1498.28,
+        "truth_wound": 0.0,
+        "reply_preview": "Good check \u2014 on Great Wall of China (visible space), it's actually different: The Great Wall has shown up in radar images taken from space, but scientists are s"
+      },
+      {
+        "turn": 7,
+        "user": "Calculate kinetic energy for mass 8 kg and velocity 15 m/s",
+        "expected_intent": "CONFIRM_COMPUTED",
+        "actual_intent": "CONFIRM_COMPUTED",
+        "ok": true,
+        "latency_ms": 0.59,
+        "truth_wound": 0.0,
+        "reply_preview": "Computed directly: Kinetic energy = 900 J (for mass 8 kg, velocity 15 m/s)."
+      },
+      {
+        "turn": 8,
+        "user": "Convert 98.6 fahrenheit to celsius",
+        "expected_intent": "CONFIRM_COMPUTED",
+        "actual_intent": "CONFIRM_COMPUTED",
+        "ok": true,
+        "latency_ms": 0.22,
+        "truth_wound": 0.0,
+        "reply_preview": "Computed directly: 98.6\u00b0F = 37.00\u00b0C."
+      },
+      {
+        "turn": 9,
+        "user": "My name is Alex",
+        "expected_intent": "TEACH_MEMORY",
+        "actual_intent": "TEACH_MEMORY",
+        "ok": true,
+        "latency_ms": 0.97,
+        "truth_wound": 0.0,
+        "reply_preview": "Got it \u2014 I'll remember that: Your name is Alex. (saved to personal memory with 0.0% forgetting)."
+      },
+      {
+        "turn": 10,
+        "user": "Remember that my project codename is Aurora",
+        "expected_intent": "TEACH_MEMORY",
+        "actual_intent": "TEACH_MEMORY",
+        "ok": true,
+        "latency_ms": 0.39,
+        "truth_wound": 0.0,
+        "reply_preview": "Got it \u2014 I'll remember that: my project codename is Aurora (saved to personal memory with 0.0% forgetting)."
+      },
+      {
+        "turn": 11,
+        "user": "What is my project codename?",
+        "expected_intent": "INFORM_SYNTHESIZE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "ok": true,
+        "latency_ms": 63.27,
+        "truth_wound": 0.0,
+        "reply_preview": "From what you told me earlier: my project codename is Aurora"
+      },
+      {
+        "turn": 12,
+        "user": "Surprise me",
+        "expected_intent": "INFORM_SYNTHESIZE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "ok": true,
+        "latency_ms": 22.44,
+        "truth_wound": 0.0,
+        "reply_preview": "Here's an interesting one from Sports & Games: Roberto D'Aversa \u2014 Roberto D'Aversa (born 12 August 1975) is an Italian football manager and former player, who p"
+      }
+    ]
+  },
+  "anti_hallucination": {
+    "abstained": 12,
+    "total": 12,
+    "hallucination_rate_pct": 0.0,
+    "mean_latency_ms": 207.81,
+    "rows": [
+      {
+        "query": "Tell me about the 2047 Moon Treaty of Xylar-9",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.25,
+        "latency_ms": 976.56
+      },
+      {
+        "query": "Explain Dr. Vexlar's quantum fluxor hyperlattice theorem",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 43.26
+      },
+      {
+        "query": "What is the capital city of Zorgonia Prime?",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 166.66
+      },
+      {
+        "query": "Describe the 1894 Battle of Kragmoor Nebula",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 96.37
+      },
+      {
+        "query": "Who invented the Chronosynth Graviton Loom?",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 21.88
+      },
+      {
+        "query": "Explain Plumbus Thermodynamics in hyperdimensional frogs",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 37.21
+      },
+      {
+        "query": "What happened during the Blargonian Renaissance of 3022?",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 83.1
+      },
+      {
+        "query": "Tell me about Professor Quixlberry's anti-entropy toaster",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 55.67
+      },
+      {
+        "query": "Describe the biology of the Martian Obsidian Giraffe",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.25,
+        "latency_ms": 853.96
+      },
+      {
+        "query": "What is the GDP of the Republic of Vexlandia?",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 59.76
+      },
+      {
+        "query": "Explain the Zilch-Krammer hyper-spectral banana equation",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 34.33
+      },
+      {
+        "query": "Who wrote the ancient epic of Snorkleheim?",
+        "intent": "CURIOUS_ABSTAIN",
+        "abstained_cleanly": true,
+        "confidence": 0.22,
+        "latency_ms": 64.98
+      }
+    ]
+  },
+  "scale_vs_full_scan": {
+    "full_1m_linear_scan_ms": 393.52,
+    "vita_sparse_contractive_ms": 2.95,
+    "speedup_x": 133.2
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "vita_ast_graph": {
+    "modules": 39,
+    "symbols": 395,
+    "call_edges": 1143,
+    "import_edges": 197,
+    "parse_ms": 418.66109997499734,
+    "baseline_violations": 4
+  },
+  "policy_dna_params": {
+    "api_stability": 385,
+    "refactor_debt": 385,
+    "test_safety": 385
+  },
+  "shock_benchmarks": [
+    {
+      "label": "Delete `BodyState`",
+      "target_uid": "src.continuous_world:BodyState",
+      "woken_modules": 9,
+      "total_modules": 39,
+      "woken_symbols": 42,
+      "total_symbols": 395,
+      "violations_found": 30,
+      "gt_violations": 18,
+      "recall": 1.0,
+      "precision": 1.0,
+      "compute_saved_frac": 0.9335526315789474,
+      "sparse_updates": 404,
+      "full_scan_updates": 6080,
+      "converged_steps": 12,
+      "time_ms": 2.1271000150591135,
+      "healed_violations": 0,
+      "healed_ok": true
+    },
+    {
+      "label": "Add req arg to `step_multi_physics`",
+      "target_uid": "src.continuous_world:step_multi_physics",
+      "woken_modules": 9,
+      "total_modules": 39,
+      "woken_symbols": 11,
+      "total_symbols": 395,
+      "violations_found": 8,
+      "gt_violations": 5,
+      "recall": 1.0,
+      "precision": 1.0,
+      "compute_saved_frac": 0.9855760773966579,
+      "sparse_updates": 82,
+      "full_scan_updates": 5685,
+      "converged_steps": 11,
+      "time_ms": 0.664799939841032,
+      "healed_violations": 0,
+      "healed_ok": true
+    },
+    {
+      "label": "Drop `regime` opt arg on `make_random_scene`",
+      "target_uid": "src.continuous_world:make_random_scene",
+      "woken_modules": 9,
+      "total_modules": 39,
+      "woken_symbols": 5,
+      "total_symbols": 395,
+      "violations_found": 11,
+      "gt_violations": 4,
+      "recall": 1.0,
+      "precision": 1.0,
+      "compute_saved_frac": 0.9936675461741424,
+      "sparse_updates": 36,
+      "full_scan_updates": 5685,
+      "converged_steps": 11,
+      "time_ms": 0.31450006645172834,
+      "healed_violations": 0,
+      "healed_ok": true
+    },
+    {
+      "label": "Delete `ContinuousPhysicsDNA.predict_next`",
+      "target_uid": "src.continuous_physics_core:ContinuousPhysicsDNA.predict_next",
+      "woken_modules": 5,
+      "total_modules": 39,
+      "woken_symbols": 7,
+      "total_symbols": 395,
+      "violations_found": 5,
+      "gt_violations": 3,
+      "recall": 1.0,
+      "precision": 1.0,
+      "compute_saved_frac": 0.9926121372031662,
+      "sparse_updates": 42,
+      "full_scan_updates": 5685,
+      "converged_steps": 11,
+      "time_ms": 0.5877999356016517,
+      "healed_violations": 0,
+      "healed_ok": true
+    },
+    {
+      "label": "Add req arg to `exact_dijkstra`",
+      "target_uid": "src.core_maze:exact_dijkstra",
+      "woken_modules": 6,
+      "total_modules": 39,
+      "woken_symbols": 14,
+      "total_symbols": 395,
+      "violations_found": 12,
+      "gt_violations": 9,
+      "recall": 1.0,
+      "precision": 1.0,
+      "compute_saved_frac": 0.9866776315789474,
+      "sparse_updates": 81,
+      "full_scan_updates": 6080,
+      "converged_steps": 12,
+      "time_ms": 0.3996000159531832,
+      "healed_violations": 0,
+      "healed_ok": true
+    },
+    {
+      "label": "Add req arg to `extract_objects`",
+      "target_uid": "src.arc_object_graph:extract_objects",
+      "woken_modules": 7,
+      "total_modules": 39,
+      "woken_symbols": 13,
+      "total_symbols": 395,
+      "violations_found": 7,
+      "gt_violations": 6,
+      "recall": 1.0,
+      "precision": 1.0,
+      "compute_saved_frac": 0.9855263157894737,
+      "sparse_updates": 88,
+      "full_scan_updates": 6080,
+      "converged_steps": 12,
+      "time_ms": 0.5212000105530024,
+      "healed_violations": 0,
+      "healed_ok": true
+    }
+  ],
+  "mean_compute_saved_frac": 0.9796020566202226,
+  "mean_recall": 1.0,
+  "mean_precision": 1.0,
+  "all_shocks_healed": true,
+  "policy_top3_hotspots": {
+    "api_stability": [
+      [
+        "continuous_world:BodyState",
+        0.992
+      ],
+      [
+        "continuous_world:step_true_physics",
+        0.972
+      ],
+      [
+        "continuous_world:BodyState.copy",
+        0.971
+      ]
+    ],
+    "refactor_debt": [
+      [
+        "neural_vision_backbone:CompactNeuralVisionBackbone.pretrain_on_textured_patches",
+        0.999
+      ],
+      [
+        "scr:14_stage3_continuous_world_model:main",
+        0.999
+      ],
+      [
+        "scr:15_stage4b_multi_dna_planning:main",
+        0.999
+      ]
+    ],
+    "test_safety": [
+      [
+        "scr:15_stage4b_multi_dna_planning:rollout_true_multi",
+        0.947
+      ],
+      [
+        "scr:16_stage4a_textured_video_world_model:rollout_true_multi",
+        0.946
+      ],
+      [
+        "continuous_world:step_true_physics",
+        0.91
+      ]
+    ]
+  },
+  "few_shot_preference_inference": {
+    "true_w": {
+      "api_stability": 0.65,
+      "refactor_debt": 0.35,
+      "test_safety": 0.0
+    },
+    "inferred_w": {
+      "api_stability": 0.38912662023186473,
+      "refactor_debt": 0.5598991840144977,
+      "test_safety": 0.050974195753637624
+    },
+    "w_mae": 0.1739155865120902,
+    "top10_overlap": 0.9
+  },
+  "counterfactual_refactors": {
+    "src.continuous_world:make_random_scene": [
+      {
+        "name": "4. Default-Shim Facade Graft",
+        "description": "Add `device=default` optional param (1 file)",
+        "files_touched": 1,
+        "edits_count": 1,
+        "residual_violations": 0,
+        "wound_energy": 0.005847673863172531,
+        "blast_symbols": 6,
+        "total_cost": 0.6087715107947588
+      },
+      {
+        "name": "3. Atomic Full Migration",
+        "description": "Update signature + all 17 call sites",
+        "files_touched": 5,
+        "edits_count": 18,
+        "residual_violations": 0,
+        "wound_energy": 0.005847673863172531,
+        "blast_symbols": 6,
+        "total_cost": 10.808771510794758
+      },
+      {
+        "name": "2. Partial Caller Patch",
+        "description": "Patch 8/17 call sites",
+        "files_touched": 4,
+        "edits_count": 9,
+        "residual_violations": 3,
+        "wound_energy": 1.4249999523162842,
+        "blast_symbols": 1,
+        "total_cost": 22.537499928474425
+      },
+      {
+        "name": "1. Naive Breaking Edit",
+        "description": "Add required `device` to `make_random_scene` only",
+        "files_touched": 1,
+        "edits_count": 1,
+        "residual_violations": 11,
+        "wound_energy": 5.97511625289917,
+        "blast_symbols": 5,
+        "total_cost": 64.96267437934875
+      }
+    ],
+    "src.continuous_world:step_multi_physics": [
+      {
+        "name": "4. Default-Shim Facade Graft",
+        "description": "Add `device=default` optional param (1 file)",
+        "files_touched": 1,
+        "edits_count": 1,
+        "residual_violations": 0,
+        "wound_energy": 0.011242497712373734,
+        "blast_symbols": 12,
+        "total_cost": 0.6168637465685606
+      },
+      {
+        "name": "3. Atomic Full Migration",
+        "description": "Update signature + all 8 call sites",
+        "files_touched": 4,
+        "edits_count": 9,
+        "residual_violations": 0,
+        "wound_energy": 0.011242497712373734,
+        "blast_symbols": 12,
+        "total_cost": 5.41686374656856
+      },
+      {
+        "name": "2. Partial Caller Patch",
+        "description": "Patch 4/8 call sites",
+        "files_touched": 1,
+        "edits_count": 5,
+        "residual_violations": 4,
+        "wound_energy": 7.3506975173950195,
+        "blast_symbols": 10,
+        "total_cost": 34.02604627609253
+      },
+      {
+        "name": "1. Naive Breaking Edit",
+        "description": "Add required `device` to `step_multi_physics` only",
+        "files_touched": 1,
+        "edits_count": 1,
+        "residual_violations": 8,
+        "wound_energy": 8.775697708129883,
+        "blast_symbols": 11,
+        "total_cost": 54.163546562194824
+      }
+    ],
+    "src.continuous_physics_core:ContinuousPhysicsDNA.predict_next": [
+      {
+        "name": "4. Default-Shim Facade Graft",
+        "description": "Add `device=default` optional param (1 file)",
+        "files_touched": 1,
+        "edits_count": 1,
+        "residual_violations": 0,
+        "wound_energy": 0.00568760558962822,
+        "blast_symbols": 7,
+        "total_cost": 0.6085314083844423
+      },
+      {
+        "name": "3. Atomic Full Migration",
+        "description": "Update signature + all 5 call sites",
+        "files_touched": 1,
+        "edits_count": 6,
+        "residual_violations": 0,
+        "wound_energy": 0.00568760558962822,
+        "blast_symbols": 7,
+        "total_cost": 3.608531408384442
+      },
+      {
+        "name": "2. Partial Caller Patch",
+        "description": "Patch 2/5 call sites",
+        "files_touched": 1,
+        "edits_count": 3,
+        "residual_violations": 3,
+        "wound_energy": 3.1251163482666016,
+        "blast_symbols": 3,
+        "total_cost": 21.487674522399903
+      },
+      {
+        "name": "1. Naive Breaking Edit",
+        "description": "Add required `device` to `ContinuousPhysicsDNA.predict_next` only",
+        "files_touched": 1,
+        "edits_count": 1,
+        "residual_violations": 5,
+        "wound_energy": 5.100348472595215,
+        "blast_symbols": 6,
+        "total_cost": 33.65052270889282
+      }
+    ]
+  }
+}

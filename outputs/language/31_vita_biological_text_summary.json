@@ -1,0 +1,40 @@
+{
+  "style_dna_params_each": 990,
+  "intent_routing_15": {
+    "passed": 15,
+    "total": 15,
+    "accuracy_pct": 100.0,
+    "mean_gen_latency_ms": 0.279,
+    "clean_audit_passed": 15
+  },
+  "few_shot_style_recovery": {
+    "true_mixture": {
+      "concise_engineer": 0.35,
+      "warm_mentor": 0.65,
+      "urgent_ops": 0.0
+    },
+    "inferred_mixture": {
+      "concise_engineer": 0.356,
+      "warm_mentor": 0.644,
+      "urgent_ops": 0.0
+    },
+    "mae": 0.004,
+    "forgetting_pct": 0.0
+  },
+  "efference_copy_brake_16": {
+    "caught": 16,
+    "repaired_clean": 16,
+    "total": 16,
+    "catch_rate_pct": 100.0,
+    "repair_rate_pct": 100.0,
+    "leaked_hallucination_pct": 0.0,
+    "mean_wound_before": 0.831,
+    "mean_wound_after": 0.0
+  },
+  "live_style_samples": {
+    "concise_engineer": "Hold off \u2014 changing `step_multi_physics_3d` directly impacts 4 direct caller(s) (7 AST nodes across 3 file(s): src/curiosity_flywheel.py, src/perception_3d.py, src/world_3d.py). Recommended safe path: add a compatibility shim or migrate callers atomically. (src/world_3d.py:138)",
+    "warm_mentor": "Heads up \u2014 modifying `step_multi_physics_3d` (`src/world_3d.py:138`) will directly affect 4 live caller(s) (`run_probe_episode_and_harvest` (src/curiosity_flywheel.py:233), `rollout_closed_loop_3d_mpc` (src/curiosity_flywheel.py:410), `train_base_3d_dna` (src/perception_3d.py:454), `rollout_3d` (src/world_3d.py:426)) and ripple across 7 AST nodes in 3 file(s) (src/curiosity_flywheel.py, src/perception_3d.py, src/world_3d.py). To stay safe, either keep a thin compatibility wrapper or update those callers together.",
+    "urgent_ops": "ALERT: Changing `step_multi_physics_3d` breaks 4 direct caller(s) across 3 file(s) (src/curiosity_flywheel.py, src/perception_3d.py, src/world_3d.py). Add a compatibility shim or migrate callers atomically. [src/world_3d.py:138]"
+  },
+  "total_runtime_s": 4.76
+}

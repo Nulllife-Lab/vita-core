@@ -1,0 +1,122 @@
+{
+  "problem": "Wolfram W1: The Inverse Problem in Ruliology",
+  "pillar_1a_logic_cas": {
+    "half_adder": {
+      "name": "Half-Adder (1-bit)",
+      "n_params": 9105,
+      "compile_time_ms": 97.4,
+      "compile_exactness": 1.0,
+      "alive_cells": 41,
+      "tt_grown": 1.0,
+      "pct_destroyed": 46.3,
+      "tt_while_broken": 0.25,
+      "wound_spike": 8.0,
+      "tt_post_heal": 1.0,
+      "topology_recovery": 1.0,
+      "causal_invariance": 1.0,
+      "final_wound": 0.0
+    },
+    "full_adder": {
+      "name": "Full-Adder (1-bit)",
+      "n_params": 16365,
+      "compile_time_ms": 130.07,
+      "compile_exactness": 1.0,
+      "alive_cells": 94,
+      "tt_grown": 1.0,
+      "pct_destroyed": 43.6,
+      "tt_while_broken": 0.25,
+      "wound_spike": 16.0,
+      "tt_post_heal": 1.0,
+      "topology_recovery": 1.0,
+      "causal_invariance": 1.0,
+      "final_wound": 0.0
+    },
+    "parity4": {
+      "name": "4-Bit Parity (XOR Tree)",
+      "n_params": 13945,
+      "compile_time_ms": 89.89,
+      "compile_exactness": 1.0,
+      "alive_cells": 56,
+      "tt_grown": 1.0,
+      "pct_destroyed": 48.2,
+      "tt_while_broken": 0.5,
+      "wound_spike": 4.0,
+      "tt_post_heal": 1.0,
+      "topology_recovery": 1.0,
+      "causal_invariance": 1.0,
+      "final_wound": 0.0
+    },
+    "ring_oscillator": {
+      "name": "Ring Oscillator (Clock)",
+      "n_params": 8467,
+      "compile_time_ms": 48.84,
+      "compile_exactness": 1.0,
+      "pre_dmg_transitions_100": 6,
+      "pct_destroyed": 57.9,
+      "flatline_transitions": 0,
+      "wound_spike": 8.0,
+      "post_heal_transitions_100": 6,
+      "async_signal_transitions_140": 5
+    }
+  },
+  "pillar_1b_irregular_graphs": {
+    "graph_2d": {
+      "name": "2D Irregular Geometric Graph (260 nodes)",
+      "n_nodes": 260,
+      "n_edges": 2708,
+      "dim": 2,
+      "compile_time_ms": 119.35,
+      "compile_exactness": 1.0,
+      "grown_acc": 1.0,
+      "causal_invariance_6sched": 1.0,
+      "wiped_80pct_acc": 0.6,
+      "healed_acc": 1.0,
+      "final_wound": 0.0
+    },
+    "graph_3d": {
+      "name": "3D Irregular Spatial Graph (320 nodes)",
+      "n_nodes": 320,
+      "n_edges": 3342,
+      "dim": 3,
+      "compile_time_ms": 99.33,
+      "compile_exactness": 1.0,
+      "grown_acc": 1.0,
+      "causal_invariance_6sched": 1.0,
+      "wiped_80pct_acc": 0.7625,
+      "healed_acc": 1.0,
+      "final_wound": 0.0
+    }
+  },
+  "pillar_1c_search_baselines": {
+    "half_adder_random_nks": {
+      "evals": 300,
+      "wall_time_ms": 615.4,
+      "best_acc": 0.75
+    },
+    "half_adder_evolutionary_es": {
+      "evals": 300,
+      "wall_time_ms": 613.7,
+      "best_acc": 0.625
+    },
+    "parity4_random_nks": {
+      "evals": 300,
+      "wall_time_ms": 3697.1,
+      "best_acc": 0.5625
+    },
+    "parity4_evolutionary_es": {
+      "evals": 300,
+      "wall_time_ms": 3685.6,
+      "best_acc": 0.625
+    },
+    "graph2d_random_nks": {
+      "evals": 300,
+      "wall_time_ms": 900.2,
+      "best_acc": 0.5077
+    },
+    "graph2d_evolutionary_es": {
+      "evals": 300,
+      "wall_time_ms": 897.2,
+      "best_acc": 0.5731
+    }
+  }
+}

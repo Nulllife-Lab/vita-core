@@ -1,0 +1,163 @@
+{
+  "device": "AMD Radeon RX 9060 XT",
+  "elapsed_sec": 273.13,
+  "microduck": {
+    "physics_r2": {
+      "v_gain": 0.48200055421319454,
+      "yaw_gain": 0.8918778101265421,
+      "yaw_bias": 0.6432398253189883,
+      "trunk_mass": 0.678216324064481,
+      "friction": 0.09658524207387498
+    },
+    "mean_physics_r2": 0.5583839511594161,
+    "shock_rollout_adaptation": {
+      "steering_flip": {
+        "unadapted_mse": 0.4131118953227997,
+        "zeroshot_mse": 0.019280724227428436,
+        "zeroshot_delta_pct": -95.33280826678623,
+        "zeroshot_infer_ms": 1.737800077535212,
+        "vita_forgetting_pct": 0.0,
+        "naive_ft_mse": 0.07137361168861389,
+        "naive_ft_forgetting_pct": 2062.803404490402
+      },
+      "left_leg_servo_damage": {
+        "unadapted_mse": 0.06436622142791748,
+        "zeroshot_mse": 0.01265250239521265,
+        "zeroshot_delta_pct": -80.34294679021674,
+        "zeroshot_infer_ms": 1.7057000659406185,
+        "vita_forgetting_pct": 0.0,
+        "naive_ft_mse": 0.0027689537964761257,
+        "naive_ft_forgetting_pct": 684.291394278001
+      },
+      "slippery_backpack": {
+        "unadapted_mse": 0.08267778903245926,
+        "zeroshot_mse": 0.004393932409584522,
+        "zeroshot_delta_pct": -94.68547422348284,
+        "zeroshot_infer_ms": 1.6400000313296914,
+        "vita_forgetting_pct": 0.0,
+        "naive_ft_mse": 0.004179741255939007,
+        "naive_ft_forgetting_pct": 831.0856830232625
+      }
+    },
+    "wound_threshold": 1.0621326705887908,
+    "closed_loop_10_arenas": {
+      "nominal_vita_r4": {
+        "goal_success_pct": 100.0,
+        "collision_free_pct": 100.0,
+        "clean_success_pct": 100.0,
+        "mean_final_dist": 0.17587692211028422,
+        "mean_latency_ms": 4.004364699533534,
+        "hz": 249.7275036203594,
+        "false_triggers_total": 0,
+        "shock_triggers_total": 0
+      },
+      "midwalk_steering_flip_unadapted": {
+        "goal_success_pct": 0.0,
+        "collision_free_pct": 90.0,
+        "clean_success_pct": 0.0,
+        "mean_final_dist": 1.2452687460371634,
+        "mean_latency_ms": 3.4201821202556495,
+        "hz": 292.3820910230513,
+        "false_triggers_total": 0,
+        "shock_triggers_total": 0
+      },
+      "midwalk_steering_flip_vita_zs": {
+        "goal_success_pct": 60.0,
+        "collision_free_pct": 90.0,
+        "clean_success_pct": 60.0,
+        "mean_final_dist": 0.5467703235934522,
+        "mean_latency_ms": 7.496052977802689,
+        "hz": 133.40353956424798,
+        "false_triggers_total": 0,
+        "shock_triggers_total": 1813
+      },
+      "midwalk_slippery_backpack_unadapted": {
+        "goal_success_pct": 0.0,
+        "collision_free_pct": 100.0,
+        "clean_success_pct": 0.0,
+        "mean_final_dist": 0.8872820569481584,
+        "mean_latency_ms": 4.17492060321587,
+        "hz": 239.5255131869375,
+        "false_triggers_total": 0,
+        "shock_triggers_total": 0
+      },
+      "midwalk_slippery_backpack_vita_zs": {
+        "goal_success_pct": 0.0,
+        "collision_free_pct": 100.0,
+        "clean_success_pct": 0.0,
+        "mean_final_dist": 1.1911139886962059,
+        "mean_latency_ms": 9.921001684295344,
+        "hz": 100.79627358424611,
+        "false_triggers_total": 0,
+        "shock_triggers_total": 2490
+      },
+      "midwalk_leg_damage_unadapted": {
+        "goal_success_pct": 50.0,
+        "collision_free_pct": 100.0,
+        "clean_success_pct": 50.0,
+        "mean_final_dist": 0.6835037376686961,
+        "mean_latency_ms": 3.49876159840464,
+        "hz": 285.8154155047256,
+        "false_triggers_total": 0,
+        "shock_triggers_total": 0
+      },
+      "midwalk_leg_damage_vita_zs": {
+        "goal_success_pct": 40.0,
+        "collision_free_pct": 100.0,
+        "clean_success_pct": 40.0,
+        "mean_final_dist": 0.698318212579472,
+        "mean_latency_ms": 6.434020204152711,
+        "hz": 155.42382029738883,
+        "false_triggers_total": 0,
+        "shock_triggers_total": 2260
+      }
+    }
+  },
+  "halfcheetah_r4": {
+    "bundle_size_mb": 1.362,
+    "bundle_roundtrip_max_diff": 0.0,
+    "full_mppi_400x4": {
+      "mean_return": 215.1864727138924,
+      "latency_ms": 30.757798070707334,
+      "hz": 32.512080276395515
+    },
+    "policy_prior_only": {
+      "mean_return": 80.19320952117643,
+      "pre_shock_return": 80.19320952117643,
+      "post_shock_return": 0.0,
+      "latency_ms": 0.5173938071147213,
+      "hz": 1932.7637599231466,
+      "false_triggers": 0,
+      "shock_triggers": 0
+    },
+    "vita_r4_healthy": {
+      "mean_return": 95.00734750791882,
+      "pre_shock_return": 95.00734750791882,
+      "post_shock_return": 0.0,
+      "latency_ms": 4.682712895478959,
+      "hz": 213.55142250242903,
+      "false_triggers": 0,
+      "shock_triggers": 0
+    },
+    "speedup_vs_full_mppi": 6.568371531042018,
+    "return_retention_pct": 44.1511709865883,
+    "midstride_flip_unadapted": {
+      "mean_return": 58.02312321740074,
+      "pre_shock_return": 52.98273273913029,
+      "post_shock_return": 5.040390478270462,
+      "latency_ms": 3.9791600976073123,
+      "hz": 251.30931540083162,
+      "false_triggers": 0,
+      "shock_triggers": 0
+    },
+    "midstride_flip_vita_zs": {
+      "mean_return": 58.38052835429696,
+      "pre_shock_return": 43.05276269758048,
+      "post_shock_return": 15.327765656716497,
+      "latency_ms": 5.39381593775458,
+      "hz": 185.39750179467475,
+      "false_triggers": 0,
+      "shock_triggers": 256
+    }
+  }
+}

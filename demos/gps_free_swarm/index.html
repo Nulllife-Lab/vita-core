@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GPS-Free Swarm — VITA</title>
+  <link rel="stylesheet" href="../assets/theme.css" />
+  <link rel="stylesheet" href="./style.css?v=8ebc461c6b5c" />
+</head>
+<body>
+  <header id="vita-topbar"></header>
+
+  <main class="page-wrap">
+    <h1 class="swarm-title">GPS-Free Swarm</h1>
+
+    <div class="swarm-stage">
+      <!-- Left: Crisp 520x520 Swarm Plate + Compact Icon Toolbar -->
+      <div class="canvas-col">
+        <div class="canvas-frame" id="canvas-frame" data-no-bg-input title="Drag to scatter the swarm">
+          <canvas id="swarm-canvas" width="520" height="520"></canvas>
+          <div class="split-handle" id="split-handle">
+            <div class="split-handle-knob" id="split-knob" title="Drag X-Ray split">&harr;</div>
+          </div>
+        </div>
+
+        <div class="icon-bar" data-no-bg-input>
+          <!-- Playback & Auto 80%-Loss Showcase -->
+          <div class="icon-group">
+            <button class="icon-btn" id="btn-play-pause" title="Pause / Resume" aria-label="Play or pause">
+              <svg id="icon-pause" viewBox="0 0 24 24"><line x1="9" y1="6" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="18"/></svg>
+              <svg id="icon-play" viewBox="0 0 24 24" style="display:none;"><polygon points="7,5 19,12 7,19" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-step-once" title="Step +1" aria-label="Step forward">
+              <svg viewBox="0 0 24 24"><polygon points="6,6 15,12 6,18" fill="currentColor" stroke="none"/><line x1="18" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-auto-showcase" title="Auto 80%-Loss Self-Assembly Showcase" aria-label="Run automated 80% loss showcase">
+              <svg viewBox="0 0 24 24"><path d="M12 3l2.2 6.2L20 12l-5.8 2.8L12 21l-2.2-6.2L4 12l5.8-2.8z"/></svg>
+            </button>
+            <button type="button" class="icon-btn" id="btn-hand" title="Hand tool · drag the formation or nudge it with the arrow keys" aria-label="Move formation" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V6a1.5 1.5 0 0 1 3 0v5-7a1.5 1.5 0 0 1 3 0v7-5a1.5 1.5 0 0 1 3 0v6-3a1.5 1.5 0 0 1 3 0v6c0 4.5-2.4 7-6.5 7-2.7 0-4.4-1.2-6.1-3.4l-3.6-4.8a1.5 1.5 0 0 1 2.3-1.9L8 14z"/></svg>
+            </button>
+          </div>
+
+          <!-- View Switcher -->
+          <div class="seg-group" id="view-mode-tabs">
+            <button class="icon-btn active" data-view="swarm" title="Swarm View (Settled / Migrating / Wounded)" aria-label="Swarm view">
+              <svg viewBox="0 0 24 24"><circle cx="7" cy="8" r="2"/><circle cx="17" cy="7" r="2"/><circle cx="12" cy="14" r="2"/><circle cx="7" cy="18" r="1.7"/><circle cx="18" cy="17" r="1.7"/><line x1="8.7" y1="9.2" x2="10.6" y2="12.6"/><line x1="15.5" y1="8.5" x2="13.2" y2="12.4"/></svg>
+            </button>
+            <button class="icon-btn" data-view="split" title="Split X-Ray (Swarm / Wound)" aria-label="Split X-Ray view">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+            </button>
+            <button class="icon-btn" data-view="wound" title="Local Wound Frontier" aria-label="Wound view">
+              <svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </button>
+            <button class="icon-btn" data-view="uv" title="Local Consensus GPS (u, v)" aria-label="Local GPS view">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5"/></svg>
+            </button>
+          </div>
+
+          <span class="quiet-stat" id="quiet-cov-label" title="Formation coverage &amp; local consensus">0% formed</span>
+        </div>
+      </div>
+
+      <!-- Right: Borderless Minimal Control Rail -->
+      <div class="rail" data-no-bg-input>
+        <!-- Live Status Pill + Sparkline -->
+        <div class="rail-block">
+          <div class="status-pill state-forming" id="status-banner" title="Alive agents · Formation coverage · Local consensus error">
+            <span class="status-dot"></span>
+            <span class="status-text" id="status-text">240 agents &middot; 0% formed</span>
+            <span class="status-pct" id="status-pct">0%</span>
+          </div>
+          <canvas id="sparkline-canvas" width="320" height="40" title="Formation coverage (emerald) · Mean local wound (vermilion)"></canvas>
+        </div>
+
+        <!-- Perturbation, Wipe & Recruit Actions + Brush Slider -->
+        <div class="rail-block">
+          <div class="action-row">
+            <button class="icon-btn danger" id="btn-wipe-80" title="80% catastrophic agent wipe — surviving 20% autonomously reform" aria-label="80% wipe">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg>
+              <span class="mono">80%</span>
+            </button>
+            <button class="icon-btn" id="btn-wipe-50" title="50% agent loss — surviving swarm closes ranks" aria-label="50% wipe">
+              <span class="mono">50%</span>
+            </button>
+            <button class="icon-btn" id="btn-scatter" title="Scatter swarm &amp; scramble local (u, v) calibration" aria-label="Scatter swarm">
+              <svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="1.6" fill="currentColor" stroke="none"/><circle cx="17" cy="6" r="1.6" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><circle cx="7" cy="17" r="1.6" fill="currentColor" stroke="none"/><circle cx="18" cy="17" r="1.6" fill="currentColor" stroke="none"/><path d="M9 10l-2-2m6 2l2-2m-6 6l-1.5 1.5m6.5-1.5l1.5 1.5"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-recruit" title="Recruit &amp; refill uncalibrated edge drones to 240" aria-label="Recruit drones">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" stroke-dasharray="3 2"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-reseed" title="Re-seed fresh 240-agent swarm from 1 central organizer" aria-label="Re-seed swarm">
+              <svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 13c-4 0-6-3-6-7 4 0 6 3 6 7z"/><path d="M12 11c4 0 6-3 6-7-4 0-6 3-6 7z"/></svg>
+            </button>
+          </div>
+
+          <div class="brush-row" title="Shockwave blast brush radius">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" stroke-dasharray="3 2"/></svg>
+            <input type="range" id="slider-brush" min="0.10" max="0.44" step="0.02" value="0.24" aria-label="Blast brush radius" />
+            <span class="mono" style="font-size:11px; min-width:30px; text-align:right;" id="val-brush">0.24</span>
+          </div>
+        </div>
+
+        <!-- 6 Broadcast Formation DNA Pills -->
+        <div class="rail-block">
+          <div class="formation-grid" id="formation-pills" title="Hot-swap broadcast compact Formation DNA (no GPS)">
+            <button class="pill-btn active" data-formation="vita" title="VITA glyph formation">VITA</button>
+            <button class="pill-btn" data-formation="ring" title="Hollow annulus ring">Ring</button>
+            <button class="pill-btn" data-formation="star" title="5-point star formation">Star</button>
+            <button class="pill-btn" data-formation="chevron" title="V-wing aerospace chevron">Chevron</button>
+            <button class="pill-btn" data-formation="butterfly" title="Organic twin-wing butterfly">Butterfly</button>
+            <button class="pill-btn" data-formation="hex" title="Crystalline hexagon lattice">Hex</button>
+          </div>
+        </div>
+
+        <!-- Collapsible Sliders-Icon Physics Drawer -->
+        <details class="more-controls" open>
+          <summary title="Local sensing radius, speed, noise, edges &amp; PNG export">
+            <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#fff"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#fff"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="11" cy="18" r="2" fill="#fff"/></svg>
+            <span class="mono" id="m-consensus-stat">8 KB DNA &middot; err 0.00</span>
+          </summary>
+
+          <div class="more-body">
+            <div class="mini-slider" title="Local neighbor sensing radius R_sense">
+              <span>Sense R</span>
+              <input type="range" id="slider-sense" min="0.16" max="0.44" step="0.02" value="0.28" />
+              <strong id="val-sense">0.28</strong>
+            </div>
+
+            <div class="mini-slider" title="Simulation steps per animation frame">
+              <span>Speed</span>
+              <input type="range" id="slider-speed" min="1" max="5" step="1" value="2" />
+              <strong id="val-speed">2&times;</strong>
+            </div>
+
+            <div class="mini-slider" title="Relative rangefinder sensor noise">
+              <span>Noise</span>
+              <input type="range" id="slider-noise" min="0.000" max="0.025" step="0.001" value="0.002" />
+              <strong id="val-noise">0.002</strong>
+            </div>
+
+            <div class="toggle-pills">
+              <div class="icon-group">
+                <button class="icon-btn active" id="btn-edges" title="Toggle local neighbor-graph edges">
+                  <span class="mono">Edges</span>
+                </button>
+              </div>
+              <div class="icon-group">
+                <button class="icon-btn" id="btn-export-png" title="Save swarm plate PNG" aria-label="Save PNG">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 20"/></svg>
+                </button>
+                <button class="icon-btn" id="btn-reset-physics" title="Reset parameters &amp; re-seed" aria-label="Reset swarm">
+                  <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/bg_automaton.js"></script>
+  <script src="../assets/demos-registry.js"></script>
+  <script src="./swarm_engine.js?v=6228a7e44121"></script>
+  <script src="./app.js?v=b23b375a8304"></script>
+</body>
+</html>

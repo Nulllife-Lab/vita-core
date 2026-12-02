@@ -1,0 +1,2374 @@
+{
+  "experiment": "P3.3: Asymptotic Continuum-Limit (N=320->16,000) & Exact Ollivier-Ricci Discrete Gravity Verification",
+  "n_candidates_tested": 17,
+  "n_controls_tested": 3,
+  "elapsed_s": 0.033,
+  "verdict_counts": {
+    "ASYMPTOTIC 3D SURVIVOR": 4,
+    "ASYMPTOTIC HUB / BLOWUP": 12,
+    "RG FLOW -> 2D MANIFOLD": 1
+  },
+  "reports": [
+    {
+      "id": 6817,
+      "name": "HG_06817",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 480,
+          "mean_deg": 3.0,
+          "median_deg": 3.0,
+          "max_deg": 17,
+          "defect_gini": 0.704,
+          "d_eff": 2.552,
+          "d_curve_r": [
+            1.555,
+            2.637,
+            2.99,
+            2.65,
+            2.016
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1500,
+          "mean_deg": 3.0,
+          "median_deg": 3.0,
+          "max_deg": 21,
+          "defect_gini": 0.696,
+          "d_eff": 2.862,
+          "d_curve_r": [
+            1.449,
+            2.72,
+            3.525,
+            3.924,
+            3.592,
+            2.885,
+            2.108
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 6000,
+          "mean_deg": 3.0,
+          "median_deg": 3.0,
+          "max_deg": 27,
+          "defect_gini": 0.696,
+          "d_eff": 3.681,
+          "d_curve_r": [
+            1.374,
+            2.789,
+            4.007,
+            5.051,
+            5.338,
+            4.691,
+            3.687,
+            2.664
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 24000,
+          "mean_deg": 3.0,
+          "median_deg": 3.0,
+          "max_deg": 33,
+          "defect_gini": 0.699,
+          "d_eff": 4.302,
+          "d_curve_r": [
+            1.397,
+            2.924,
+            4.345,
+            5.276,
+            6.125,
+            6.08,
+            5.301,
+            4.417,
+            3.189
+          ]
+        }
+      ],
+      "d_at_320": 2.552,
+      "d_at_max_scale": 4.302,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 33,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 1451,
+        "mean_ricci_bulk": 0.0708,
+        "mean_ricci_defect_core": 0.2358,
+        "ricci_contrast_abs": 0.165,
+        "radial_ricci_profile": [
+          0.2358,
+          0.0697,
+          0.0854,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          1451,
+          2378,
+          171,
+          0,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.406,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 922,
+      "name": "HG_00922",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 638,
+          "mean_deg": 3.26,
+          "median_deg": 3.0,
+          "max_deg": 16,
+          "defect_gini": 0.566,
+          "d_eff": 2.28,
+          "d_curve_r": [
+            1.594,
+            2.169,
+            2.548,
+            2.582,
+            2.281,
+            1.977
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1998,
+          "mean_deg": 3.27,
+          "median_deg": 3.0,
+          "max_deg": 26,
+          "defect_gini": 0.588,
+          "d_eff": 2.643,
+          "d_curve_r": [
+            1.707,
+            2.255,
+            2.521,
+            2.89,
+            2.814,
+            2.789,
+            2.722,
+            2.419
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 7998,
+          "mean_deg": 3.27,
+          "median_deg": 3.0,
+          "max_deg": 46,
+          "defect_gini": 0.586,
+          "d_eff": 2.967,
+          "d_curve_r": [
+            1.921,
+            2.36,
+            2.755,
+            2.807,
+            3.009,
+            2.988,
+            3.054,
+            3.025,
+            2.822
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 31998,
+          "mean_deg": 3.27,
+          "median_deg": 3.0,
+          "max_deg": 81,
+          "defect_gini": 0.587,
+          "d_eff": 3.496,
+          "d_curve_r": [
+            1.417,
+            2.557,
+            2.691,
+            2.99,
+            3.218,
+            3.38,
+            3.367,
+            3.534,
+            3.587
+          ]
+        }
+      ],
+      "d_at_320": 2.28,
+      "d_at_max_scale": 3.496,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 81,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 375,
+        "mean_ricci_bulk": 0.1601,
+        "mean_ricci_defect_core": -0.3529,
+        "ricci_contrast_abs": 0.513,
+        "radial_ricci_profile": [
+          -0.3529,
+          -0.196,
+          0.0079,
+          0.1601,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          375,
+          2035,
+          1380,
+          210,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.975,
+        "geodesic_flux_bulk_vacuum": 0.005,
+        "geodesic_lensing_ratio": 204.68
+      }
+    },
+    {
+      "id": 7046,
+      "name": "HG_07046",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 322,
+          "actual_e": 536,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 15,
+          "defect_gini": 0.474,
+          "d_eff": 2.395,
+          "d_curve_r": [
+            1.501,
+            2.265,
+            2.544,
+            2.782,
+            2.491,
+            1.913
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1666,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 17,
+          "defect_gini": 0.469,
+          "d_eff": 2.618,
+          "d_curve_r": [
+            1.585,
+            2.392,
+            2.705,
+            2.793,
+            3.012,
+            2.924,
+            2.631,
+            2.299
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 6666,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 19,
+          "defect_gini": 0.484,
+          "d_eff": 3.036,
+          "d_curve_r": [
+            1.419,
+            2.241,
+            2.709,
+            2.953,
+            3.103,
+            3.071,
+            3.005,
+            3.025,
+            3.078
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 26666,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 20,
+          "defect_gini": 0.496,
+          "d_eff": 3.217,
+          "d_curve_r": [
+            1.511,
+            2.346,
+            2.747,
+            3.012,
+            3.147,
+            3.135,
+            3.25,
+            3.205,
+            3.197
+          ]
+        }
+      ],
+      "d_at_320": 2.395,
+      "d_at_max_scale": 3.217,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 20,
+      "asymptotic_verdict": "ASYMPTOTIC 3D SURVIVOR",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 603,
+        "mean_ricci_bulk": -0.1667,
+        "mean_ricci_defect_core": -0.223,
+        "ricci_contrast_abs": 0.0563,
+        "radial_ricci_profile": [
+          -0.223,
+          -0.0989,
+          0.2155,
+          -0.1667,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          603,
+          1571,
+          1541,
+          285,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 1.278,
+        "geodesic_flux_bulk_vacuum": 0.049,
+        "geodesic_lensing_ratio": 26.01
+      }
+    },
+    {
+      "id": 5094,
+      "name": "HG_05094",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 322,
+          "actual_e": 430,
+          "mean_deg": 2.67,
+          "median_deg": 2.0,
+          "max_deg": 14,
+          "defect_gini": 0.557,
+          "d_eff": 2.628,
+          "d_curve_r": [
+            1.351,
+            2.132,
+            2.734,
+            2.916,
+            2.734,
+            2.234
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1334,
+          "mean_deg": 2.67,
+          "median_deg": 2.0,
+          "max_deg": 17,
+          "defect_gini": 0.556,
+          "d_eff": 2.795,
+          "d_curve_r": [
+            1.368,
+            2.201,
+            2.995,
+            3.47,
+            3.546,
+            3.331,
+            2.837,
+            2.218
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 5334,
+          "mean_deg": 2.67,
+          "median_deg": 2.0,
+          "max_deg": 21,
+          "defect_gini": 0.556,
+          "d_eff": 3.308,
+          "d_curve_r": [
+            1.488,
+            2.689,
+            3.54,
+            3.813,
+            3.811,
+            3.772,
+            3.661,
+            3.369,
+            2.895
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 21334,
+          "mean_deg": 2.67,
+          "median_deg": 2.0,
+          "max_deg": 25,
+          "defect_gini": 0.556,
+          "d_eff": 4.6,
+          "d_curve_r": [
+            1.641,
+            2.844,
+            3.965,
+            4.565,
+            4.855,
+            4.965,
+            4.911,
+            4.666,
+            4.224
+          ]
+        }
+      ],
+      "d_at_320": 2.628,
+      "d_at_max_scale": 4.6,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 25,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 334,
+        "mean_ricci_bulk": 0.25,
+        "mean_ricci_defect_core": -0.241,
+        "ricci_contrast_abs": 0.491,
+        "radial_ricci_profile": [
+          -0.241,
+          0.174,
+          0.2683,
+          0.25,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          334,
+          1667,
+          1666,
+          333,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 1.118,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 5920,
+      "name": "HG_05920",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 480,
+          "mean_deg": 3.0,
+          "median_deg": 2.0,
+          "max_deg": 23,
+          "defect_gini": 0.792,
+          "d_eff": 2.576,
+          "d_curve_r": [
+            1.619,
+            2.642,
+            2.788,
+            2.619,
+            2.322
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1500,
+          "mean_deg": 3.0,
+          "median_deg": 2.0,
+          "max_deg": 27,
+          "defect_gini": 0.805,
+          "d_eff": 2.78,
+          "d_curve_r": [
+            1.493,
+            2.614,
+            3.569,
+            3.731,
+            3.41,
+            2.832,
+            2.097
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 6000,
+          "mean_deg": 3.0,
+          "median_deg": 2.0,
+          "max_deg": 35,
+          "defect_gini": 0.804,
+          "d_eff": 3.257,
+          "d_curve_r": [
+            1.574,
+            3.105,
+            3.791,
+            3.812,
+            3.869,
+            4.074,
+            3.946,
+            3.353,
+            2.472
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 24000,
+          "mean_deg": 3.0,
+          "median_deg": 2.0,
+          "max_deg": 43,
+          "defect_gini": 0.804,
+          "d_eff": 3.872,
+          "d_curve_r": [
+            1.677,
+            3.551,
+            4.652,
+            4.826,
+            4.635,
+            4.513,
+            4.41,
+            3.999,
+            3.207
+          ]
+        }
+      ],
+      "d_at_320": 2.576,
+      "d_at_max_scale": 3.872,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 43,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 549,
+        "mean_ricci_bulk": 0.5,
+        "mean_ricci_defect_core": -0.2314,
+        "ricci_contrast_abs": 0.7314,
+        "radial_ricci_profile": [
+          -0.2314,
+          0.2534,
+          0.4969,
+          0.5,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          549,
+          2331,
+          1112,
+          8,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.619,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 1624,
+      "name": "HG_01624",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 480,
+          "mean_deg": 3.0,
+          "median_deg": 2.0,
+          "max_deg": 18,
+          "defect_gini": 0.82,
+          "d_eff": 2.18,
+          "d_curve_r": [
+            1.702,
+            2.284,
+            2.615,
+            2.686,
+            2.214,
+            1.641
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1500,
+          "mean_deg": 3.0,
+          "median_deg": 2.0,
+          "max_deg": 22,
+          "defect_gini": 0.829,
+          "d_eff": 2.645,
+          "d_curve_r": [
+            1.779,
+            2.675,
+            3.088,
+            3.219,
+            2.958,
+            2.684,
+            2.294
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 6000,
+          "mean_deg": 3.0,
+          "median_deg": 2.0,
+          "max_deg": 26,
+          "defect_gini": 0.83,
+          "d_eff": 3.214,
+          "d_curve_r": [
+            2.068,
+            3.01,
+            3.235,
+            3.557,
+            3.712,
+            3.86,
+            3.781,
+            3.302,
+            2.56
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 24000,
+          "mean_deg": 3.0,
+          "median_deg": 2.0,
+          "max_deg": 30,
+          "defect_gini": 0.831,
+          "d_eff": 4.525,
+          "d_curve_r": [
+            2.01,
+            2.929,
+            3.337,
+            3.93,
+            4.174,
+            4.348,
+            4.548,
+            4.601,
+            4.425
+          ]
+        }
+      ],
+      "d_at_320": 2.18,
+      "d_at_max_scale": 4.525,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 30,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 503,
+        "mean_ricci_bulk": 0.25,
+        "mean_ricci_defect_core": -0.3584,
+        "ricci_contrast_abs": 0.6084,
+        "radial_ricci_profile": [
+          -0.3584,
+          -0.0404,
+          0.1125,
+          0.25,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          503,
+          2727,
+          761,
+          9,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.607,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 1096,
+      "name": "HG_01096",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 322,
+          "actual_e": 536,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 18,
+          "defect_gini": 0.658,
+          "d_eff": 2.611,
+          "d_curve_r": [
+            1.644,
+            2.431,
+            2.85,
+            2.765,
+            2.219
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1666,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 26,
+          "defect_gini": 0.659,
+          "d_eff": 3.037,
+          "d_curve_r": [
+            1.691,
+            2.782,
+            3.586,
+            3.61,
+            3.133,
+            2.369
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 6666,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 44,
+          "defect_gini": 0.66,
+          "d_eff": 2.909,
+          "d_curve_r": [
+            1.671,
+            2.95,
+            4.052,
+            4.351,
+            4.074,
+            3.543,
+            2.921,
+            2.263
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 26666,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 74,
+          "defect_gini": 0.66,
+          "d_eff": 4.918,
+          "d_curve_r": [
+            1.334,
+            2.233,
+            3.849,
+            4.974,
+            5.635,
+            5.795,
+            5.539,
+            4.996,
+            4.22
+          ]
+        }
+      ],
+      "d_at_320": 2.611,
+      "d_at_max_scale": 4.918,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 74,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 592,
+        "mean_ricci_bulk": 0.072,
+        "mean_ricci_defect_core": -0.3085,
+        "ricci_contrast_abs": 0.3805,
+        "radial_ricci_profile": [
+          -0.3085,
+          0.0096,
+          0.2483,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          592,
+          2517,
+          891,
+          0,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.592,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 5038,
+      "name": "HG_05038",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 638,
+          "mean_deg": 3.35,
+          "median_deg": 3.0,
+          "max_deg": 12,
+          "defect_gini": 0.613,
+          "d_eff": 2.352,
+          "d_curve_r": [
+            1.529,
+            2.282,
+            2.531,
+            2.637,
+            2.53,
+            1.888
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1998,
+          "mean_deg": 3.34,
+          "median_deg": 3.0,
+          "max_deg": 16,
+          "defect_gini": 0.607,
+          "d_eff": 2.829,
+          "d_curve_r": [
+            1.718,
+            2.409,
+            2.753,
+            3.043,
+            3.145,
+            2.869,
+            2.473
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 7998,
+          "mean_deg": 3.32,
+          "median_deg": 3.0,
+          "max_deg": 25,
+          "defect_gini": 0.602,
+          "d_eff": 3.611,
+          "d_curve_r": [
+            1.694,
+            2.39,
+            2.807,
+            3.191,
+            3.729,
+            3.938,
+            3.881,
+            3.649,
+            3.302
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 31998,
+          "mean_deg": 3.34,
+          "median_deg": 3.0,
+          "max_deg": 34,
+          "defect_gini": 0.619,
+          "d_eff": 4.689,
+          "d_curve_r": [
+            1.496,
+            2.41,
+            2.834,
+            3.405,
+            3.98,
+            4.223,
+            4.559,
+            4.737,
+            4.772
+          ]
+        }
+      ],
+      "d_at_320": 2.352,
+      "d_at_max_scale": 4.689,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 34,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 762,
+        "mean_ricci_bulk": -0.1505,
+        "mean_ricci_defect_core": -0.2948,
+        "ricci_contrast_abs": 0.1443,
+        "radial_ricci_profile": [
+          -0.2948,
+          -0.153,
+          -0.1396,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          762,
+          2625,
+          613,
+          0,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.649,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 568,
+      "name": "HG_00568",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 322,
+          "actual_e": 642,
+          "mean_deg": 3.72,
+          "median_deg": 3.0,
+          "max_deg": 13,
+          "defect_gini": 0.537,
+          "d_eff": 2.645,
+          "d_curve_r": [
+            1.577,
+            2.398,
+            2.883,
+            2.838,
+            2.213
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1998,
+          "mean_deg": 3.71,
+          "median_deg": 3.0,
+          "max_deg": 15,
+          "defect_gini": 0.54,
+          "d_eff": 3.162,
+          "d_curve_r": [
+            1.652,
+            2.667,
+            3.27,
+            3.553,
+            3.238,
+            2.694
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 7998,
+          "mean_deg": 3.69,
+          "median_deg": 3.0,
+          "max_deg": 16,
+          "defect_gini": 0.547,
+          "d_eff": 3.526,
+          "d_curve_r": [
+            1.58,
+            2.76,
+            3.644,
+            4.144,
+            4.281,
+            4.089,
+            3.638,
+            2.851
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 31998,
+          "mean_deg": 3.67,
+          "median_deg": 3.0,
+          "max_deg": 16,
+          "defect_gini": 0.557,
+          "d_eff": 4.742,
+          "d_curve_r": [
+            1.241,
+            3.13,
+            4.123,
+            4.583,
+            4.812,
+            4.854,
+            4.912,
+            4.824,
+            4.491
+          ]
+        }
+      ],
+      "d_at_320": 2.645,
+      "d_at_max_scale": 4.742,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 16,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 431,
+        "mean_ricci_bulk": 0.3799,
+        "mean_ricci_defect_core": -0.3008,
+        "ricci_contrast_abs": 0.6807,
+        "radial_ricci_profile": [
+          -0.3008,
+          0.099,
+          0.3485,
+          0.3799,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          431,
+          1995,
+          1440,
+          134,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.779,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 4097,
+      "name": "HG_04097",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 322,
+          "actual_e": 430,
+          "mean_deg": 2.67,
+          "median_deg": 2.0,
+          "max_deg": 11,
+          "defect_gini": 0.572,
+          "d_eff": 3.307,
+          "d_curve_r": [
+            1.304,
+            2.238,
+            3.215,
+            3.541,
+            3.164
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1334,
+          "mean_deg": 2.67,
+          "median_deg": 2.0,
+          "max_deg": 15,
+          "defect_gini": 0.637,
+          "d_eff": 2.852,
+          "d_curve_r": [
+            1.528,
+            2.801,
+            3.533,
+            3.814,
+            3.497,
+            2.825,
+            2.233
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 5334,
+          "mean_deg": 2.67,
+          "median_deg": 2.0,
+          "max_deg": 17,
+          "defect_gini": 0.619,
+          "d_eff": 3.322,
+          "d_curve_r": [
+            1.469,
+            2.629,
+            3.533,
+            4.268,
+            4.661,
+            4.583,
+            4.017,
+            3.329,
+            2.62
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 21334,
+          "mean_deg": 2.67,
+          "median_deg": 2.0,
+          "max_deg": 21,
+          "defect_gini": 0.583,
+          "d_eff": 4.912,
+          "d_curve_r": [
+            1.611,
+            2.49,
+            3.393,
+            4.096,
+            4.681,
+            5.047,
+            5.068,
+            4.939,
+            4.729
+          ]
+        }
+      ],
+      "d_at_320": 3.307,
+      "d_at_max_scale": 4.912,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 21,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 984,
+        "mean_ricci_bulk": 0.0422,
+        "mean_ricci_defect_core": -0.3168,
+        "ricci_contrast_abs": 0.359,
+        "radial_ricci_profile": [
+          -0.3168,
+          0.0404,
+          0.0556,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          984,
+          2668,
+          348,
+          0,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.526,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 7841,
+      "name": "HG_07841",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 638,
+          "mean_deg": 3.59,
+          "median_deg": 3.0,
+          "max_deg": 9,
+          "defect_gini": 0.771,
+          "d_eff": 1.901,
+          "d_curve_r": [
+            1.346,
+            1.539,
+            1.825,
+            1.827,
+            2.126,
+            2.078,
+            1.954,
+            1.909,
+            1.841
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1998,
+          "mean_deg": 3.51,
+          "median_deg": 3.0,
+          "max_deg": 10,
+          "defect_gini": 0.824,
+          "d_eff": 2.45,
+          "d_curve_r": [
+            1.308,
+            1.595,
+            1.807,
+            2.124,
+            2.239,
+            2.302,
+            2.352,
+            2.444,
+            2.553
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 7998,
+          "mean_deg": 3.51,
+          "median_deg": 3.0,
+          "max_deg": 12,
+          "defect_gini": 0.823,
+          "d_eff": 2.538,
+          "d_curve_r": [
+            1.55,
+            1.727,
+            1.976,
+            2.153,
+            2.397,
+            2.504,
+            2.457,
+            2.536,
+            2.622
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 31998,
+          "mean_deg": 3.51,
+          "median_deg": 3.0,
+          "max_deg": 14,
+          "defect_gini": 0.823,
+          "d_eff": 2.649,
+          "d_curve_r": [
+            1.6,
+            1.744,
+            1.976,
+            2.145,
+            2.393,
+            2.541,
+            2.67,
+            2.559,
+            2.718
+          ]
+        }
+      ],
+      "d_at_320": 1.901,
+      "d_at_max_scale": 2.649,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 14,
+      "asymptotic_verdict": "ASYMPTOTIC 3D SURVIVOR",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 557,
+        "mean_ricci_bulk": -0.3304,
+        "mean_ricci_defect_core": -0.1111,
+        "ricci_contrast_abs": 0.2193,
+        "radial_ricci_profile": [
+          -0.1111,
+          -0.0147,
+          -0.0469,
+          -0.3333,
+          -0.3333,
+          -0.2407
+        ],
+        "radial_shell_counts": [
+          557,
+          2257,
+          1091,
+          80,
+          12,
+          3
+        ],
+        "geodesic_flux_defect_shell": 0.728,
+        "geodesic_flux_bulk_vacuum": 6.421,
+        "geodesic_lensing_ratio": 0.11
+      }
+    },
+    {
+      "id": 2920,
+      "name": "HG_02920",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 322,
+          "actual_e": 642,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 11,
+          "defect_gini": 0.62,
+          "d_eff": 2.239,
+          "d_curve_r": [
+            1.542,
+            2.456,
+            2.75,
+            2.68,
+            2.333,
+            1.705
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1998,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 14,
+          "defect_gini": 0.619,
+          "d_eff": 2.711,
+          "d_curve_r": [
+            1.566,
+            2.622,
+            3.106,
+            3.34,
+            3.179,
+            2.772,
+            2.183
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 7998,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 16,
+          "defect_gini": 0.616,
+          "d_eff": 2.937,
+          "d_curve_r": [
+            1.553,
+            2.648,
+            3.351,
+            3.543,
+            3.471,
+            3.367,
+            3.169,
+            2.959,
+            2.682
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 31998,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 19,
+          "defect_gini": 0.624,
+          "d_eff": 4.107,
+          "d_curve_r": [
+            1.376,
+            2.756,
+            3.208,
+            3.543,
+            3.782,
+            3.986,
+            4.064,
+            4.107,
+            4.15
+          ]
+        }
+      ],
+      "d_at_320": 2.239,
+      "d_at_max_scale": 4.107,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 19,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 334,
+        "mean_ricci_bulk": 0.3796,
+        "mean_ricci_defect_core": -0.4256,
+        "ricci_contrast_abs": 0.8052,
+        "radial_ricci_profile": [
+          -0.4256,
+          -0.0423,
+          0.2045,
+          0.3793,
+          0.4167,
+          0.0
+        ],
+        "radial_shell_counts": [
+          334,
+          1372,
+          1859,
+          431,
+          4,
+          0
+        ],
+        "geodesic_flux_defect_shell": 1.239,
+        "geodesic_flux_bulk_vacuum": 0.007,
+        "geodesic_lensing_ratio": 179.68
+      }
+    },
+    {
+      "id": 6884,
+      "name": "HG_06884",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 322,
+          "mean_deg": 2.01,
+          "median_deg": 1.0,
+          "max_deg": 15,
+          "defect_gini": 0.718,
+          "d_eff": 2.244,
+          "d_curve_r": [
+            1.585,
+            2.682,
+            2.917,
+            2.676,
+            2.245,
+            1.812
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1002,
+          "mean_deg": 2.0,
+          "median_deg": 1.0,
+          "max_deg": 21,
+          "defect_gini": 0.734,
+          "d_eff": 2.843,
+          "d_curve_r": [
+            1.482,
+            2.576,
+            3.115,
+            3.552,
+            3.642,
+            3.459,
+            2.918,
+            2.152
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 4002,
+          "mean_deg": 2.0,
+          "median_deg": 1.0,
+          "max_deg": 28,
+          "defect_gini": 0.703,
+          "d_eff": 3.367,
+          "d_curve_r": [
+            1.719,
+            3.028,
+            3.409,
+            3.451,
+            3.484,
+            3.508,
+            3.523,
+            3.433,
+            3.145
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 16002,
+          "mean_deg": 2.0,
+          "median_deg": 1.0,
+          "max_deg": 31,
+          "defect_gini": 0.714,
+          "d_eff": 4.445,
+          "d_curve_r": [
+            1.62,
+            3.147,
+            3.884,
+            4.057,
+            4.013,
+            4.073,
+            4.263,
+            4.515,
+            4.557
+          ]
+        }
+      ],
+      "d_at_320": 2.244,
+      "d_at_max_scale": 4.445,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 31,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 548,
+        "mean_ricci_bulk": 0.4611,
+        "mean_ricci_defect_core": -0.2886,
+        "ricci_contrast_abs": 0.7497,
+        "radial_ricci_profile": [
+          -0.2886,
+          0.094,
+          0.3431,
+          0.4583,
+          0.5,
+          0.0
+        ],
+        "radial_shell_counts": [
+          548,
+          1760,
+          1299,
+          367,
+          26,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.911,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 6828,
+      "name": "HG_06828",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 638,
+          "mean_deg": 3.31,
+          "median_deg": 3.0,
+          "max_deg": 20,
+          "defect_gini": 0.53,
+          "d_eff": 1.945,
+          "d_curve_r": [
+            1.94,
+            2.075,
+            2.507,
+            2.315,
+            2.044,
+            1.475
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1998,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 40,
+          "defect_gini": 0.535,
+          "d_eff": 2.002,
+          "d_curve_r": [
+            1.926,
+            2.159,
+            2.685,
+            2.372,
+            2.704,
+            2.109,
+            2.227,
+            1.669
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 7998,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 72,
+          "defect_gini": 0.535,
+          "d_eff": 2.871,
+          "d_curve_r": [
+            1.522,
+            2.739,
+            2.624,
+            3.151,
+            2.82,
+            3.226,
+            2.784,
+            3.114,
+            2.715
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 31998,
+          "mean_deg": 3.33,
+          "median_deg": 3.0,
+          "max_deg": 116,
+          "defect_gini": 0.535,
+          "d_eff": 3.102,
+          "d_curve_r": [
+            1.503,
+            2.27,
+            2.548,
+            3.035,
+            3.157,
+            3.161,
+            3.098,
+            3.115,
+            3.094
+          ]
+        }
+      ],
+      "d_at_320": 1.945,
+      "d_at_max_scale": 3.102,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 116,
+      "asymptotic_verdict": "ASYMPTOTIC HUB / BLOWUP",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 444,
+        "mean_ricci_bulk": 0.3333,
+        "mean_ricci_defect_core": -0.1679,
+        "ricci_contrast_abs": 0.5012,
+        "radial_ricci_profile": [
+          -0.1679,
+          -0.0509,
+          0.2228,
+          0.3333,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          444,
+          2664,
+          890,
+          2,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.75,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 7213,
+      "name": "HG_07213",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 322,
+          "actual_e": 642,
+          "mean_deg": 3.42,
+          "median_deg": 3.0,
+          "max_deg": 15,
+          "defect_gini": 0.54,
+          "d_eff": 2.158,
+          "d_curve_r": [
+            1.492,
+            2.278,
+            2.606,
+            2.525,
+            2.178,
+            1.771
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1998,
+          "mean_deg": 3.43,
+          "median_deg": 3.0,
+          "max_deg": 18,
+          "defect_gini": 0.533,
+          "d_eff": 2.236,
+          "d_curve_r": [
+            1.495,
+            2.196,
+            2.685,
+            2.723,
+            2.796,
+            2.714,
+            2.593,
+            2.25,
+            1.865
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 7998,
+          "mean_deg": 3.44,
+          "median_deg": 3.0,
+          "max_deg": 23,
+          "defect_gini": 0.538,
+          "d_eff": 2.889,
+          "d_curve_r": [
+            1.65,
+            2.235,
+            2.825,
+            2.894,
+            3.092,
+            3.113,
+            3.053,
+            2.882,
+            2.732
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 31998,
+          "mean_deg": 3.51,
+          "median_deg": 3.0,
+          "max_deg": 26,
+          "defect_gini": 0.538,
+          "d_eff": 3.336,
+          "d_curve_r": [
+            1.236,
+            2.774,
+            3.056,
+            3.409,
+            3.019,
+            3.172,
+            3.22,
+            3.4,
+            3.388
+          ]
+        }
+      ],
+      "d_at_320": 2.158,
+      "d_at_max_scale": 3.336,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 26,
+      "asymptotic_verdict": "ASYMPTOTIC 3D SURVIVOR",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 365,
+        "mean_ricci_bulk": 0.2867,
+        "mean_ricci_defect_core": -0.2495,
+        "ricci_contrast_abs": 0.5362,
+        "radial_ricci_profile": [
+          -0.2495,
+          -0.034,
+          0.2022,
+          0.2873,
+          0.2645,
+          0.3333
+        ],
+        "radial_shell_counts": [
+          365,
+          1992,
+          1096,
+          482,
+          48,
+          17
+        ],
+        "geodesic_flux_defect_shell": 1.187,
+        "geodesic_flux_bulk_vacuum": 0.024,
+        "geodesic_lensing_ratio": 49.93
+      }
+    },
+    {
+      "id": 4660,
+      "name": "HG_04660",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 271,
+          "actual_e": 324,
+          "mean_deg": 2.0,
+          "median_deg": 2.0,
+          "max_deg": 8,
+          "defect_gini": 0.453,
+          "d_eff": 1.874,
+          "d_curve_r": [
+            1.143,
+            1.439,
+            1.731,
+            1.958,
+            1.745,
+            1.829,
+            1.97,
+            1.846,
+            1.805
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 845,
+          "actual_e": 1002,
+          "mean_deg": 2.0,
+          "median_deg": 2.0,
+          "max_deg": 10,
+          "defect_gini": 0.432,
+          "d_eff": 2.025,
+          "d_curve_r": [
+            0.99,
+            1.363,
+            1.598,
+            1.855,
+            1.985,
+            1.969,
+            1.952,
+            1.997,
+            2.127
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 3377,
+          "actual_e": 4002,
+          "mean_deg": 2.0,
+          "median_deg": 2.0,
+          "max_deg": 12,
+          "defect_gini": 0.433,
+          "d_eff": 2.018,
+          "d_curve_r": [
+            1.189,
+            1.519,
+            1.556,
+            1.807,
+            1.776,
+            1.92,
+            1.998,
+            2.028,
+            2.027
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 13505,
+          "actual_e": 16002,
+          "mean_deg": 2.0,
+          "median_deg": 2.0,
+          "max_deg": 14,
+          "defect_gini": 0.433,
+          "d_eff": 1.921,
+          "d_curve_r": [
+            1.189,
+            1.519,
+            1.617,
+            1.84,
+            1.756,
+            1.834,
+            1.929,
+            1.939,
+            1.894
+          ]
+        }
+      ],
+      "d_at_320": 1.874,
+      "d_at_max_scale": 1.921,
+      "max_n_reached": 13505,
+      "max_deg_at_max_scale": 14,
+      "asymptotic_verdict": "RG FLOW -> 2D MANIFOLD",
+      "gravity": {
+        "n_vertices_analyzed": 3377,
+        "n_defect_cores": 356,
+        "mean_ricci_bulk": 0.2768,
+        "mean_ricci_defect_core": -0.2515,
+        "ricci_contrast_abs": 0.5283,
+        "radial_ricci_profile": [
+          -0.2515,
+          0.005,
+          0.1531,
+          0.1604,
+          0.3118,
+          0.4979
+        ],
+        "radial_shell_counts": [
+          356,
+          1054,
+          774,
+          508,
+          496,
+          189
+        ],
+        "geodesic_flux_defect_shell": 7.75,
+        "geodesic_flux_bulk_vacuum": 0.111,
+        "geodesic_lensing_ratio": 69.51
+      }
+    },
+    {
+      "id": 517,
+      "name": "HG_00517",
+      "is_control": false,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 322,
+          "actual_e": 536,
+          "mean_deg": 2.69,
+          "median_deg": 2.0,
+          "max_deg": 9,
+          "defect_gini": 0.472,
+          "d_eff": 2.207,
+          "d_curve_r": [
+            1.505,
+            2.147,
+            2.262,
+            2.559,
+            2.566,
+            2.226,
+            1.828
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1666,
+          "mean_deg": 2.69,
+          "median_deg": 2.0,
+          "max_deg": 11,
+          "defect_gini": 0.473,
+          "d_eff": 2.513,
+          "d_curve_r": [
+            1.534,
+            2.144,
+            2.464,
+            2.828,
+            3.022,
+            2.944,
+            2.731,
+            2.53,
+            2.279
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 6666,
+          "mean_deg": 2.69,
+          "median_deg": 2.0,
+          "max_deg": 12,
+          "defect_gini": 0.489,
+          "d_eff": 3.134,
+          "d_curve_r": [
+            1.585,
+            2.333,
+            2.493,
+            2.657,
+            2.849,
+            3.01,
+            3.065,
+            3.151,
+            3.185
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 26666,
+          "mean_deg": 2.69,
+          "median_deg": 2.0,
+          "max_deg": 14,
+          "defect_gini": 0.471,
+          "d_eff": 3.14,
+          "d_curve_r": [
+            1.689,
+            2.16,
+            2.533,
+            2.969,
+            3.011,
+            3.035,
+            3.071,
+            3.109,
+            3.241
+          ]
+        }
+      ],
+      "d_at_320": 2.207,
+      "d_at_max_scale": 3.14,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 14,
+      "asymptotic_verdict": "ASYMPTOTIC 3D SURVIVOR",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 487,
+        "mean_ricci_bulk": 0.3125,
+        "mean_ricci_defect_core": -0.3905,
+        "ricci_contrast_abs": 0.703,
+        "radial_ricci_profile": [
+          -0.3905,
+          -0.1544,
+          0.1462,
+          0.3125,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          487,
+          1968,
+          1317,
+          228,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 1.191,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 0,
+      "name": "Wolfram_2D_Sheet",
+      "is_control": true,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 638,
+          "mean_deg": 3.99,
+          "median_deg": 3.0,
+          "max_deg": 12,
+          "defect_gini": 0.709,
+          "d_eff": 1.932,
+          "d_curve_r": [
+            1.581,
+            1.717,
+            1.88,
+            1.945,
+            1.954,
+            2.041,
+            2.036,
+            1.718
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1998,
+          "mean_deg": 4.0,
+          "median_deg": 3.0,
+          "max_deg": 15,
+          "defect_gini": 0.694,
+          "d_eff": 2.225,
+          "d_curve_r": [
+            1.478,
+            1.862,
+            2.017,
+            2.03,
+            1.938,
+            2.066,
+            2.227,
+            2.228,
+            2.22
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 7998,
+          "mean_deg": 4.0,
+          "median_deg": 3.0,
+          "max_deg": 20,
+          "defect_gini": 0.692,
+          "d_eff": 2.258,
+          "d_curve_r": [
+            1.56,
+            1.785,
+            2.089,
+            2.234,
+            2.197,
+            2.216,
+            2.296,
+            2.271,
+            2.207
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 31998,
+          "mean_deg": 4.0,
+          "median_deg": 3.0,
+          "max_deg": 25,
+          "defect_gini": 0.679,
+          "d_eff": 2.216,
+          "d_curve_r": [
+            1.537,
+            1.814,
+            1.967,
+            2.117,
+            2.267,
+            2.336,
+            2.292,
+            2.209,
+            2.147
+          ]
+        }
+      ],
+      "d_at_320": 1.932,
+      "d_at_max_scale": 2.216,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 25,
+      "asymptotic_verdict": "CONTROL: 2D MANIFOLD",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 486,
+        "mean_ricci_bulk": 0.0128,
+        "mean_ricci_defect_core": -0.1555,
+        "ricci_contrast_abs": 0.1683,
+        "radial_ricci_profile": [
+          -0.1555,
+          -0.0566,
+          -0.073,
+          0.0132,
+          -0.0047,
+          0.0
+        ],
+        "radial_shell_counts": [
+          486,
+          2356,
+          976,
+          178,
+          4,
+          0
+        ],
+        "geodesic_flux_defect_shell": 1.206,
+        "geodesic_flux_bulk_vacuum": 0.522,
+        "geodesic_lensing_ratio": 2.31
+      }
+    },
+    {
+      "id": 1,
+      "name": "Wolfram_Mesh_2D_B",
+      "is_control": true,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 638,
+          "mean_deg": 3.95,
+          "median_deg": 4.0,
+          "max_deg": 10,
+          "defect_gini": 0.467,
+          "d_eff": 2.18,
+          "d_curve_r": [
+            1.581,
+            2.166,
+            2.386,
+            2.398,
+            2.293,
+            1.849
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1998,
+          "mean_deg": 3.99,
+          "median_deg": 4.0,
+          "max_deg": 12,
+          "defect_gini": 0.475,
+          "d_eff": 2.283,
+          "d_curve_r": [
+            1.662,
+            2.151,
+            2.325,
+            2.555,
+            2.622,
+            2.698,
+            2.565,
+            2.31,
+            1.973
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 7998,
+          "mean_deg": 3.95,
+          "median_deg": 4.0,
+          "max_deg": 12,
+          "defect_gini": 0.509,
+          "d_eff": 2.688,
+          "d_curve_r": [
+            1.591,
+            2.029,
+            2.279,
+            2.294,
+            2.518,
+            2.562,
+            2.661,
+            2.655,
+            2.749
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 31998,
+          "mean_deg": 4.0,
+          "median_deg": 4.0,
+          "max_deg": 12,
+          "defect_gini": 0.478,
+          "d_eff": 2.803,
+          "d_curve_r": [
+            1.6,
+            2.029,
+            2.03,
+            2.245,
+            2.586,
+            2.769,
+            2.754,
+            2.812,
+            2.842
+          ]
+        }
+      ],
+      "d_at_320": 2.18,
+      "d_at_max_scale": 2.803,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 12,
+      "asymptotic_verdict": "CONTROL: 2D MANIFOLD",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 528,
+        "mean_ricci_bulk": 0.3424,
+        "mean_ricci_defect_core": -0.213,
+        "ricci_contrast_abs": 0.5554,
+        "radial_ricci_profile": [
+          -0.213,
+          0.0522,
+          0.11,
+          0.3424,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          528,
+          2871,
+          514,
+          87,
+          0,
+          0
+        ],
+        "geodesic_flux_defect_shell": 0.904,
+        "geodesic_flux_bulk_vacuum": 0.0,
+        "geodesic_lensing_ratio": 1.0
+      }
+    },
+    {
+      "id": 7,
+      "name": "Wolfram_Chain_1D",
+      "is_control": true,
+      "scale_trajectory": [
+        {
+          "target_n": 320,
+          "actual_n": 320,
+          "actual_e": 322,
+          "mean_deg": 2.01,
+          "median_deg": 2.0,
+          "max_deg": 3,
+          "defect_gini": 0.988,
+          "d_eff": 1.039,
+          "d_curve_r": [
+            0.764,
+            0.905,
+            0.99,
+            1.038,
+            1.061,
+            1.051,
+            1.044,
+            1.038,
+            1.034
+          ]
+        },
+        {
+          "target_n": 1000,
+          "actual_n": 1000,
+          "actual_e": 1002,
+          "mean_deg": 2.0,
+          "median_deg": 2.0,
+          "max_deg": 3,
+          "defect_gini": 0.996,
+          "d_eff": 0.958,
+          "d_curve_r": [
+            0.753,
+            0.87,
+            0.904,
+            0.924,
+            0.937,
+            0.947,
+            0.953,
+            0.959,
+            0.963
+          ]
+        },
+        {
+          "target_n": 4000,
+          "actual_n": 4000,
+          "actual_e": 4002,
+          "mean_deg": 2.0,
+          "median_deg": 2.0,
+          "max_deg": 3,
+          "defect_gini": 0.999,
+          "d_eff": 0.958,
+          "d_curve_r": [
+            0.753,
+            0.87,
+            0.904,
+            0.924,
+            0.937,
+            0.947,
+            0.953,
+            0.959,
+            0.963
+          ]
+        },
+        {
+          "target_n": 16000,
+          "actual_n": 16000,
+          "actual_e": 16002,
+          "mean_deg": 2.0,
+          "median_deg": 2.0,
+          "max_deg": 3,
+          "defect_gini": 1.0,
+          "d_eff": 0.979,
+          "d_curve_r": [
+            0.764,
+            0.892,
+            0.951,
+            0.962,
+            0.968,
+            0.973,
+            0.977,
+            0.979,
+            0.982
+          ]
+        }
+      ],
+      "d_at_320": 1.039,
+      "d_at_max_scale": 0.979,
+      "max_n_reached": 16000,
+      "max_deg_at_max_scale": 3,
+      "asymptotic_verdict": "CONTROL: 1D LINE",
+      "gravity": {
+        "n_vertices_analyzed": 4000,
+        "n_defect_cores": 1,
+        "mean_ricci_bulk": -0.0001,
+        "mean_ricci_defect_core": -0.2222,
+        "ricci_contrast_abs": 0.2221,
+        "radial_ricci_profile": [
+          -0.2222,
+          -0.1667,
+          -0.1111,
+          -0.0556,
+          0.0,
+          0.0
+        ],
+        "radial_shell_counts": [
+          1,
+          3,
+          4,
+          6,
+          6,
+          3980
+        ],
+        "geodesic_flux_defect_shell": 101.75,
+        "geodesic_flux_bulk_vacuum": 32.655,
+        "geodesic_lensing_ratio": 3.12
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+[package]
+name = "vita_v5_wgpu"
+version = "0.1.0"
+edition = "2024"
+authors = ["Francis Renzaho <frank@nulllife.dev>"]
+license = "AGPL-3.0-only"
+repository = "https://github.com/Nulllife-Lab/vita-core"
+description = "VITA v5 Contractive Concept-JEPA Language Engine in Pure Rust + wgpu (Vulkan/DX12)"
+
+[dependencies]
+wgpu = "24"
+pollster = "0.4"
+bytemuck = { version = "1.21", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+safetensors = "0.5"
+rand = "0.8"
+rand_chacha = "0.3"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

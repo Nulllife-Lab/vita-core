@@ -1,0 +1,82 @@
+{
+  "active_curiosity_vs_random": {
+    "n_seeds": 5,
+    "n_episodes": 12,
+    "curiosity_final_col_rmse": 0.0666,
+    "random_final_col_rmse": 0.0805,
+    "rmse_ratio_x": 1.21,
+    "curiosity_mean_conv_ep": 7.4,
+    "random_mean_conv_ep": 11.8,
+    "sample_efficiency_gain_x": 1.59,
+    "curiosity_final_hits": 84.4,
+    "random_final_hits": 37.6,
+    "auto_3d_thermal_info": {
+      "n_samples": 286,
+      "n_params": 1443,
+      "val_before": 0.14623232185840607,
+      "val_after": 0.05756726115942001,
+      "val_gain_pct": 60.63301161615878,
+      "accepted": true,
+      "column_rmse": 0.06561490148305893,
+      "column_cos_sim": 0.9621807336807251,
+      "full_arena_rmse": 0.07998810708522797
+    }
+  },
+  "router_65_and_forgetting": {
+    "n_router_cores": 65,
+    "top4_candidates": [
+      "auto_3d_thermal",
+      "dir_field_06",
+      "dir_field_11",
+      "dir_field_14"
+    ],
+    "retrieved_in_top4": true,
+    "inferred_thermal_weight": 0.794,
+    "route_latency_ms": 2.025,
+    "max_prior_rmse_drift": 0.0,
+    "forgetting_pct": 0.0
+  },
+  "grounded_3d_language_mpc": {
+    "commands": [
+      {
+        "utterance": "Launch the probe through the updraft into the mid right bay",
+        "status": "EXECUTED",
+        "target_3d": [
+          56.0,
+          32.0,
+          78.0
+        ],
+        "before_curiosity_err": 18.07,
+        "after_curiosity_err": 6.47
+      },
+      {
+        "utterance": "Send the red sphere through the thermal into the far right deck",
+        "status": "EXECUTED",
+        "target_3d": [
+          56.0,
+          26.0,
+          82.0
+        ],
+        "before_curiosity_err": 15.99,
+        "after_curiosity_err": 6.69
+      },
+      {
+        "utterance": "Guide the probe to the upper back right",
+        "status": "EXECUTED",
+        "target_3d": [
+          52.0,
+          18.0,
+          86.0
+        ],
+        "before_curiosity_err": 12.97,
+        "after_curiosity_err": 7.53
+      }
+    ],
+    "mean_before_err": 15.68,
+    "mean_after_err": 6.9,
+    "mpc_improvement_x": 2.27,
+    "adversarial_traps_abstained": "6/6",
+    "hallucination_rate_pct": 0.0
+  },
+  "total_runtime_s": 35.61
+}

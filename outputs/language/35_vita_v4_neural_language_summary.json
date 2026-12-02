@@ -1,0 +1,109 @@
+{
+  "functional_wernicke_qa": {
+    "passed": 8,
+    "total": 10,
+    "accuracy_pct": 80.0,
+    "truth_wound_zero_pct": 100.0,
+    "broca_speech_pass_rate_pct": 0.0,
+    "mean_latency_ms": 3091.41
+  },
+  "broca_style_conditioning": {
+    "passed": true,
+    "warm_reply": "Mars is the fourth planet from the Sun in the Solar System and the second-smallest planet. Mars is a terrestrial planet with polar ice caps of frozen water and carbon dioxide. It h",
+    "concise_reply": "Mars: Mars is the fourth planet from the Sun in the Solar System and the second-smallest planet. Mars is a terrestrial planet with polar ice caps of frozen water and carbon dioxide",
+    "warm_ms": 2592.33,
+    "concise_ms": 1058.0
+  },
+  "rows": [
+    {
+      "query": "what part of the body does the thinking",
+      "ok": true,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 2460.44,
+      "active_nodes": 261,
+      "reply": "The brain is the part of the body which lets animals and humans think, and perform bodily functions, such as telling the rest of the body what to do. It gets input from sense organ"
+    },
+    {
+      "query": "what part of the body is does the thinking",
+      "ok": true,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 2909.08,
+      "active_nodes": 261,
+      "reply": "The brain is the part of the body which lets animals and humans think, and perform bodily functions, such as telling the rest of the body what to do. It gets input from sense organ"
+    },
+    {
+      "query": "what organ pumps blood through the human body",
+      "ok": true,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 1505.9,
+      "active_nodes": 252,
+      "reply": "The heart is an organ found in every vertebrate. It is a very strong muscle. It is on the left side of the body in humans and is about the size of a fist. It pumps blood throughout"
+    },
+    {
+      "query": "what organ helps humans breathe air",
+      "ok": false,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 2420.59,
+      "active_nodes": 262,
+      "reply": "The larynx (plural larynges), also known as the voice box, is an organ in the neck of humans and animals. It helps to protect the wind pipe by stopping it from inhaling food. It al"
+    },
+    {
+      "query": "what organ digests food in the body",
+      "ok": true,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 1450.92,
+      "active_nodes": 257,
+      "reply": "The anus is the opening in the human body that is between the buttocks. It is at the end of the gastrointestinal system (including the organs that digest food), where feces or stoo"
+    },
+    {
+      "query": "what green pigment makes plant leaves green",
+      "ok": true,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 1764.13,
+      "active_nodes": 260,
+      "reply": "Chlorophyll is a pigment that gives plants their green colour. Chlorophyll is a chemical in the chloroplasts of plants. It allows plants to absorb and use light. Energy from the li"
+    },
+    {
+      "query": "what force pulls objects toward the earth",
+      "ok": false,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 5046.84,
+      "active_nodes": 266,
+      "reply": "Nuclear force is the force between nucleons. It is the force that pulls protons and neutrons into atoms. It is very hard to break the bond, or tie, between protons and neutrons in "
+    },
+    {
+      "query": "what layer of gases surrounds the earth",
+      "ok": true,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 2439.44,
+      "active_nodes": 254,
+      "reply": "The Earth's mantle has two layers. There is a rigid upper layer and a softer layer. It is between the Earth's crust and the Earth's outer core. Past episodes of melting and volcani"
+    },
+    {
+      "query": "what star is at the center of our solar system",
+      "ok": true,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 7344.86,
+      "active_nodes": 251,
+      "reply": "The Sun, also known as Sol, is a star at the center of our solar system. It is a white star that gives off different types of energy such as infrared energy (heat), ultraviolet lig"
+    },
+    {
+      "query": "what molecule carries genetic instructions in living things",
+      "ok": true,
+      "broca_v4_used": false,
+      "truth_wound": 0.0,
+      "latency_ms": 3571.93,
+      "active_nodes": 249,
+      "reply": "Genes are parts of DNA. DNA is a molecule inside a cell that carries the instructions for making the proteins the cell will need. Each gene contains a single set of instructions. T"
+    }
+  ]
+}

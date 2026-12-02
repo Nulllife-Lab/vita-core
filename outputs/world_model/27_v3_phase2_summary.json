@@ -1,0 +1,25 @@
+{
+  "bottleneck_discovery_err": 2.536,
+  "macro_world_model": {
+    "n_params": 3271,
+    "n_macro_transitions": 480,
+    "val_pos_err": 4.42,
+    "val_succ_acc_pct": 95.8,
+    "val_flag_acc_pct": 96.5
+  },
+  "mission_suite_24": {
+    "flat_micro_total_pct": 0.0,
+    "macro_open_nominal_pct": 91.7,
+    "macro_open_blockade_pct": 83.3,
+    "macro_open_total_pct": 87.5,
+    "vita_nominal_pct": 100.0,
+    "vita_blockade_pct": 100.0,
+    "vita_total_pct": 100.0,
+    "mean_flat_rollouts": 4320.0,
+    "mean_vita_macro_evals": 106.1,
+    "rollout_reduction_x": 40.7,
+    "mean_plan_ms": 6.6,
+    "mean_mission_micro_steps": 104.1
+  },
+  "total_runtime_s": 30.51
+}

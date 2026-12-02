@@ -1,0 +1,423 @@
+/* ==========================================================================
+   Living DNA Studio — Ultra-Minimalist Distill Icon-First Stylesheet
+   ========================================================================== */
+
+.studio-title {
+  margin: 4px 0 22px;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.studio-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 520px) minmax(260px, 1fr);
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 820px) {
+  .studio-stage {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* Left: 520x520 Cellular Plate + Compact Icon Bar */
+.canvas-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.canvas-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.canvas-frame.is-paint-mode {
+  border-color: var(--line-strong);
+}
+
+.canvas-frame.is-dragover {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(15, 95, 140, 0.12);
+}
+
+.canvas-frame canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.drop-hint {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.86);
+  display: none;
+  place-items: center;
+  color: var(--accent);
+  pointer-events: none;
+}
+
+.canvas-frame.is-dragover .drop-hint {
+  display: grid;
+}
+
+.drop-hint svg {
+  width: 34px;
+  height: 34px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.split-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--accent);
+  pointer-events: none;
+  display: none;
+}
+
+.split-handle.visible {
+  display: block;
+}
+
+.split-handle-knob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid var(--accent);
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  pointer-events: auto;
+  cursor: ew-resize;
+}
+
+.icon-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.icon-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.seg-group {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-soft);
+  padding: 2px;
+  border-radius: var(--radius);
+  gap: 2px;
+}
+
+.seg-group .icon-btn {
+  height: 28px;
+  min-width: 28px;
+  background: transparent;
+}
+
+.seg-group .icon-btn:hover {
+  background: var(--bg-hover);
+}
+
+.seg-group .icon-btn.active {
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.quiet-stat {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+/* Right: Borderless Minimal Rail */
+.rail {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.rail-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Organism and symbol presets */
+.preset-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.preset-btn {
+  position: relative;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #ffffff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: border-color 0.12s ease, background 0.12s ease, box-shadow 0.12s ease;
+}
+
+.preset-btn:hover {
+  background: var(--bg-soft);
+  border-color: var(--line-strong);
+}
+
+.preset-btn.active {
+  border-color: var(--ink);
+  box-shadow: 0 0 0 1px var(--ink);
+  background: #ffffff;
+}
+
+.preset-btn canvas,
+.preset-btn img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  image-rendering: auto;
+}
+
+/* 4-Tool Segmented Bar */
+.tool-bar {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+}
+
+.tool-bar .icon-btn {
+  width: 100%;
+  height: 34px;
+}
+
+/* Contextual Micro-Trays (Chimera Species B & Paint Tools) */
+.sub-tray {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sub-tray[hidden] {
+  display: none;
+}
+
+.species-b-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.species-b-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  flex: 1;
+}
+
+.species-b-btn {
+  width: 32px;
+  height: 32px;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #ffffff;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease;
+}
+
+.species-b-btn:hover {
+  border-color: var(--line-strong);
+  background: var(--bg-soft);
+}
+
+.species-b-btn.active {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.species-b-btn canvas,
+.species-b-btn img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.swap-btn {
+  flex-shrink: 0;
+}
+
+/* Paint Swatches + Actions */
+.paint-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.swatch-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch-btn {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  padding: 0;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.swatch-btn:hover {
+  transform: scale(1.1);
+}
+
+.swatch-btn.active {
+  box-shadow: 0 0 0 2px #ffffff, 0 0 0 3.5px var(--ink);
+}
+
+.compile-btn {
+  background: var(--ink);
+  color: #ffffff;
+}
+
+.compile-btn:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.err-line {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--danger);
+  display: none;
+}
+
+/* Compact Brush Size Slider */
+.brush-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink-3);
+  padding: 2px 2px 0;
+}
+
+.brush-row svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  flex-shrink: 0;
+}
+
+.brush-val {
+  font-size: 11px;
+  min-width: 22px;
+  text-align: right;
+  color: var(--ink-2);
+}
+
+/* Silent Collapsible Physics Controls (Icon Summary) */
+.more-controls summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  cursor: pointer;
+  color: var(--ink-3);
+  font-size: 12px;
+  padding: 4px 0;
+  user-select: none;
+}
+
+.more-controls summary::-webkit-details-marker {
+  display: none;
+}
+
+.more-controls summary:hover,
+.more-controls[open] summary {
+  color: var(--ink);
+}
+
+.more-controls summary svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.more-body {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.mini-slider {
+  display: grid;
+  grid-template-columns: 44px 1fr 38px;
+  align-items: center;
+  gap: 10px;
+  font-size: 11.5px;
+  color: var(--ink-2);
+}
+
+.mini-slider strong {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ink);
+  text-align: right;
+}
+
+.toggle-pills {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}

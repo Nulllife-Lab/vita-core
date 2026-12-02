@@ -1,0 +1,64 @@
+{
+  "intent_dna_library": {
+    "n_cores": 4,
+    "params_per_core": 1235,
+    "roles": [
+      "cooperative_helper",
+      "selfish_competitor",
+      "cautious_patrol",
+      "deceptive_feint"
+    ]
+  },
+  "sally_anne_3d_suite": {
+    "n_trials": 30,
+    "vita_false_belief_acc_pct": 100.0,
+    "vita_true_belief_acc_pct": 100.0,
+    "vita_total_acc_pct": 100.0,
+    "nontom_false_belief_acc_pct": 0.0,
+    "nontom_total_acc_pct": 50.0,
+    "vita_traj_err": 1.26,
+    "nontom_traj_err": 5.669,
+    "traj_improvement_x": 4.5
+  },
+  "multiagent_strategic_missions": {
+    "n_missions": 24,
+    "online_intent_acc_at_step8_pct": 100.0,
+    "vita_win_rate_pct": 100.0,
+    "naive_win_rate_pct": 50.0,
+    "per_intent": {
+      "cooperative_helper": {
+        "intent_ok": 6,
+        "vita_win": 6,
+        "naive_win": 6,
+        "n": 6
+      },
+      "selfish_competitor": {
+        "intent_ok": 6,
+        "vita_win": 6,
+        "naive_win": 0,
+        "n": 6
+      },
+      "cautious_patrol": {
+        "intent_ok": 6,
+        "vita_win": 6,
+        "naive_win": 6,
+        "n": 6
+      },
+      "deceptive_feint": {
+        "intent_ok": 6,
+        "vita_win": 6,
+        "naive_win": 0,
+        "n": 6
+      }
+    }
+  },
+  "grounded_tom_language_and_forgetting": {
+    "grounded_qa_acc_pct": 100.0,
+    "grounded_qa_score": "12/12",
+    "adversarial_abstained": "8/8",
+    "hallucination_rate_pct": 0.0,
+    "prior_v2_gravity_check": 0.2385,
+    "forgetting_pct": 0.0
+  },
+  "total_runtime_s": 5.02
+}

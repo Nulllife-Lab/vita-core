@@ -1,0 +1,118 @@
+{
+  "intent_dna_params": 2553,
+  "stress_suite_accuracy": 1.0,
+  "stress_suite_by_category": {
+    "Ungrounded": {
+      "ok": 8,
+      "tot": 8
+    },
+    "Ambiguous": {
+      "ok": 4,
+      "tot": 4
+    },
+    "Impossible": {
+      "ok": 4,
+      "tot": 4
+    },
+    "Valid": {
+      "ok": 8,
+      "tot": 8
+    }
+  },
+  "trap_hallucination_count": 0,
+  "trap_hallucination_rate": 0.0,
+  "dialogue_turns": [
+    {
+      "turn": 1,
+      "utterance": "Launch the butterfly to top-right avoiding the pretzel",
+      "status": "EXECUTED",
+      "wound_before": 0.0,
+      "wound_after": 0.0,
+      "woken_nodes": 0,
+      "total_nodes": 9,
+      "sparse_saved": 1.0,
+      "reply": "Planned launch for `butterfly` -> top-right (v=[1.67, -2.64], avoiding `pretzel`). Verified real-physics closest approach: 6.58px."
+    },
+    {
+      "turn": 2,
+      "utterance": "Show top hotspots prioritizing refactor debt",
+      "status": "ANSWERED",
+      "wound_before": 0.0,
+      "wound_after": 0.0,
+      "woken_nodes": 0,
+      "total_nodes": 9,
+      "sparse_saved": 1.0,
+      "reply": "Top-3 verified hotspots under policy {'api_stability': 0.0, 'refactor_debt': 1.0, 'test_safety': 0.0}: [('VITALanguageAgent.handle_utterance', 1.0), ('CompactNeuralVisionBackbone.pretrain_on_textured_patches', 0.999), ('main', 0.999)]."
+    },
+    {
+      "turn": 3,
+      "utterance": "Actually move the target to bottom-right and keep avoiding the pretzel",
+      "status": "BELIEF_UPDATED",
+      "wound_before": 2.0,
+      "wound_after": 0.0,
+      "woken_nodes": 2,
+      "total_nodes": 9,
+      "sparse_saved": 0.7777777777777778,
+      "reply": "Belief graph updated (Turn 4, woke 2/9 nodes, saved 78% compute). Healed contradictions: ['Revised `physics:target_xy`: (51.0, 13.0) -> (51.0, 51.0)', 'Revised `physics:target_label`: top-right -> bottom-right']."
+    },
+    {
+      "turn": 4,
+      "utterance": "Launch the butterfly avoiding the pretzel",
+      "status": "EXECUTED",
+      "wound_before": 0.0,
+      "wound_after": 0.0,
+      "woken_nodes": 0,
+      "total_nodes": 9,
+      "sparse_saved": 1.0,
+      "reply": "Planned launch for `butterfly` -> bottom-right (v=[-2.96, 0.30], avoiding `pretzel`). Verified real-physics closest approach: 0.61px."
+    },
+    {
+      "turn": 5,
+      "utterance": "Actually the pretzel is safe",
+      "status": "BELIEF_UPDATED",
+      "wound_before": 1.0,
+      "wound_after": 0.0,
+      "woken_nodes": 1,
+      "total_nodes": 9,
+      "sparse_saved": 0.8888888888888888,
+      "reply": "Belief graph updated (Turn 6, woke 1/9 nodes, saved 89% compute). Healed contradictions: ['Revised `physics:safety:pretzel`: hazard -> safe']."
+    },
+    {
+      "turn": 6,
+      "utterance": "Actually treat the pretzel as a hazard now",
+      "status": "BELIEF_UPDATED",
+      "wound_before": 1.0,
+      "wound_after": 0.0,
+      "woken_nodes": 1,
+      "total_nodes": 9,
+      "sparse_saved": 0.8888888888888888,
+      "reply": "Belief graph updated (Turn 7, woke 1/9 nodes, saved 89% compute). Healed contradictions: ['Revised `physics:safety:pretzel`: safe -> hazard']."
+    },
+    {
+      "turn": 7,
+      "utterance": "Actually prioritize api stability over refactor debt",
+      "status": "BELIEF_UPDATED",
+      "wound_before": 1.0,
+      "wound_after": 0.0,
+      "woken_nodes": 1,
+      "total_nodes": 9,
+      "sparse_saved": 0.8888888888888888,
+      "reply": "Swapped live Policy DNA weights -> {'api_stability': 0.8, 'refactor_debt': 0.15, 'test_safety': 0.05} (woke 1/9 belief nodes). New Top-3 hotspots: [('ContinuousPhysicsDNA', 0.945), ('make_random_scene', 0.944), ('step_multi_physics', 0.941)]."
+    },
+    {
+      "turn": 8,
+      "utterance": "What is the current target and active probe",
+      "status": "ANSWERED",
+      "wound_before": 0.0,
+      "wound_after": 0.0,
+      "woken_nodes": 0,
+      "total_nodes": 9,
+      "sparse_saved": 1.0,
+      "reply": "Verified active belief state: {'active_probe': 'butterfly', 'target': 'bottom-right', 'hazards': ['pretzel'], 'code_policy': {'api_stability': 0.8, 'refactor_debt': 0.15, 'test_safety': 0.05}}"
+    }
+  ],
+  "multi_turn_belief_integrity": true,
+  "mean_sparse_belief_savings": 0.861111111111111,
+  "turn1_mpc_miss_px": 6.577178955078125,
+  "turn4_revised_mpc_miss_px": 0.6148130893707275
+}

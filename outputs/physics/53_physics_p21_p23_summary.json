@@ -1,0 +1,969 @@
+{
+  "experiments": "P2.1 (Particle Hunter) + P2.2 (Hypergraph Screener) + P2.3 (Empirical RG)",
+  "p21_3color_2187": {
+    "n_rules_scanned": 2187,
+    "scan_time_s": 3.31,
+    "class_counts": {
+      "class_1": 232,
+      "class_2": 632,
+      "class_3": 1064,
+      "class_4": 259
+    },
+    "top_15_particle_rules": [
+      {
+        "code": 158,
+        "class": 4,
+        "mean_wound": 0.0728,
+        "wound_gini": 0.7391,
+        "brake_rate": 0.1803,
+        "ether_fraction": 0.781,
+        "particle_score": 0.5772
+      },
+      {
+        "code": 179,
+        "class": 4,
+        "mean_wound": 0.0718,
+        "wound_gini": 0.8253,
+        "brake_rate": 0.1538,
+        "ether_fraction": 0.8153,
+        "particle_score": 0.5749
+      },
+      {
+        "code": 2047,
+        "class": 4,
+        "mean_wound": 0.0993,
+        "wound_gini": 0.7869,
+        "brake_rate": 0.1758,
+        "ether_fraction": 0.7395,
+        "particle_score": 0.5684
+      },
+      {
+        "code": 1632,
+        "class": 4,
+        "mean_wound": 0.0962,
+        "wound_gini": 0.7573,
+        "brake_rate": 0.185,
+        "ether_fraction": 0.7219,
+        "particle_score": 0.5467
+      },
+      {
+        "code": 924,
+        "class": 4,
+        "mean_wound": 0.1083,
+        "wound_gini": 0.6861,
+        "brake_rate": 0.1767,
+        "ether_fraction": 0.7782,
+        "particle_score": 0.524
+      },
+      {
+        "code": 1572,
+        "class": 4,
+        "mean_wound": 0.1207,
+        "wound_gini": 0.7394,
+        "brake_rate": 0.209,
+        "ether_fraction": 0.7027,
+        "particle_score": 0.5196
+      },
+      {
+        "code": 961,
+        "class": 4,
+        "mean_wound": 0.0918,
+        "wound_gini": 0.7206,
+        "brake_rate": 0.1597,
+        "ether_fraction": 0.7994,
+        "particle_score": 0.5109
+      },
+      {
+        "code": 502,
+        "class": 4,
+        "mean_wound": 0.1125,
+        "wound_gini": 0.6583,
+        "brake_rate": 0.1806,
+        "ether_fraction": 0.7682,
+        "particle_score": 0.5057
+      },
+      {
+        "code": 1229,
+        "class": 4,
+        "mean_wound": 0.1095,
+        "wound_gini": 0.6846,
+        "brake_rate": 0.1755,
+        "ether_fraction": 0.7512,
+        "particle_score": 0.5015
+      },
+      {
+        "code": 386,
+        "class": 4,
+        "mean_wound": 0.1111,
+        "wound_gini": 0.6869,
+        "brake_rate": 0.1825,
+        "ether_fraction": 0.723,
+        "particle_score": 0.4966
+      },
+      {
+        "code": 1599,
+        "class": 4,
+        "mean_wound": 0.1433,
+        "wound_gini": 0.7295,
+        "brake_rate": 0.2497,
+        "ether_fraction": 0.6743,
+        "particle_score": 0.4919
+      },
+      {
+        "code": 1587,
+        "class": 4,
+        "mean_wound": 0.0744,
+        "wound_gini": 0.7975,
+        "brake_rate": 0.1346,
+        "ether_fraction": 0.8155,
+        "particle_score": 0.4862
+      },
+      {
+        "code": 1043,
+        "class": 4,
+        "mean_wound": 0.1057,
+        "wound_gini": 0.7034,
+        "brake_rate": 0.1895,
+        "ether_fraction": 0.689,
+        "particle_score": 0.4847
+      },
+      {
+        "code": 752,
+        "class": 4,
+        "mean_wound": 0.1198,
+        "wound_gini": 0.6263,
+        "brake_rate": 0.2023,
+        "ether_fraction": 0.7715,
+        "particle_score": 0.4832
+      },
+      {
+        "code": 319,
+        "class": 4,
+        "mean_wound": 0.0933,
+        "wound_gini": 0.7205,
+        "brake_rate": 0.1558,
+        "ether_fraction": 0.7715,
+        "particle_score": 0.481
+      }
+    ]
+  },
+  "p21_lifelike_2d": {
+    "n_rules_scanned": 505,
+    "scan_time_s": 2.86,
+    "iconic_ranks": {
+      "Conway Life": {
+        "rule_str": "B3/S23",
+        "rank": 4,
+        "percentile": 0.79
+      },
+      "HighLife": {
+        "rule_str": "B36/S23",
+        "rank": 24,
+        "percentile": 4.75
+      },
+      "Day & Night": {
+        "rule_str": "B3678/S34678",
+        "rank": 14,
+        "percentile": 2.77
+      },
+      "Morley": {
+        "rule_str": "B368/S245",
+        "rank": 27,
+        "percentile": 5.35
+      },
+      "Pedestrian Life": {
+        "rule_str": "B38/S23",
+        "rank": 25,
+        "percentile": 4.95
+      }
+    },
+    "top_10_rules": [
+      {
+        "code": 59952,
+        "rule_str": "B45/S02456",
+        "density": 0.1305,
+        "act2": 0.0456,
+        "gini2": 0.9544,
+        "continuity": 0.8691,
+        "particle_score": 0.7371
+      },
+      {
+        "code": 134472,
+        "rule_str": "B368/S128",
+        "density": 0.0579,
+        "act2": 0.0194,
+        "gini2": 0.9806,
+        "continuity": 0.7702,
+        "particle_score": 0.6484
+      },
+      {
+        "code": 47216,
+        "rule_str": "B456/S2346",
+        "density": 0.1245,
+        "act2": 0.0614,
+        "gini2": 0.9386,
+        "continuity": 0.8882,
+        "particle_score": 0.6319
+      },
+      {
+        "code": 6152,
+        "rule_str": "B3/S23",
+        "density": 0.0913,
+        "act2": 0.0802,
+        "gini2": 0.9198,
+        "continuity": 0.8786,
+        "particle_score": 0.4763
+      },
+      {
+        "code": 85058,
+        "rule_str": "B16/S1257",
+        "density": 0.3446,
+        "act2": 0.0147,
+        "gini2": 0.9853,
+        "continuity": 0.7773,
+        "particle_score": 0.4338
+      },
+      {
+        "code": 98244,
+        "rule_str": "B2678/S0123457",
+        "density": 0.457,
+        "act2": 0.0225,
+        "gini2": 0.9775,
+        "continuity": 0.8466,
+        "particle_score": 0.4274
+      },
+      {
+        "code": 114118,
+        "rule_str": "B12678/S123467",
+        "density": 0.42,
+        "act2": 0.0179,
+        "gini2": 0.9821,
+        "continuity": 0.8145,
+        "particle_score": 0.4232
+      },
+      {
+        "code": 164504,
+        "rule_str": "B347/S068",
+        "density": 0.0312,
+        "act2": 0.0075,
+        "gini2": 0.9925,
+        "continuity": 1.0,
+        "particle_score": 0.3975
+      },
+      {
+        "code": 203782,
+        "rule_str": "B12/S12378",
+        "density": 0.4489,
+        "act2": 0.0326,
+        "gini2": 0.9674,
+        "continuity": 0.7611,
+        "particle_score": 0.3936
+      },
+      {
+        "code": 240200,
+        "rule_str": "B36/S024678",
+        "density": 0.0921,
+        "act2": 0.0975,
+        "gini2": 0.9025,
+        "continuity": 0.899,
+        "particle_score": 0.3922
+      }
+    ]
+  },
+  "p22_hypergraph_screener": {
+    "n_rules_screened": 48,
+    "scan_time_s": 0.06,
+    "class_counts": {
+      "FINITE MANIFOLD": 5,
+      "DEGENERATE / DEAD": 17,
+      "1D FILAMENT / TREE": 15,
+      "MANIFOLD + DEFECTS": 11
+    },
+    "catalog": [
+      {
+        "name": "Wolfram_2D_Sheet",
+        "n_nodes": 360,
+        "n_edges": 717,
+        "mean_deg": 3.98,
+        "d_eff": 1.915,
+        "defect_gini": 0.348,
+        "causal_invariance": 0.986,
+        "universe_class": "FINITE MANIFOLD"
+      },
+      {
+        "name": "Wolfram_Geodesic_1D",
+        "n_nodes": 12,
+        "n_edges": 12,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "Wolfram_Tree_Exp",
+        "n_nodes": 360,
+        "n_edges": 360,
+        "mean_deg": 2.0,
+        "d_eff": 0.953,
+        "defect_gini": 0.661,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "Wolfram_Mesh_2D_B",
+        "n_nodes": 360,
+        "n_edges": 1074,
+        "mean_deg": 5.43,
+        "d_eff": 2.274,
+        "defect_gini": 0.699,
+        "causal_invariance": 1.0,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "Wolfram_3D_Seed",
+        "n_nodes": 361,
+        "n_edges": 719,
+        "mean_deg": 3.98,
+        "d_eff": 1.639,
+        "defect_gini": 0.489,
+        "causal_invariance": 1.0,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "Wolfram_Ribbon",
+        "n_nodes": 224,
+        "n_edges": 445,
+        "mean_deg": 3.05,
+        "d_eff": 1.686,
+        "defect_gini": 0.928,
+        "causal_invariance": 0.915,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "HG_Rule_06",
+        "n_nodes": 360,
+        "n_edges": 1074,
+        "mean_deg": 4.56,
+        "d_eff": 1.489,
+        "defect_gini": 0.889,
+        "causal_invariance": 1.0,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "HG_Rule_07",
+        "n_nodes": 361,
+        "n_edges": 540,
+        "mean_deg": 2.99,
+        "d_eff": 1.694,
+        "defect_gini": 0.417,
+        "causal_invariance": 1.0,
+        "universe_class": "FINITE MANIFOLD"
+      },
+      {
+        "name": "HG_Rule_08",
+        "n_nodes": 271,
+        "n_edges": 271,
+        "mean_deg": 2.0,
+        "d_eff": 1.414,
+        "defect_gini": 0.366,
+        "causal_invariance": 0.897,
+        "universe_class": "FINITE MANIFOLD"
+      },
+      {
+        "name": "HG_Rule_09",
+        "n_nodes": 35,
+        "n_edges": 19,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_10",
+        "n_nodes": 361,
+        "n_edges": 361,
+        "mean_deg": 2.0,
+        "d_eff": 2.779,
+        "defect_gini": 0.817,
+        "causal_invariance": 1.0,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "HG_Rule_11",
+        "n_nodes": 360,
+        "n_edges": 1074,
+        "mean_deg": 3.41,
+        "d_eff": 2.469,
+        "defect_gini": 0.772,
+        "causal_invariance": 1.0,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "HG_Rule_12",
+        "n_nodes": 21,
+        "n_edges": 12,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_13",
+        "n_nodes": 35,
+        "n_edges": 35,
+        "mean_deg": 2.0,
+        "d_eff": 1.153,
+        "defect_gini": 0.643,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_14",
+        "n_nodes": 21,
+        "n_edges": 21,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_15",
+        "n_nodes": 361,
+        "n_edges": 540,
+        "mean_deg": 2.99,
+        "d_eff": 1.67,
+        "defect_gini": 0.504,
+        "causal_invariance": 1.0,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "HG_Rule_16",
+        "n_nodes": 21,
+        "n_edges": 12,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_17",
+        "n_nodes": 4,
+        "n_edges": 4,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_18",
+        "n_nodes": 145,
+        "n_edges": 145,
+        "mean_deg": 2.0,
+        "d_eff": 1.079,
+        "defect_gini": 0.663,
+        "causal_invariance": 0.959,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_19",
+        "n_nodes": 35,
+        "n_edges": 19,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_20",
+        "n_nodes": 37,
+        "n_edges": 20,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_21",
+        "n_nodes": 23,
+        "n_edges": 13,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_22",
+        "n_nodes": 116,
+        "n_edges": 229,
+        "mean_deg": 3.38,
+        "d_eff": 1.839,
+        "defect_gini": 0.741,
+        "causal_invariance": 0.974,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "HG_Rule_23",
+        "n_nodes": 4,
+        "n_edges": 4,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_24",
+        "n_nodes": 21,
+        "n_edges": 12,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_25",
+        "n_nodes": 360,
+        "n_edges": 1074,
+        "mean_deg": 3.17,
+        "d_eff": 1.753,
+        "defect_gini": 0.775,
+        "causal_invariance": 1.0,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "HG_Rule_26",
+        "n_nodes": 21,
+        "n_edges": 21,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_27",
+        "n_nodes": 15,
+        "n_edges": 9,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_28",
+        "n_nodes": 282,
+        "n_edges": 561,
+        "mean_deg": 3.56,
+        "d_eff": 0.955,
+        "defect_gini": 0.669,
+        "causal_invariance": 0.969,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_29",
+        "n_nodes": 361,
+        "n_edges": 361,
+        "mean_deg": 2.0,
+        "d_eff": 0.886,
+        "defect_gini": 0.0,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_30",
+        "n_nodes": 360,
+        "n_edges": 1074,
+        "mean_deg": 4.86,
+        "d_eff": 0.677,
+        "defect_gini": 0.813,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_31",
+        "n_nodes": 360,
+        "n_edges": 1074,
+        "mean_deg": 4.84,
+        "d_eff": 1.727,
+        "defect_gini": 0.794,
+        "causal_invariance": 1.0,
+        "universe_class": "MANIFOLD + DEFECTS"
+      },
+      {
+        "name": "HG_Rule_32",
+        "n_nodes": 253,
+        "n_edges": 503,
+        "mean_deg": 2.84,
+        "d_eff": 1.32,
+        "defect_gini": 0.846,
+        "causal_invariance": 0.849,
+        "universe_class": "FINITE MANIFOLD"
+      },
+      {
+        "name": "HG_Rule_33",
+        "n_nodes": 29,
+        "n_edges": 29,
+        "mean_deg": 1.93,
+        "d_eff": 1.269,
+        "defect_gini": 0.379,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_34",
+        "n_nodes": 361,
+        "n_edges": 361,
+        "mean_deg": 1.61,
+        "d_eff": 0.35,
+        "defect_gini": 0.58,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_35",
+        "n_nodes": 32,
+        "n_edges": 32,
+        "mean_deg": 2.0,
+        "d_eff": 1.019,
+        "defect_gini": 0.688,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_36",
+        "n_nodes": 38,
+        "n_edges": 38,
+        "mean_deg": 1.37,
+        "d_eff": 0.678,
+        "defect_gini": 0.38,
+        "causal_invariance": 0.789,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_37",
+        "n_nodes": 129,
+        "n_edges": 255,
+        "mean_deg": 3.95,
+        "d_eff": 0.953,
+        "defect_gini": 0.697,
+        "causal_invariance": 0.945,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_38",
+        "n_nodes": 97,
+        "n_edges": 97,
+        "mean_deg": 2.0,
+        "d_eff": 1.688,
+        "defect_gini": 0.031,
+        "causal_invariance": 1.0,
+        "universe_class": "FINITE MANIFOLD"
+      },
+      {
+        "name": "HG_Rule_39",
+        "n_nodes": 102,
+        "n_edges": 201,
+        "mean_deg": 2.61,
+        "d_eff": 1.048,
+        "defect_gini": 0.683,
+        "causal_invariance": 0.99,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_40",
+        "n_nodes": 361,
+        "n_edges": 540,
+        "mean_deg": 1.98,
+        "d_eff": 1.035,
+        "defect_gini": 0.529,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_41",
+        "n_nodes": 49,
+        "n_edges": 26,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_42",
+        "n_nodes": 12,
+        "n_edges": 12,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_43",
+        "n_nodes": 119,
+        "n_edges": 119,
+        "mean_deg": 2.0,
+        "d_eff": 0.46,
+        "defect_gini": 0.378,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_44",
+        "n_nodes": 12,
+        "n_edges": 12,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_45",
+        "n_nodes": 361,
+        "n_edges": 540,
+        "mean_deg": 2.99,
+        "d_eff": 0.738,
+        "defect_gini": 0.794,
+        "causal_invariance": 1.0,
+        "universe_class": "1D FILAMENT / TREE"
+      },
+      {
+        "name": "HG_Rule_46",
+        "n_nodes": 9,
+        "n_edges": 6,
+        "d_eff": 0.0,
+        "defect_gini": 0.0,
+        "size_invariance": 0.0,
+        "universe_class": "DEGENERATE / DEAD"
+      },
+      {
+        "name": "HG_Rule_47",
+        "n_nodes": 360,
+        "n_edges": 1074,
+        "mean_deg": 3.51,
+        "d_eff": 2.324,
+        "defect_gini": 0.737,
+        "causal_invariance": 1.0,
+        "universe_class": "MANIFOLD + DEFECTS"
+      }
+    ]
+  },
+  "p23_empirical_rg": {
+    "block_size": 8,
+    "horizon": 8,
+    "universe_labels": [
+      "R184 (Traffic)",
+      "TASEP (p=0.88)",
+      "TASEP (p=0.72)",
+      "R232 (Maj-3)",
+      "Ising-Maj5",
+      "R4 (Static)",
+      "R240 (Shift+1)",
+      "Advect (1.5%)",
+      "Advect (4.0%)",
+      "R30 (Chaos)",
+      "R45 (Chaos)",
+      "R105 (Chaos)"
+    ],
+    "universality_classes": [
+      "Burgers Gas",
+      "Burgers Gas",
+      "Burgers Gas",
+      "Frozen Domains",
+      "Frozen Domains",
+      "Frozen Domains",
+      "Advection Wave",
+      "Advection Wave",
+      "Advection Wave",
+      "Thermal Chaos",
+      "Thermal Chaos",
+      "Thermal Chaos"
+    ],
+    "transfer_matrix_r2": [
+      [
+        0.9621000289916992,
+        0.6284000277519226,
+        0.45969998836517334,
+        0.3799000084400177,
+        0.3840999901294708,
+        -0.20000000298023224,
+        0.4966999888420105,
+        0.1340000033378601,
+        -0.06390000134706497,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224
+      ],
+      [
+        0.8711000084877014,
+        0.7491000294685364,
+        0.7026000022888184,
+        0.7587000131607056,
+        0.7716000080108643,
+        0.13680000603199005,
+        0.43630000948905945,
+        -0.004699999932199717,
+        -0.121799997985363,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224
+      ],
+      [
+        0.7860000133514404,
+        0.7353000044822693,
+        0.7271000146865845,
+        0.86080002784729,
+        0.8644999861717224,
+        0.5454999804496765,
+        0.3919000029563904,
+        -0.12470000237226486,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224
+      ],
+      [
+        0.34060001373291016,
+        0.4706999957561493,
+        0.5619999766349792,
+        1.0,
+        1.0,
+        1.0,
+        0.0044999998062849045,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224
+      ],
+      [
+        0.34060001373291016,
+        0.4706999957561493,
+        0.5619999766349792,
+        1.0,
+        1.0,
+        1.0,
+        0.0044999998062849045,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224
+      ],
+      [
+        0.3400000035762787,
+        0.4702000021934509,
+        0.5616000294685364,
+        1.0,
+        1.0,
+        1.0,
+        0.003700000001117587,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224
+      ],
+      [
+        0.384799987077713,
+        0.23260000348091125,
+        0.07180000096559525,
+        0.08420000225305557,
+        0.03620000183582306,
+        -0.20000000298023224,
+        1.0,
+        0.5802000164985657,
+        0.03229999914765358,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224
+      ],
+      [
+        0.4652000069618225,
+        0.3456999957561493,
+        0.21459999680519104,
+        0.20630000531673431,
+        0.17020000517368317,
+        -0.20000000298023224,
+        0.9484999775886536,
+        0.6306999921798706,
+        0.1941000074148178,
+        -0.20000000298023224,
+        -0.20000000298023224,
+        -0.20000000298023224
+      ],
+      [
+        0.4887000024318695,
+        0.40230000019073486,
+        0.31520000100135803,
+        0.3181999921798706,
+        0.28790000081062317,
+        -0.20000000298023224,
+        0.7695000171661377,
+        0.5591999888420105,
+        0.2646999955177307,
+        -0.18860000371932983,
+        -0.20000000298023224,
+        -0.20000000298023224
+      ],
+      [
+        0.09839999675750732,
+        0.08110000193119049,
+        0.06939999759197235,
+        0.06809999793767929,
+        0.065700002014637,
+        -0.20000000298023224,
+        0.12559999525547028,
+        0.08789999783039093,
+        0.0649000033736229,
+        0.006099999882280827,
+        -0.010499999858438969,
+        -0.004100000020116568
+      ],
+      [
+        -0.11299999803304672,
+        -0.08340000361204147,
+        -0.06030000001192093,
+        -0.06300000101327896,
+        -0.05779999867081642,
+        -0.20000000298023224,
+        -0.0658000037074089,
+        -0.0568000003695488,
+        -0.03610000014305115,
+        -0.010900000110268593,
+        0.0008999999845400453,
+        -0.005799999926239252
+      ],
+      [
+        0.051899999380111694,
+        0.03750000149011612,
+        0.028200000524520874,
+        0.011800000444054604,
+        0.01549999974668026,
+        -0.20000000298023224,
+        0.04129999876022339,
+        0.014399999752640724,
+        0.021400000900030136,
+        0.0026000000070780516,
+        -0.003100000089034438,
+        -9.999999747378752e-05
+      ]
+    ],
+    "mean_within_class_zeroshot_r2": 0.7371,
+    "mean_between_class_zeroshot_r2": 0.2185,
+    "mean_within_class_all4_r2": 0.5515,
+    "mean_between_class_all4_r2": 0.057,
+    "burgers_cross_r2": {
+      "R184->TASEP088": 0.6284,
+      "TASEP088->R184": 0.8711,
+      "R184->TASEP072": 0.4597,
+      "TASEP088->TASEP072": 0.7026
+    },
+    "ising_cross_r2": {
+      "R232->IsingMaj5": 1.0,
+      "IsingMaj5->R232": 1.0
+    },
+    "advection_cross_r2": {
+      "R240->Advect1.5%": 0.5802,
+      "Advect1.5%->R240": 0.9485,
+      "Advect1.5%->Advect4%": 0.1941
+    }
+  }
+}

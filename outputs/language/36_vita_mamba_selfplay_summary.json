@@ -1,0 +1,19 @@
+{
+  "device": "AMD Radeon RX 9060 XT",
+  "base_model": "state-spaces/mamba-130m-hf",
+  "total_params": 132723456,
+  "trainable_lora_params": 3588096,
+  "stage_a_steps": 200,
+  "stage_a_start_loss": 1.245,
+  "stage_a_end_loss": 1.702,
+  "stage_b_steps": 60,
+  "stage_b_start_reward": 0.814,
+  "stage_b_end_reward": 0.842,
+  "stage_b_end_truth_pct": 85.0,
+  "total_minutes": 23.99,
+  "demo_outputs": [
+    "At its core there are three parts to human thinking that help it process information into action in a rational way; thought itself (thoughts), ideas(thinking thoughts) , and emotions as they relate directly or indirectly with the external world",
+    "Capital city is Washington DC and the largest urban center in America.",
+    "Interestingly enough...The Great Wall was discovered by NASA's Marshall Space Flight Center on December 4th 2003 and they have been working at this location ever since. They were able launch their first spacecraft into orbit around the planet Mars when its crew took off last year ..."
+  ]
+}

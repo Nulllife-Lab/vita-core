@@ -1,0 +1,254 @@
+{
+  "overall": {
+    "passed": 28,
+    "total": 28,
+    "pct": 100.0,
+    "mean_latency_ms": 1873.13
+  },
+  "features": {
+    "F1_semantic_space": {
+      "passed": 4,
+      "total": 4,
+      "pct": 100.0,
+      "mean_ms": 7153.72
+    },
+    "F2_multihop_chains": {
+      "passed": 4,
+      "total": 4,
+      "pct": 100.0,
+      "mean_ms": 1361.35
+    },
+    "F3_discourse_memory": {
+      "passed": 6,
+      "total": 6,
+      "pct": 100.0,
+      "mean_ms": 2409.71
+    },
+    "F4_answer_distillation": {
+      "passed": 3,
+      "total": 3,
+      "pct": 100.0,
+      "mean_ms": 518.06
+    },
+    "F5_commonsense_causal": {
+      "passed": 5,
+      "total": 5,
+      "pct": 100.0,
+      "mean_ms": 0.35
+    },
+    "F6_episodic_and_style": {
+      "passed": 3,
+      "total": 3,
+      "pct": 100.0,
+      "mean_ms": 1428.81,
+      "concise_shift": [
+        0.0,
+        0.77
+      ]
+    },
+    "F7_curiosity_learning": {
+      "passed": 3,
+      "total": 3,
+      "pct": 100.0,
+      "mean_ms": 76.47
+    }
+  },
+  "rows": [
+    {
+      "feature": "F1_Semantic",
+      "check": "Tell me about the Red Planet",
+      "ok": true,
+      "latency_ms": 22897.07,
+      "preview": "Mars is the fourth planet from the Sun in the Solar System and the second-smallest planet. Mars is a terrestrial planet with polar ice caps of frozen water and carbon dioxide. It h"
+    },
+    {
+      "feature": "F1_Semantic",
+      "check": "What is the Big Apple?",
+      "ok": true,
+      "latency_ms": 916.56,
+      "preview": "\"The Big Apple\" is a nickname for New York City. It was first popularized in the 1920s by John J. Fitz Gerald, a sportswriter for the New York Morning Telegraph. Its popularity sin"
+    },
+    {
+      "feature": "F1_Semantic",
+      "check": "What green pigment makes plant leaves green?",
+      "ok": true,
+      "latency_ms": 3147.96,
+      "preview": "Chlorophyll is a pigment that gives plants their green colour. Chlorophyll is a chemical in the chloroplasts of plants. It allows plants to absorb and use light. Energy from the li"
+    },
+    {
+      "feature": "F1_Semantic",
+      "check": "What organ pumps blood through the human body?",
+      "ok": true,
+      "latency_ms": 1653.3,
+      "preview": "The heart is an organ found in every vertebrate. It is a very strong muscle. It is on the left side of the body in humans and is about the size of a fist. It pumps blood throughout"
+    },
+    {
+      "feature": "F2_MultiHop",
+      "check": "What river flows through the capital of France?",
+      "ok": true,
+      "latency_ms": 2524.49,
+      "preview": "Paris: The Seine river runs through the oldest part of Paris, and divides it into two parts, known as the Left Bank and the Right Bank."
+    },
+    {
+      "feature": "F2_MultiHop",
+      "check": "What country was the discoverer of penicillin born in?",
+      "ok": true,
+      "latency_ms": 879.18,
+      "preview": "Alexander Fleming: Sir Alexander Fleming (6 August 1881 \u2013 11 March 1955) was a Scottish biologist and pharmacologist."
+    },
+    {
+      "feature": "F2_MultiHop",
+      "check": "When was the inventor of the telephone born?",
+      "ok": true,
+      "latency_ms": 634.76,
+      "preview": "Alexander Graham Bell: Alexander Graham Bell (March 3, 1847 - August 2, 1922) was a Scottish-born British-Canadian-American teacher, scientist, and inventor."
+    },
+    {
+      "feature": "F2_MultiHop",
+      "check": "What is the population of the capital of Japan?",
+      "ok": true,
+      "latency_ms": 1406.99,
+      "preview": "Tokyo: As of 2005, the regular population in those three areas was only 326,000 at night, but there are 2.4 million in those areas during the day."
+    },
+    {
+      "feature": "F3_Discourse",
+      "check": "Implicit carryover: Japan -> What is the capital?",
+      "ok": true,
+      "latency_ms": 1057.72,
+      "preview": "Tokyo is the capital of Japan and its biggest city."
+    },
+    {
+      "feature": "F3_Discourse",
+      "check": "Predicate swap: capital(France) -> What about Germany?",
+      "ok": true,
+      "latency_ms": 2689.89,
+      "preview": "During this time, the capital city of Berlin was divided into a west and an east part. The capital city of Berlin was divided between the two by the Berlin Wall."
+    },
+    {
+      "feature": "F3_Discourse",
+      "check": "Predicate swap: -> And Australia?",
+      "ok": true,
+      "latency_ms": 3718.8,
+      "preview": "Its capital city is Canberra, and its largest city is Sydney. The two major mainland territories are the Northern Territory (which is huge) and the Australian Capital Territory (AC"
+    },
+    {
+      "feature": "F3_Discourse",
+      "check": "Disambiguation: No, I meant Python the snake",
+      "ok": true,
+      "latency_ms": 6991.11,
+      "preview": "Got it \u2014 switching focus to Python: Python is the name given to a genus of constricting snakes. Such snakes are not venomous. its family is the Pythonidae."
+    },
+    {
+      "feature": "F3_Discourse",
+      "check": "Reframing: Make it shorter",
+      "ok": true,
+      "latency_ms": 0.45,
+      "preview": "Photosynthesis (TL;DR): Photosynthesis is how plants and some microorganisms make carbohydrates."
+    },
+    {
+      "feature": "F3_Discourse",
+      "check": "Reframing: Give me bullet points",
+      "ok": true,
+      "latency_ms": 0.3,
+      "preview": "Key verified facts on Photosynthesis:\n\u2022 Photosynthesis is how plants and some microorganisms make carbohydrates.\n\u2022 It is an endothermic (takes in heat) chemical process which uses "
+    },
+    {
+      "feature": "F4_Distill",
+      "check": "No boilerplate on capital of France",
+      "ok": true,
+      "latency_ms": 511.8,
+      "preview": "The capital of France is Paris. Paris (1661-1682) Paris is the official capital, but Louis XIV disputed that Versalles will be the politic centre."
+    },
+    {
+      "feature": "F4_Distill",
+      "check": "No boilerplate on Is Tokyo capital of Japan",
+      "ok": true,
+      "latency_ms": 441.21,
+      "preview": "The capital of Japan is Tokyo. In the course of history, the national capital has been in many locations other than Tokyo."
+    },
+    {
+      "feature": "F4_Distill",
+      "check": "No redundant duplicate sentence on capital of Japan",
+      "ok": true,
+      "latency_ms": 601.18,
+      "preview": "Japan's capital in a nutshell refers to the main street of Tokyo."
+    },
+    {
+      "feature": "F5_Commonsense",
+      "check": "Why do onions make you cry?",
+      "ok": true,
+      "latency_ms": 0.5,
+      "preview": "Cutting an onion breaks its cells and releases enzymes that produce a volatile sulfur gas (syn-propanethial-S-oxide). When that gas reaches the moisture on your eyes, it forms a mi"
+    },
+    {
+      "feature": "F5_Commonsense",
+      "check": "Why is the sky blue?",
+      "ok": true,
+      "latency_ms": 0.32,
+      "preview": "Sunlight contains all colors, and molecules in Earth's atmosphere scatter shorter wavelengths (blue and violet) far more strongly than longer wavelengths (red) \u2014 a process called R"
+    },
+    {
+      "feature": "F5_Commonsense",
+      "check": "Why does ice float on water?",
+      "ok": true,
+      "latency_ms": 0.29,
+      "preview": "When water freezes, hydrogen bonds lock water molecules into an open hexagonal crystal lattice that takes up about 9% more volume than liquid water. Because ice is less dense than "
+    },
+    {
+      "feature": "F5_Commonsense",
+      "check": "What is a hammer used for?",
+      "ok": true,
+      "latency_ms": 0.33,
+      "preview": "A hammer is a handheld impact tool used for driving nails into wood, fitting parts together, forging metal, or prying nails out with a claw head."
+    },
+    {
+      "feature": "F5_Commonsense",
+      "check": "I'm tired and have a big exam tomorrow, what should I do?",
+      "ok": true,
+      "latency_ms": 0.33,
+      "preview": "When you're tired before a big exam, prioritize sleep over all-night cramming \u2014 memory consolidation happens during sleep and fatigue hurts recall. Do a focused 25-minute active-re"
+    },
+    {
+      "feature": "F6_EpisodicStyle",
+      "check": "Cross-session recall: What were we talking about earlier?",
+      "ok": true,
+      "latency_ms": 0.34,
+      "preview": "Earlier in our conversations, we discussed: exam stress and fatigue, hammer, ice floats, blue sky, onions crying, Japan."
+    },
+    {
+      "feature": "F6_EpisodicStyle",
+      "check": "Cross-session recall: Did we talk about Mars?",
+      "ok": true,
+      "latency_ms": 0.28,
+      "preview": "Yes \u2014 in our episodic memory you asked \"Tell me about Mars\" (topic: Mars)."
+    },
+    {
+      "feature": "F6_EpisodicStyle",
+      "check": "Online NNLS style adapt concise: 0.00 -> 0.77",
+      "ok": true,
+      "latency_ms": 2143.06,
+      "preview": "weights={'concise_engineer': 0.7696, 'warm_mentor': 0.2144, 'urgent_ops': 0.0159}"
+    },
+    {
+      "feature": "F7_CuriosityLearn",
+      "check": "Active curiosity capture without 'Remember that'",
+      "ok": true,
+      "latency_ms": 0.75,
+      "preview": "Thanks for teaching me! I've stored `project, helios` (project, helios: It is an offline edge robotics controller written in Rust.) in permanent personal memory with 0.0% forgettin"
+    },
+    {
+      "feature": "F7_CuriosityLearn",
+      "check": "Recall curiosity-taught fact: Project Helios",
+      "ok": true,
+      "latency_ms": 65.7,
+      "preview": "project, helios: project, helios: It is an offline edge robotics controller written in Rust."
+    },
+    {
+      "feature": "F7_CuriosityLearn",
+      "check": "Natural correction: Actually, my favorite language is Rust",
+      "ok": true,
+      "latency_ms": 162.95,
+      "preview": "my favorite programming language: my favorite programming language is Rust."
+    }
+  ]
+}

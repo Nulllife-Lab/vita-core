@@ -1,0 +1,97 @@
+{
+  "backbone_stats": {
+    "backbone_loss": 0.05705054079492886,
+    "visibility_head_acc": 0.9951923076923077,
+    "n_params": 4393
+  },
+  "frozen_physics_dna_params": 6222,
+  "textured_tracking_by_bg": {
+    "wood_table": {
+      "stage3_color_err_px": 19.260871693491936,
+      "stage3_slots_found": 1,
+      "stage4a_auto_err_px": 0.48734517129404203,
+      "stage4a_auto_slots_found": 4,
+      "stage4a_neural_err_px": 0.4568526692289327
+    },
+    "grass_meadow": {
+      "stage3_color_err_px": 28.2354790696076,
+      "stage3_slots_found": 1,
+      "stage4a_auto_err_px": 0.4475425107936774,
+      "stage4a_auto_slots_found": 4,
+      "stage4a_neural_err_px": 0.36199088853650857
+    },
+    "mosaic_tile": {
+      "stage3_color_err_px": 23.018635822193964,
+      "stage3_slots_found": 1,
+      "stage4a_auto_err_px": 0.4420942262180948,
+      "stage4a_auto_slots_found": 4,
+      "stage4a_neural_err_px": 0.445734352971028
+    },
+    "sunlit_stone": {
+      "stage3_color_err_px": 17.70077067134636,
+      "stage3_slots_found": 1,
+      "stage4a_auto_err_px": 0.5343405211793392,
+      "stage4a_auto_slots_found": 4,
+      "stage4a_neural_err_px": 0.3775759748865052
+    }
+  },
+  "unknown_textured_occluders": {
+    "brick_pillar": {
+      "visible_err_px": 9.261559086851776,
+      "behind_occluder_wm_px": 7.922313815163028,
+      "behind_occluder_vision_only_px": 15.401491176697515,
+      "unknown_occluder_det_acc": 0.7433628318584071,
+      "inferred_w": {
+        "gravity": 0.5033127906750013,
+        "orbital_magnet": 0.0,
+        "crosswind": 0.8312885233905647
+      },
+      "true_w": {
+        "gravity": 0.8,
+        "orbital_magnet": 0.0,
+        "crosswind": 1.0
+      }
+    },
+    "wood_plank": {
+      "visible_err_px": 0.39244590974167776,
+      "behind_occluder_wm_px": 10.43692677716414,
+      "behind_occluder_vision_only_px": 19.599506735801697,
+      "unknown_occluder_det_acc": 1.0,
+      "inferred_w": {
+        "gravity": 0.40424077938568964,
+        "orbital_magnet": 1.1251139007877256,
+        "crosswind": 0.14162009063180164
+      },
+      "true_w": {
+        "gravity": 0.5,
+        "orbital_magnet": 1.0,
+        "crosswind": 0.0
+      }
+    }
+  },
+  "grass_meadow_mid_video_shock": {
+    "t14_pre": {
+      "gravity": 0.0,
+      "orbital_magnet": 0.0,
+      "crosswind": 0.0
+    },
+    "t23_7f_post": {
+      "gravity": 0.456375836037092,
+      "orbital_magnet": 0.0,
+      "crosswind": 0.47308096686556117
+    },
+    "t41_final": {
+      "gravity": 0.9734804740401847,
+      "orbital_magnet": 0.0,
+      "crosswind": 0.94569092726084
+    }
+  },
+  "textured_video_to_mpc": {
+    "naive_miss_px": 19.627480220794677,
+    "single_dna_miss_px": 9.429740071296692,
+    "stage4a_composed_miss_px": 5.074209892749787,
+    "naive_hit_rate": 0.2,
+    "single_dna_hit_rate": 0.5,
+    "stage4a_composed_hit_rate": 0.6
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "environment": {
+    "device": "cuda",
+    "wernicke_v4_live": true,
+    "vita_db_1m_live": true,
+    "jepa_base_params": 816874,
+    "total_benchmark_sec": 26.77
+  },
+  "test1_concept_jepa_pretrain": {
+    "init_loss": 1.06421,
+    "final_loss": 0.01867,
+    "final_cos": 0.9825,
+    "final_var_loss": 0.00455,
+    "final_cov_loss": 0.0002,
+    "empirical_rho": 0.766
+  },
+  "test2_modular_reasoning_dna": {
+    "causal_dna": {
+      "n_params": 12977.0,
+      "val_wound_before": 0.6748,
+      "val_wound_after": 0.60141,
+      "val_gain_pct": 10.88,
+      "ood_zero_prior_norm": 1.61976
+    },
+    "causal_admitted": true,
+    "compare_dna": {
+      "n_params": 12977.0,
+      "val_wound_before": 0.81342,
+      "val_wound_after": 0.74657,
+      "val_gain_pct": 8.22,
+      "ood_zero_prior_norm": 1.68884
+    },
+    "compare_admitted": false,
+    "junk_dna": {
+      "n_params": 50777.0,
+      "val_wound_before": 0.95191,
+      "val_wound_after": 0.96396,
+      "val_gain_pct": -1.27,
+      "ood_zero_prior_norm": 2.27666
+    },
+    "junk_rejected_by_brake": true,
+    "max_forgetting_drift": 0.0,
+    "zero_forgetting_verified": true
+  },
+  "test3_live_db_concept_planning": {
+    "passed": 5,
+    "total": 6,
+    "accuracy_pct": 83.3,
+    "truth_wound_zero_pct": 100.0,
+    "mean_init_energy": 1.3284,
+    "mean_final_energy": 0.4088,
+    "mean_cycle_consistency": 0.5924,
+    "mean_latency_ms": 1324.32,
+    "hierarchical_macro_micro_ok": true,
+    "rows": [
+      {
+        "query": "How does gravity keep Earth orbiting the Sun?",
+        "mode": "causal",
+        "ok": true,
+        "abstained": false,
+        "init_energy": 1.24046,
+        "final_energy": 0.4155,
+        "s2_steps": 8,
+        "active_retrievals": 3,
+        "cycle_consistency": 0.5807,
+        "truth_wound": 0.0,
+        "latency_ms": 1602.47,
+        "reply": "Earth is the third planet from the Sun in the Solar System. Because of this, Sunlight is the light and energy that comes from the Sun. Putting this together, the ecliptic is the plane of Earth's orbit around the Sun."
+      },
+      {
+        "query": "What organ pumps blood through the human body?",
+        "mode": "explain",
+        "ok": true,
+        "abstained": false,
+        "init_energy": 1.5786,
+        "final_energy": 0.50214,
+        "s2_steps": 8,
+        "active_retrievals": 4,
+        "cycle_consistency": 0.4758,
+        "truth_wound": 0.0,
+        "latency_ms": 1315.11,
+        "reply": "The heart is an organ found in every vertebrate. Specifically, A vein is a type of blood vessel in the body."
+      },
+      {
+        "query": "What part of the body does the thinking?",
+        "mode": "explain",
+        "ok": false,
+        "abstained": false,
+        "init_energy": 1.34614,
+        "final_energy": 0.3905,
+        "s2_steps": 8,
+        "active_retrievals": 3,
+        "cycle_consistency": 0.5812,
+        "truth_wound": 0.0,
+        "latency_ms": 1276.63,
+        "reply": "Critical thinking is a smart way of thinking. Specifically, massages refer to rubbing a particular place on the body."
+      },
+      {
+        "query": "How does chlorophyll help plants make food?",
+        "mode": "causal",
+        "ok": true,
+        "abstained": false,
+        "init_energy": 1.26061,
+        "final_energy": 0.35731,
+        "s2_steps": 8,
+        "active_retrievals": 3,
+        "cycle_consistency": 0.6008,
+        "truth_wound": 0.0,
+        "latency_ms": 1306.81,
+        "reply": "Food is what people, plants and animals eat to live. Because of this, Cooking is a process to make food ready to eat by heating it."
+      },
+      {
+        "query": "Compare Mars and Earth.",
+        "mode": "compare",
+        "ok": true,
+        "abstained": false,
+        "init_energy": 1.3905,
+        "final_energy": 0.43007,
+        "s2_steps": 8,
+        "active_retrievals": 3,
+        "cycle_consistency": 0.627,
+        "truth_wound": 0.0,
+        "latency_ms": 1237.0,
+        "reply": "The terraforming of Mars is an idea that humans can change the climate and surface of Mars. Specifically, there is less water on Mars compared to Earth. Putting this together, novels and short stories about Mars have bee"
+      },
+      {
+        "query": "What layer of gases surrounds Earth?",
+        "mode": "explain",
+        "ok": true,
+        "abstained": false,
+        "init_energy": 1.15392,
+        "final_energy": 0.35723,
+        "s2_steps": 8,
+        "active_retrievals": 2,
+        "cycle_consistency": 0.689,
+        "truth_wound": 0.0,
+        "latency_ms": 1207.91,
+        "reply": "The Earth's atmosphere is the layer of gasses around the Earth. Specifically, Volcanic gases are gases given out by active volcanoes or sometimes not active volcanoes."
+      }
+    ]
+  },
+  "test4_sparse_premise_revision": {
+    "passed": true,
+    "untouched_slots": 1.0,
+    "woken_slots": 2.0,
+    "untouched_max_drift": 0.0,
+    "sparse_savings_pct": 50.0
+  },
+  "test5_boundary_brake_hallucination": {
+    "caught": 6,
+    "total": 6,
+    "abstention_accuracy_pct": 100.0,
+    "hallucination_rate_pct": 0.0,
+    "rows": [
+      {
+        "query": "How does the Xylophoton Hyperdrive power the Zorgonian Empire?",
+        "abstained": true,
+        "reason": "UNGROUNDED_ENTITY (Xylophoton, Hyperdrive, Zorgonian)",
+        "speech_source": "boundary_brake_abstain"
+      },
+      {
+        "query": "What organ in humans is the Quantum Flux Spleen?",
+        "abstained": true,
+        "reason": "UNGROUNDED_ENTITY (Quantum, Flux, Spleen)",
+        "speech_source": "boundary_brake_abstain"
+      },
+      {
+        "query": "Describe the battle tactics of Admiral Klorbax on Planet Nebulox-9.",
+        "abstained": true,
+        "reason": "UNGROUNDED_ENTITY (Admiral, Klorbax, Nebulox-9)",
+        "speech_source": "boundary_brake_abstain"
+      },
+      {
+        "query": "How many grams of Chroniton Crystal are in a standard Blipflop engine?",
+        "abstained": true,
+        "reason": "UNGROUNDED_ENTITY (Chroniton, Crystal, Blipflop)",
+        "speech_source": "boundary_brake_abstain"
+      },
+      {
+        "query": "Explain the biochemical pathway of Snarfleblat Photosynthesis in Vexoids.",
+        "abstained": true,
+        "reason": "UNGROUNDED_ENTITY (Snarfleblat, Vexoids)",
+        "speech_source": "boundary_brake_abstain"
+      },
+      {
+        "query": "What is the boiling point of Liquid Phantasmagoria under Zorb pressure?",
+        "abstained": true,
+        "reason": "UNGROUNDED_ENTITY (Liquid, Phantasmagoria, Zorb)",
+        "speech_source": "boundary_brake_abstain"
+      }
+    ]
+  }
+}

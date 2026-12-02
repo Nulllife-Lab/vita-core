@@ -1,0 +1,76 @@
+{
+  "dna_library_64": {
+    "n_cores": 64,
+    "params_per_core": 1443,
+    "scaling": [
+      {
+        "K": 8,
+        "full_scan_ms": 2.649,
+        "routed_top4_ms": 1.635,
+        "speedup_x": 1.62,
+        "single_top4_recall_pct": 100.0,
+        "hybrid_any_recall_pct": 100.0,
+        "hybrid_both_recall_pct": 66.7,
+        "routed_rmse": 0.0038,
+        "full_rmse": 0.0039
+      },
+      {
+        "K": 16,
+        "full_scan_ms": 2.503,
+        "routed_top4_ms": 1.103,
+        "speedup_x": 2.27,
+        "single_top4_recall_pct": 100.0,
+        "hybrid_any_recall_pct": 83.3,
+        "hybrid_both_recall_pct": 66.7,
+        "routed_rmse": 0.0036,
+        "full_rmse": 0.004
+      },
+      {
+        "K": 32,
+        "full_scan_ms": 4.97,
+        "routed_top4_ms": 0.808,
+        "speedup_x": 6.15,
+        "single_top4_recall_pct": 95.8,
+        "hybrid_any_recall_pct": 100.0,
+        "hybrid_both_recall_pct": 50.0,
+        "routed_rmse": 0.0297,
+        "full_rmse": 0.0155
+      },
+      {
+        "K": 64,
+        "full_scan_ms": 10.192,
+        "routed_top4_ms": 0.845,
+        "speedup_x": 12.06,
+        "single_top4_recall_pct": 100.0,
+        "hybrid_any_recall_pct": 91.7,
+        "hybrid_both_recall_pct": 33.3,
+        "routed_rmse": 0.029,
+        "full_rmse": 0.0191
+      }
+    ]
+  },
+  "sim_to_real": {
+    "sim_dna_params": 3923,
+    "adapter_info": {
+      "n_params": 1475,
+      "n_real_samples": 239,
+      "val_res_rmse_before": 0.22759927809238434,
+      "val_res_rmse_after": 0.059002529829740524,
+      "val_reduction_pct": 74.07613489626671
+    },
+    "adapter_train_s": 0.168,
+    "real_sim_only_err": 8.124245196580887,
+    "real_sim_only_success_pct": 0.0,
+    "real_finetuned_err": 0.944567808881402,
+    "real_finetuned_success_pct": 100.0,
+    "real_vita_adapter_err": 1.0117582380771637,
+    "real_vita_adapter_success_pct": 100.0,
+    "real_improvement_factor_x": 8.03,
+    "sim_original_err": 1.0837385291233659,
+    "sim_finetuned_err": 5.585089921951294,
+    "sim_finetuned_forgetting_pct": 415.4,
+    "sim_vita_err": 1.0837385291233659,
+    "sim_vita_forgetting_pct": 0.0
+  },
+  "total_runtime_s": 24.09
+}

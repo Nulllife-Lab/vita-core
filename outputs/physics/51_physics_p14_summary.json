@@ -1,0 +1,135 @@
+{
+  "experiment": "P1.4: 1D KdV Solitons \u2014 Multi-Invariant & Collision Discovery",
+  "gate1_multi_invariant_discovery": {
+    "solver_conservation_drift": {
+      "I1_mass_max_rel_drift": 0.0,
+      "I2_momentum_max_rel_drift": 9.6e-05,
+      "I3_energy_max_rel_drift": 0.0001763
+    },
+    "scales": [
+      {
+        "block_size": 2,
+        "n_conserved_modes_ge_098": 3,
+        "top5_persistences": [
+          0.99987,
+          0.99946,
+          0.98736,
+          0.97628,
+          0.97105
+        ],
+        "I1_mass_r2": 0.99631,
+        "I2_momentum_r2": 0.98181,
+        "I3_energy_r2": 0.98329
+      },
+      {
+        "block_size": 4,
+        "n_conserved_modes_ge_098": 3,
+        "top5_persistences": [
+          0.99987,
+          0.99945,
+          0.98485,
+          0.96879,
+          0.96209
+        ],
+        "I1_mass_r2": 0.99469,
+        "I2_momentum_r2": 0.99054,
+        "I3_energy_r2": 0.98124
+      },
+      {
+        "block_size": 8,
+        "n_conserved_modes_ge_098": 3,
+        "top5_persistences": [
+          0.99998,
+          0.99974,
+          0.98612,
+          0.93573,
+          0.90079
+        ],
+        "I1_mass_r2": 0.99823,
+        "I2_momentum_r2": 0.99023,
+        "I3_energy_r2": 0.98234
+      },
+      {
+        "block_size": 16,
+        "n_conserved_modes_ge_098": 3,
+        "top5_persistences": [
+          1.0,
+          0.99994,
+          0.98984,
+          0.91693,
+          0.73549
+        ],
+        "I1_mass_r2": 0.99871,
+        "I2_momentum_r2": 0.99157,
+        "I3_energy_r2": 0.986
+      },
+      {
+        "block_size": 32,
+        "n_conserved_modes_ge_098": 3,
+        "top5_persistences": [
+          1.0,
+          1.0,
+          1.0,
+          0.74929,
+          0.5364
+        ],
+        "I1_mass_r2": 0.99872,
+        "I2_momentum_r2": 0.99197,
+        "I3_energy_r2": 0.98757
+      }
+    ],
+    "mean_3D_subspace_agreement": 0.92482,
+    "agreement_matrix": [
+      [
+        1.0,
+        0.9661999940872192,
+        0.9002000093460083,
+        0.8518999814987183,
+        0.8289999961853027
+      ],
+      [
+        0.9661999940872192,
+        1.0,
+        0.9513000249862671,
+        0.9180999994277954,
+        0.9017999768257141
+      ],
+      [
+        0.9002000093460083,
+        0.9513000249862671,
+        1.0,
+        0.9871000051498413,
+        0.9578999876976013
+      ],
+      [
+        0.8518999814987183,
+        0.9180999994277954,
+        0.9871000051498413,
+        1.0,
+        0.9848999977111816
+      ],
+      [
+        0.8289999961853027,
+        0.9017999768257141,
+        0.9578999876976013,
+        0.9848999977111816,
+        1.0
+      ]
+    ],
+    "mean_I1_r2": 0.99733,
+    "mean_I2_r2": 0.98922,
+    "mean_I3_r2": 0.98409
+  },
+  "gate2_soliton_collision_sparse_s2": {
+    "s1_rmse": 0.00493,
+    "hybrid_rmse": 0.00277,
+    "rmse_reduction_factor": 1.78,
+    "wound_gini": 0.8532,
+    "brake_rate": 0.1294,
+    "sparse_s2_savings": 0.8706,
+    "true_collision_frame": 19,
+    "peak_wound_frame": 20,
+    "collision_frame_delta": 1,
+    "collision_wound_spike_ratio": 1.5
+  }
+}

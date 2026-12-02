@@ -1,0 +1,31 @@
+Original organism illustrations by Arcadia Science
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+https://zenodo.org/records/18395998
+
+zebrafish.png  (Danio rerio)
+https://arcadia-science.github.io/organism-illustration-library/files/Danio-rerio-raster.png
+
+tardigrade.png  (Hypsibius dujardini)
+https://arcadia-science.github.io/organism-illustration-library/files/Hypsibius-dujardini-raster.png
+
+volvox.png  (Volvox carteri)
+https://arcadia-science.github.io/organism-illustration-library/files/Volvox-carteri-raster.png
+
+thale-cress.png  (Arabidopsis thaliana)
+https://arcadia-science.github.io/organism-illustration-library/files/Arabidopsis-thaliana-raster.png
+
+hydrozoan-jellyfish.png  (Clytia hemisphaerica)
+https://arcadia-science.github.io/organism-illustration-library/files/Clytia-hemisphaerica-raster.png
+
+white-button-mushroom.png  (Agaricus bisporus)
+https://arcadia-science.github.io/organism-illustration-library/files/Agaricus-bisporus-raster.png
+
+fruit-fly.png  (Drosophila melanogaster)
+https://arcadia-science.github.io/organism-illustration-library/files/Drosophila-melanogaster-raster.png
+
+western-clawed-frog.png  (Xenopus tropicalis)
+https://arcadia-science.github.io/organism-illustration-library/files/Xenopus-tropicalis-raster.png
+
+zebra-finch.png  (Taeniopygia guttata)
+https://arcadia-science.github.io/organism-illustration-library/files/Taeniopygia-guttata-raster.png

@@ -1,0 +1,50 @@
+# Virtual environments & Python caches
+.venv/
+.venv_rocm/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Rust / Cargo build artifacts (never commit compiled binaries or debug symbols)
+target/
+**/*.rs.bk
+*.exe
+*.pdb
+
+# Large external pretrained caches, weights, corpora & runtime databases
+data/
+outputs/robotics/*.gif
+outputs/mockups/
+outputs/living-dna-studio/
+*.vita_db
+*.vita_db-wal
+*.vita_db-shm
+*.parquet
+*.safetensors
+*.pth
+*.pt
+*.onnx
+*.ckpt
+*.bin
+
+# Internal development roadmaps, guides & Colab notebooks (keep local; publish docs/papers/ + root docs)
+docs/*.md
+!docs/papers/
+!docs/papers/*.md
+!docs/papers/pdf/
+!docs/papers/pdf/*.pdf
+notebooks/
+
+# OS / IDE / browser-harness / runtime logs
+.DS_Store
+Thumbs.db
+.vscode/
+.playwright-cli/
+MUJOCO_LOG.TXT
+*.log
+
+# Local offline KaTeX bundle for PDF builds
+tools/_katex/

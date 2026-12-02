@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Holographic QR Vault — VITA</title>
+  <link rel="stylesheet" href="../assets/theme.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header id="vita-topbar"></header>
+
+  <main class="page-wrap">
+    <h1 class="vault-title">Holographic QR Vault</h1>
+
+    <div class="vault-stage">
+      <!-- Left: Living QR Plate + Compact Icon Toolbar -->
+      <div class="canvas-col">
+        <div class="canvas-frame" id="canvas-frame" title="Drag to erase cells">
+          <canvas id="vault-canvas" width="520" height="520"></canvas>
+          <div class="split-handle" id="split-handle">
+            <div class="split-handle-knob" id="split-knob" title="Drag X-Ray split">&harr;</div>
+          </div>
+        </div>
+
+        <div class="icon-bar">
+          <!-- Playback & Auto Showcase Icons -->
+          <div class="icon-group">
+            <button class="icon-btn" id="btn-play-pause" title="Pause / Resume" aria-label="Play or pause">
+              <svg id="icon-pause" viewBox="0 0 24 24"><line x1="9" y1="6" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="18"/></svg>
+              <svg id="icon-play" viewBox="0 0 24 24" style="display:none;"><polygon points="7,5 19,12 7,19" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-step-once" title="Step +1" aria-label="Step forward">
+              <svg viewBox="0 0 24 24"><polygon points="6,6 15,12 6,18" fill="currentColor" stroke="none"/><line x1="18" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-auto-showcase" title="Auto 99.98% Lazarus Demo" aria-label="Run automated 99.98% demo">
+              <svg viewBox="0 0 24 24"><path d="M12 3l2.2 6.2L20 12l-5.8 2.8L12 21l-2.2-6.2L4 12l5.8-2.8z"/></svg>
+            </button>
+          </div>
+
+          <!-- View Mode Icon Switcher -->
+          <div class="seg-group" id="view-mode-tabs">
+            <button class="icon-btn active" data-view="qr" title="Living QR (Scannable)" aria-label="Living QR view">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zm4 4h3v3h-3z"/></svg>
+            </button>
+            <button class="icon-btn" data-view="split" title="Split X-Ray (QR / Wound)" aria-label="Split X-Ray view">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+            </button>
+            <button class="icon-btn" data-view="wound" title="Wound Frontier (ch 7)" aria-label="Wound frontier view">
+              <svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </button>
+            <button class="icon-btn" data-view="uv" title="Morphogen GPS (u, v)" aria-label="Morphogen coordinate view">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5"/></svg>
+            </button>
+          </div>
+
+          <span class="quiet-stat" id="fps-step-label" title="Sparse compute saved / Alive cells">100%</span>
+        </div>
+      </div>
+
+      <!-- Right: Borderless Minimal Control Rail -->
+      <div class="rail">
+        <!-- Live Zero-Peeking GF(256) Decoder + Sparkline -->
+        <div class="rail-block">
+          <div class="decoder-pill state-exact" id="decoder-banner" title="Live GF(256) Reed-Solomon pixel-buffer decoder">
+            <span class="decoder-dot"></span>
+            <span class="decoder-text" id="decoded-payload-box">VITA: Living World-Model AI</span>
+            <span class="decoder-pct" id="decoder-fidelity-text">100%</span>
+          </div>
+          <canvas id="sparkline-canvas" width="320" height="40" title="Alive (teal) · Fidelity (green) · Wound (red)"></canvas>
+        </div>
+
+        <!-- Perturbation & Wipe Icons -->
+        <div class="rail-block">
+          <div class="action-row">
+            <button class="icon-btn danger" id="btn-lazarus" title="Wipe 99.98% — leave 1 single surviving cell" aria-label="99.98% single-cell wipe">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg>
+              <span class="mono">1 cell</span>
+            </button>
+            <button class="icon-btn" id="btn-wipe-99" title="Wipe 99% of cells" aria-label="99% wipe">
+              <span class="mono">99%</span>
+            </button>
+            <button class="icon-btn" id="btn-wipe-95" title="Wipe 95% of cells" aria-label="95% wipe">
+              <span class="mono">95%</span>
+            </button>
+            <button class="icon-btn" id="btn-slash" title="Slash cut across QR" aria-label="Slash cut">
+              <svg viewBox="0 0 24 24"><line x1="4" y1="20" x2="20" y2="4"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-cosmic-storm" title="Toggle Cosmic-Ray Storm" aria-label="Cosmic-ray storm">
+              <svg viewBox="0 0 24 24"><polygon points="13,2 4,14 11,14 10,22 20,10 13,10"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-seed-fresh" title="Grow fresh from 1 seed cell" aria-label="Seed 1 cell">
+              <svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 13c-4 0-6-3-6-7 4 0 6 3 6 7z"/><path d="M12 11c4 0 6-3 6-7-4 0-6 3-6 7z"/></svg>
+            </button>
+          </div>
+
+          <div class="brush-row" title="EMP eraser brush size">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" stroke-dasharray="3 2"/></svg>
+            <input type="range" id="slider-brush" min="2" max="20" step="1" value="8" aria-label="Brush size" />
+            <span class="mono" style="font-size:11px; min-width:26px; text-align:right;" id="val-brush">8</span>
+          </div>
+        </div>
+
+        <!-- Payload Input + DNA Mode & EC Pills -->
+        <div class="rail-block">
+          <div class="payload-row">
+            <input
+              type="text"
+              id="input-payload"
+              class="payload-field"
+              value="VITA: Living World-Model AI"
+              maxlength="134"
+              spellcheck="false"
+              placeholder="QR payload..."
+              aria-label="QR payload"
+            />
+            <button class="icon-btn" id="btn-hotswap" title="Hot-swap DNA live (in-place)" aria-label="Hot-swap DNA">
+              <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-compile-regrow" title="Compile & regrow from 1 cell" aria-label="Compile and regrow">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.5" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/></svg>
+            </button>
+          </div>
+
+          <div class="pill-controls">
+            <div class="seg-group" id="dna-mode-pills" title="Zero-SGD DNA encoding">
+              <button class="pill-btn active" data-dna="exact_spline" title="Exact Spline DNA (<1 ms)">Spline</button>
+              <button class="pill-btn" data-dna="neural_fourier" title="Closed-Form Neural Fourier (0 SGD)">Fourier</button>
+            </div>
+            <div class="seg-group" id="ec-level-pills" title="ISO QR error correction level">
+              <button class="pill-btn" data-ec="L" title="EC-L (7%)">L</button>
+              <button class="pill-btn active" data-ec="M" title="EC-M (15%)">M</button>
+              <button class="pill-btn" data-ec="Q" title="EC-Q (25%)">Q</button>
+              <button class="pill-btn" data-ec="H" title="EC-H (30%)">H</button>
+            </div>
+          </div>
+          <div class="err-line" id="payload-error"></div>
+        </div>
+
+        <!-- Minimal Collapsible Physics, H10 Knockout & Export -->
+        <details class="more-controls" open>
+          <summary title="Physics, H10 brake & export">
+            <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#fff"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#fff"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="11" cy="18" r="2" fill="#fff"/></svg>
+            <span class="mono" id="m-compile-ms">0.6 ms</span>
+          </summary>
+
+          <div class="more-body">
+            <div class="mini-slider" title="Asynchronous update fire rate (no global clock)">
+              <span>Fire</span>
+              <input type="range" id="slider-fire-rate" min="0.15" max="1.00" step="0.05" value="0.50" />
+              <strong id="val-fire-rate">0.50</strong>
+            </div>
+
+            <div class="mini-slider" title="Cellular steps per animation frame">
+              <span>Speed</span>
+              <input type="range" id="slider-speed" min="1" max="6" step="1" value="2" />
+              <strong id="val-speed">2×</strong>
+            </div>
+
+            <div class="mini-slider" title="Rotated Sobel perception angle (zero global coordinates)">
+              <span>&theta;</span>
+              <input type="range" id="slider-angle" min="-25" max="25" step="1" value="0" />
+              <strong id="val-angle">0&deg;</strong>
+            </div>
+
+            <div class="toggle-pills">
+              <div class="icon-group">
+                <button class="icon-btn active" id="btn-h10" title="H10 Boundary Brake (click to knock out -> overgrowth)">
+                  <span class="mono">H10</span>
+                </button>
+                <button class="icon-btn active" id="btn-sparse" title="Wound-gated sparsity (skip quiescent cells)">
+                  <span class="mono">S1/S2</span>
+                </button>
+              </div>
+              <div class="icon-group">
+                <button class="icon-btn" id="btn-export-dna" title="Download .dna.json (Python MorphogenesisDNA compatible)">
+                  <svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+                  <span class="mono">.dna</span>
+                </button>
+                <button class="icon-btn" id="btn-export-png" title="Save scannable PNG">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 20"/></svg>
+                </button>
+                <button class="icon-btn" id="btn-reset-physics" title="Reset physics">
+                  <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/bg_automaton.js"></script>
+  <script src="../assets/demos-registry.js"></script>
+  <script src="./qr.js"></script>
+  <script src="./vita_dna_engine.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

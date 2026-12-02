@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sparse Physics X-Ray — VITA</title>
+  <link rel="stylesheet" href="../assets/theme.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header id="vita-topbar"></header>
+
+  <main class="page-wrap">
+    <h1 class="lab-title">Sparse Physics X-Ray</h1>
+
+    <div class="lab-stage">
+      <!-- Left: 520x520 Crisp White Physics / X-Ray Plate + Compact Icon Toolbar -->
+      <div class="canvas-col">
+        <div class="canvas-frame" id="canvas-frame" title="Drag on plate to inject catalyst / stir vorticity / paint live patterns">
+          <canvas id="physics-canvas" width="520" height="520"></canvas>
+          <div class="split-handle visible" id="split-handle">
+            <div class="split-handle-knob" id="split-knob" title="Drag Split X-Ray divider">&harr;</div>
+          </div>
+        </div>
+
+        <div class="icon-bar">
+          <!-- Playback & Plate Actions -->
+          <div class="icon-group">
+            <button class="icon-btn" id="btn-play-pause" title="Pause / Resume" aria-label="Play or pause">
+              <svg id="icon-pause" viewBox="0 0 24 24"><line x1="9" y1="6" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="18"/></svg>
+              <svg id="icon-play" viewBox="0 0 24 24" style="display:none;"><polygon points="7,5 19,12 7,19" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-step-once" title="Step +1" aria-label="Step forward">
+              <svg viewBox="0 0 24 24"><polygon points="6,6 15,12 6,18" fill="currentColor" stroke="none"/><line x1="18" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-reseed" title="Reseed preset" aria-label="Reseed simulation">
+              <svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 13c-4 0-6-3-6-7 4 0 6 3 6 7z"/><path d="M12 11c4 0 6-3 6-7-4 0-6 3-6 7z"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-clear" title="Clear plate" aria-label="Clear simulation">
+              <svg viewBox="0 0 24 24"><path d="M4 7h16"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12"/><path d="M9 7V4h6v3"/></svg>
+            </button>
+          </div>
+
+          <!-- View Switcher: Physics | Split X-Ray (default) | Wound X-Ray -->
+          <div class="seg-group" id="view-mode-tabs">
+            <button class="icon-btn" data-view="physics" title="Live Physics" aria-label="Live physics view">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 5a7 7 0 0 0 0 14" fill="currentColor" stroke="none" opacity="0.22"/></svg>
+            </button>
+            <button class="icon-btn active" data-view="split" title="Split X-Ray (Physics / Active S2 Wound)" aria-label="Split X-Ray view">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+            </button>
+            <button class="icon-btn" data-view="wound" title="Wound / Active S2 Compute X-Ray" aria-label="Wound X-Ray view">
+              <svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </button>
+          </div>
+
+          <span class="quiet-stat" id="sparse-readout" title="Live S1/S2 compute skipped">92% sparse</span>
+        </div>
+      </div>
+
+      <!-- Right: Borderless Minimal Control Rail -->
+      <div class="rail">
+        <!-- Live Telemetry Pill + Slim Sparkline -->
+        <div class="rail-block">
+          <div class="telemetry-pill state-sparse" id="telemetry-pill" title="Online wound-triggered S1/S2 sparsity & physical observables">
+            <span class="telemetry-dot"></span>
+            <span class="telemetry-main" id="telemetry-primary">92.0% compute saved</span>
+            <span class="telemetry-meta" id="telemetry-secondary">F .0545 · k .062</span>
+          </div>
+          <canvas id="sparkline-canvas" width="320" height="44" title="Sparse saved % (emerald) · Activity / E (cobalt) · Wound / Z (vermilion)"></canvas>
+        </div>
+
+        <!-- Mode Segmented Pills -->
+        <div class="rail-block">
+          <div class="seg-group mode-seg" id="mode-tabs" role="tablist" aria-label="Physics mode">
+            <button class="pill-btn active" data-mode="gray_scott" title="2D Gray-Scott Reaction-Diffusion (Paper 3)">Gray-Scott</button>
+            <button class="pill-btn" data-mode="vortex" title="2D Incompressible Navier-Stokes Vorticity & Selective Decay (Paper 3)">Vortex</button>
+            <button class="pill-btn" data-mode="rules" title="262,144-Universe Outer-Totalistic Rule-Space Explorer (Paper 4)">262k Rules</button>
+          </div>
+        </div>
+
+        <!-- Dynamic Presets + Inline 262k B/S Rule Atlas + Brush Size -->
+        <div class="rail-block">
+          <div class="preset-row" id="preset-pills"></div>
+
+          <div class="rule-atlas" id="rule-atlas-panel" hidden>
+            <div class="bit-row">
+              <span class="bit-label mono" title="Birth neighbor counts (0–8)">B</span>
+              <div class="bit-group" id="rule-b-bits"></div>
+            </div>
+            <div class="bit-row">
+              <span class="bit-label mono" title="Survival neighbor counts (0–8)">S</span>
+              <div class="bit-group" id="rule-s-bits"></div>
+            </div>
+            <div class="rule-meta-row">
+              <button class="icon-btn" id="btn-random-rule" title="Random Universe (from 262,144 outer-totalistic rules)" aria-label="Random universe">
+                <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="9" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.2" fill="currentColor" stroke="none"/></svg>
+                <span class="mono">Random</span>
+              </button>
+              <span class="quiet-stat" id="rule-id-label" title="Universe index in 2^18 rule space">#4108 / 262,144</span>
+            </div>
+          </div>
+
+          <div class="brush-row" id="brush-row" title="Interaction brush radius">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" stroke-dasharray="3 2"/></svg>
+            <input type="range" id="slider-brush" min="2" max="18" step="1" value="6" aria-label="Brush size" />
+            <span class="mono brush-val" id="val-brush">6</span>
+          </div>
+        </div>
+
+        <!-- Collapsible Sliders-Icon Drawer -->
+        <details class="more-controls" open>
+          <summary title="Speed, sparse wound threshold τ, physics parameters & export">
+            <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#fff"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#fff"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="11" cy="18" r="2" fill="#fff"/></svg>
+            <span class="mono" id="drawer-summary-stat">S1/S2 · τ .0009</span>
+          </summary>
+
+          <div class="more-body">
+            <div class="mini-slider" title="Simulation steps per animation frame">
+              <span>Speed</span>
+              <input type="range" id="slider-speed" min="1" max="12" step="1" value="5" />
+              <strong id="val-speed">5×</strong>
+            </div>
+
+            <div class="mini-slider" id="tau-row" title="Sparse wound threshold τ (higher = sparser S2 wake)">
+              <span>&tau; gate</span>
+              <input type="range" id="slider-tau" min="0" max="100" step="1" value="53" />
+              <strong id="val-tau">.0009</strong>
+            </div>
+
+            <div class="param-group" id="gs-params">
+              <div class="mini-slider" title="Gray-Scott feed rate F">
+                <span>Feed F</span>
+                <input type="range" id="slider-feed" min="0.010" max="0.075" step="0.0005" value="0.0545" />
+                <strong id="val-feed">.0545</strong>
+              </div>
+              <div class="mini-slider" title="Gray-Scott kill rate k">
+                <span>Kill k</span>
+                <input type="range" id="slider-kill" min="0.042" max="0.070" step="0.0005" value="0.0620" />
+                <strong id="val-kill">.0620</strong>
+              </div>
+            </div>
+
+            <div class="param-group" id="vortex-params" hidden>
+              <div class="mini-slider" title="Kinematic viscosity ν (raises Kraichnan enstrophy decay)">
+                <span>&nu; visc</span>
+                <input type="range" id="slider-nu" min="0.0002" max="0.0080" step="0.0002" value="0.0008" />
+                <strong id="val-nu">.0008</strong>
+              </div>
+            </div>
+
+            <div class="toggle-pills">
+              <div class="icon-group">
+                <button class="icon-btn active" id="btn-sparse" title="Toggle wound-triggered S1/S2 sparse gating">
+                  <span class="mono">S1/S2</span>
+                </button>
+              </div>
+              <div class="icon-group">
+                <button class="icon-btn" id="btn-export-png" title="Save plate as PNG" aria-label="Save PNG">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 20"/></svg>
+                </button>
+                <button class="icon-btn" id="btn-reset-physics" title="Reset defaults" aria-label="Reset parameters">
+                  <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/bg_automaton.js"></script>
+  <script src="../assets/demos-registry.js"></script>
+  <script src="./pde_engine.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

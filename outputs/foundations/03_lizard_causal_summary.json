@@ -1,0 +1,206 @@
+{
+  "knn_coord_r2": {
+    "x": 0.7751925914270533,
+    "y": 0.8229409588561716,
+    "mae_x": 2.7308823529411765,
+    "mae_y": 2.4382352941176473
+  },
+  "exp_a": {
+    "wipe_rgb_rmse": 0.10251729190349579,
+    "wipe_h0_rmse": 0.20051665604114532,
+    "reset_h1_rmse": 0.33845606446266174
+  },
+  "knockouts": [
+    {
+      "ch": 0,
+      "name": "R",
+      "grow_rmse": 0.0999242290854454,
+      "grow_alive": 926,
+      "maint_rmse": 0.10774553567171097,
+      "heal_rmse": 0.1123112291097641
+    },
+    {
+      "ch": 1,
+      "name": "G",
+      "grow_rmse": 0.13637995719909668,
+      "grow_alive": 913,
+      "maint_rmse": 0.1669890433549881,
+      "heal_rmse": 0.14930963516235352
+    },
+    {
+      "ch": 2,
+      "name": "B",
+      "grow_rmse": 0.088614821434021,
+      "grow_alive": 726,
+      "maint_rmse": 0.17121447622776031,
+      "heal_rmse": 0.0822996273636818
+    },
+    {
+      "ch": 3,
+      "name": "A",
+      "grow_rmse": 1.0,
+      "grow_alive": 0,
+      "maint_rmse": 1.0,
+      "heal_rmse": 1.0
+    },
+    {
+      "ch": 4,
+      "name": "H4",
+      "grow_rmse": 0.12357092648744583,
+      "grow_alive": 597,
+      "maint_rmse": 0.06875600665807724,
+      "heal_rmse": 0.09018034487962723
+    },
+    {
+      "ch": 5,
+      "name": "H5",
+      "grow_rmse": 0.18871986865997314,
+      "grow_alive": 163,
+      "maint_rmse": 0.14999908208847046,
+      "heal_rmse": 0.1722860038280487
+    },
+    {
+      "ch": 6,
+      "name": "H6",
+      "grow_rmse": 0.1591978222131729,
+      "grow_alive": 443,
+      "maint_rmse": 0.10026686638593674,
+      "heal_rmse": 0.14267706871032715
+    },
+    {
+      "ch": 7,
+      "name": "H7",
+      "grow_rmse": 0.12594054639339447,
+      "grow_alive": 913,
+      "maint_rmse": 0.14288899302482605,
+      "heal_rmse": 0.157171830534935
+    },
+    {
+      "ch": 8,
+      "name": "H8",
+      "grow_rmse": 0.1908937245607376,
+      "grow_alive": 1332,
+      "maint_rmse": 0.11721459776163101,
+      "heal_rmse": 0.20277303457260132
+    },
+    {
+      "ch": 9,
+      "name": "H9",
+      "grow_rmse": 0.10628389567136765,
+      "grow_alive": 620,
+      "maint_rmse": 0.09310243278741837,
+      "heal_rmse": 0.09301112592220306
+    },
+    {
+      "ch": 10,
+      "name": "H10",
+      "grow_rmse": 1.0457836389541626,
+      "grow_alive": 2776,
+      "maint_rmse": 0.8745152354240417,
+      "heal_rmse": 1.0988526344299316
+    },
+    {
+      "ch": 11,
+      "name": "H11",
+      "grow_rmse": 0.17995259165763855,
+      "grow_alive": 1191,
+      "maint_rmse": 0.1688566505908966,
+      "heal_rmse": 0.17884938418865204
+    },
+    {
+      "ch": 12,
+      "name": "H12",
+      "grow_rmse": 0.1815596967935562,
+      "grow_alive": 1346,
+      "maint_rmse": 0.1560806930065155,
+      "heal_rmse": 0.20231153070926666
+    },
+    {
+      "ch": 13,
+      "name": "H13",
+      "grow_rmse": 0.09195848554372787,
+      "grow_alive": 854,
+      "maint_rmse": 0.08959361165761948,
+      "heal_rmse": 0.09202974289655685
+    },
+    {
+      "ch": 14,
+      "name": "H14",
+      "grow_rmse": 0.15303821861743927,
+      "grow_alive": 717,
+      "maint_rmse": 0.11548538506031036,
+      "heal_rmse": 0.13370086252689362
+    },
+    {
+      "ch": 15,
+      "name": "H15",
+      "grow_rmse": 0.14571692049503326,
+      "grow_alive": 1138,
+      "maint_rmse": 0.07407697290182114,
+      "heal_rmse": 0.17211361229419708
+    }
+  ],
+  "wound_ablation": [
+    {
+      "k": 0,
+      "maint_rmse": 0.009678804315626621,
+      "maint_alive": 679,
+      "heal_rmse": 0.035524237900972366,
+      "heal_alive": 698,
+      "grow_alive": 678
+    },
+    {
+      "k": 5,
+      "maint_rmse": 0.032412126660346985,
+      "maint_alive": 671,
+      "heal_rmse": 0.04559486359357834,
+      "heal_alive": 671,
+      "grow_alive": 648
+    },
+    {
+      "k": 10,
+      "maint_rmse": 0.05693315714597702,
+      "maint_alive": 676,
+      "heal_rmse": 0.08132662624120712,
+      "heal_alive": 651,
+      "grow_alive": 681
+    },
+    {
+      "k": 15,
+      "maint_rmse": 0.07975047081708908,
+      "maint_alive": 724,
+      "heal_rmse": 0.10489586740732193,
+      "heal_alive": 647,
+      "grow_alive": 786
+    },
+    {
+      "k": 20,
+      "maint_rmse": 0.08767202496528625,
+      "maint_alive": 723,
+      "heal_rmse": 0.11845315247774124,
+      "heal_alive": 1021,
+      "grow_alive": 995
+    },
+    {
+      "k": 30,
+      "maint_rmse": 0.12702910602092743,
+      "maint_alive": 1175,
+      "heal_rmse": 0.2775561511516571,
+      "heal_alive": 1929,
+      "grow_alive": 1797
+    },
+    {
+      "k": 40,
+      "maint_rmse": 0.15924189984798431,
+      "maint_alive": 1278,
+      "heal_rmse": 0.17724815011024475,
+      "heal_alive": 1204,
+      "grow_alive": 731
+    }
+  ],
+  "boundary_h_norms": {
+    "interior": 2.0761449337005615,
+    "natural_boundary": 1.0269601345062256,
+    "cut_margin": 2.156083583831787
+  }
+}

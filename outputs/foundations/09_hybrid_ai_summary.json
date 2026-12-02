@@ -1,0 +1,212 @@
+[
+  {
+    "task": "object_outline",
+    "category": "Local Morphology",
+    "modes": {
+      "raw_3x3": {
+        "pixel_acc": 1.0,
+        "exact_acc": 1.0,
+        "adapt_ms": 197.45779992081225,
+        "n_params": 6474,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_s1_only": {
+        "pixel_acc": 1.0,
+        "exact_acc": 1.0,
+        "adapt_ms": 266.8981000315398,
+        "n_params": 10835,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_full": {
+        "pixel_acc": 1.0,
+        "exact_acc": 1.0,
+        "adapt_ms": 506.1149999964982,
+        "n_params": 10835,
+        "mean_s2_steps": 0.5,
+        "mean_sparse": 0.027777777777777776
+      }
+    },
+    "shock": {
+      "pixel_acc": 1.0,
+      "exact_acc": 1.0,
+      "mean_sparse": 0.14207175925925924
+    }
+  },
+  {
+    "task": "cavity_fill",
+    "category": "Topology / Enclosure",
+    "modes": {
+      "raw_3x3": {
+        "pixel_acc": 0.9557291666666667,
+        "exact_acc": 0.0,
+        "adapt_ms": 178.53699997067451,
+        "n_params": 6474,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_s1_only": {
+        "pixel_acc": 1.0,
+        "exact_acc": 1.0,
+        "adapt_ms": 251.76779995672405,
+        "n_params": 10835,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_full": {
+        "pixel_acc": 1.0,
+        "exact_acc": 1.0,
+        "adapt_ms": 491.23239994514734,
+        "n_params": 10835,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      }
+    },
+    "shock": {
+      "pixel_acc": 1.0,
+      "exact_acc": 1.0,
+      "mean_sparse": 0.1801215277777778
+    }
+  },
+  {
+    "task": "symmetry_complete",
+    "category": "Global Geometry",
+    "modes": {
+      "raw_3x3": {
+        "pixel_acc": 0.9340277777777777,
+        "exact_acc": 0.0,
+        "adapt_ms": 180.67130004055798,
+        "n_params": 6474,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_s1_only": {
+        "pixel_acc": 0.9800347222222222,
+        "exact_acc": 0.25,
+        "adapt_ms": 250.4390999674797,
+        "n_params": 10835,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_full": {
+        "pixel_acc": 0.9921875,
+        "exact_acc": 0.375,
+        "adapt_ms": 491.28790001850575,
+        "n_params": 10835,
+        "mean_s2_steps": 12.375,
+        "mean_sparse": 0.17417121362433863
+      }
+    },
+    "shock": {
+      "pixel_acc": 0.9921875,
+      "exact_acc": 0.375,
+      "mean_sparse": 0.16642613865346706
+    }
+  },
+  {
+    "task": "laser_bridges",
+    "category": "Long-Range Rays",
+    "modes": {
+      "raw_3x3": {
+        "pixel_acc": 0.9105902777777778,
+        "exact_acc": 0.0,
+        "adapt_ms": 187.02439998742193,
+        "n_params": 6474,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_s1_only": {
+        "pixel_acc": 0.9991319444444444,
+        "exact_acc": 0.875,
+        "adapt_ms": 258.35030002053827,
+        "n_params": 10835,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_full": {
+        "pixel_acc": 0.9991319444444444,
+        "exact_acc": 0.875,
+        "adapt_ms": 518.1220000376925,
+        "n_params": 10835,
+        "mean_s2_steps": 1.625,
+        "mean_sparse": 0.013020833333333334
+      }
+    },
+    "shock": {
+      "pixel_acc": 0.9991319444444444,
+      "exact_acc": 0.875,
+      "mean_sparse": 0.09107349537037036
+    }
+  },
+  {
+    "task": "gravity_fall",
+    "category": "Multi-Step Physics",
+    "modes": {
+      "raw_3x3": {
+        "pixel_acc": 0.9314236111111112,
+        "exact_acc": 0.0,
+        "adapt_ms": 186.31860008463264,
+        "n_params": 6474,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_s1_only": {
+        "pixel_acc": 0.9427083333333334,
+        "exact_acc": 0.0,
+        "adapt_ms": 259.8419999703765,
+        "n_params": 10835,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_full": {
+        "pixel_acc": 0.9782986111111112,
+        "exact_acc": 0.5,
+        "adapt_ms": 4473.948600003496,
+        "n_params": 10835,
+        "mean_s2_steps": 11.25,
+        "mean_sparse": 0.41860458214624885
+      }
+    },
+    "shock": {
+      "pixel_acc": 1.0,
+      "exact_acc": 1.0,
+      "mean_sparse": 0.3502481748575499
+    }
+  },
+  {
+    "task": "pattern_repair",
+    "category": "Occlusion Healing",
+    "modes": {
+      "raw_3x3": {
+        "pixel_acc": 0.9921875,
+        "exact_acc": 0.125,
+        "adapt_ms": 181.38359999284148,
+        "n_params": 6474,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_s1_only": {
+        "pixel_acc": 0.9991319444444444,
+        "exact_acc": 0.875,
+        "adapt_ms": 282.74130006320775,
+        "n_params": 10835,
+        "mean_s2_steps": 0.0,
+        "mean_sparse": 0.0
+      },
+      "hybrid_full": {
+        "pixel_acc": 1.0,
+        "exact_acc": 1.0,
+        "adapt_ms": 513.4065999882296,
+        "n_params": 10835,
+        "mean_s2_steps": 1.0,
+        "mean_sparse": 0.06727430555555555
+      }
+    },
+    "shock": {
+      "pixel_acc": 1.0,
+      "exact_acc": 1.0,
+      "mean_sparse": 0.21614583333333331
+    }
+  }
+]

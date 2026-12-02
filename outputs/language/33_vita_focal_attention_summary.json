@@ -1,0 +1,476 @@
+{
+  "deixis_self_model": {
+    "passed": 4,
+    "total": 4,
+    "pct": 100.0,
+    "mean_ms": 5.84,
+    "rows": [
+      {
+        "query": "what is your name?",
+        "expected": "SOCIAL_GREET",
+        "actual_intent": "SOCIAL_GREET",
+        "attention": {
+          "mode": "SELF_DEIXIS",
+          "subject": "SELF",
+          "predicate": "self_name",
+          "peak_attention": 1.0,
+          "predicate_grounded": true
+        },
+        "ok": true,
+        "latency_ms": 0.92,
+        "truth_wound": 0.0,
+        "reply": "My name is VITA-Core \u2014 a Post-Transformer conversational AI grounded in 1,000,000 real concepts and 4,748,733 semantic edges, speaking through homeostatic affect, focal attention, and closed-loop truth verification."
+      },
+      {
+        "query": "how do you work?",
+        "expected": "SOCIAL_GREET",
+        "actual_intent": "SOCIAL_GREET",
+        "attention": {
+          "mode": "SELF_DEIXIS",
+          "subject": "SELF",
+          "predicate": "self_architecture",
+          "peak_attention": 1.0,
+          "predicate_grounded": true
+        },
+        "ok": true,
+        "latency_ms": 0.22,
+        "truth_wound": 0.0,
+        "reply": "I'm not a Transformer LLM \u2014 I'm VITA-Core, running 100% locally on CPU. I hold 1,000,000 real concepts and 4,748,733 semantic edges in a disk-backed contractive graph, use top-down focal attention (Subject \u00d7 Predicate) t"
+      },
+      {
+        "query": "what can you do?",
+        "expected": "SOCIAL_GREET",
+        "actual_intent": "SOCIAL_GREET",
+        "attention": {
+          "mode": "SELF_DEIXIS",
+          "subject": "SELF",
+          "predicate": "self_capabilities",
+          "peak_attention": 1.0,
+          "predicate_grounded": true
+        },
+        "ok": true,
+        "latency_ms": 0.73,
+        "truth_wound": 0.0,
+        "reply": "We can talk about almost anything across my 1,000,000 grounded concepts \u2014 ask direct questions ('what is the capital of USA?', 'who discovered penicillin?'), fact-check myths, compare two ideas, do math/unit conversions,"
+      },
+      {
+        "query": "what is my name?",
+        "expected": "CURIOUS_ABSTAIN",
+        "actual_intent": "CURIOUS_ABSTAIN",
+        "attention": {
+          "mode": "SELF_DEIXIS",
+          "subject": "SELF",
+          "predicate": "user_name",
+          "peak_attention": 1.0,
+          "predicate_grounded": true
+        },
+        "ok": true,
+        "latency_ms": 21.48,
+        "truth_wound": 0.0,
+        "reply": "You haven't told me your name yet! Just say `My name is ...` and I'll remember it."
+      }
+    ]
+  },
+  "relational_qkv_binding": {
+    "passed": 10,
+    "total": 10,
+    "pct": 100.0,
+    "mean_ms": 2111.64,
+    "mean_peak_att": 0.596,
+    "rows": [
+      {
+        "query": "what is the capital of USA",
+        "expected": "ATTRIBUTE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "ATTRIBUTE",
+          "subject": "United States",
+          "predicate": "capital",
+          "peak_attention": 0.995,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 97
+        },
+        "ok": true,
+        "latency_ms": 17330.09,
+        "truth_wound": 0.0,
+        "reply": "United States (capital): The capital city is Washington, D.C and the largest city by population is New York City with a population of 8.8 million people."
+      },
+      {
+        "query": "what is the capital of Japan?",
+        "expected": "ATTRIBUTE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "ATTRIBUTE",
+          "subject": "Japan",
+          "predicate": "capital",
+          "peak_attention": 0.495,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 116
+        },
+        "ok": true,
+        "latency_ms": 868.96,
+        "truth_wound": 0.0,
+        "reply": "Japan (capital): Tokyo is the capital of Japan and its biggest city."
+      },
+      {
+        "query": "what is the capital of France?",
+        "expected": "ATTRIBUTE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "ATTRIBUTE",
+          "subject": "France",
+          "predicate": "capital",
+          "peak_attention": 0.319,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 159
+        },
+        "ok": true,
+        "latency_ms": 439.25,
+        "truth_wound": 0.0,
+        "reply": "France (capital): The capital of France is Paris. Paris (1661-1682) Paris is the official capital, but Louis XIV disputed that Versalles will be the politic centre."
+      },
+      {
+        "query": "what is the capital of Australia?",
+        "expected": "ATTRIBUTE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "ATTRIBUTE",
+          "subject": "Australia",
+          "predicate": "capital",
+          "peak_attention": 0.424,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": true,
+          "sentences_scanned": 124
+        },
+        "ok": true,
+        "latency_ms": 420.5,
+        "truth_wound": 0.0,
+        "reply": "Australia (capital): Its capital city is Canberra, and its largest city is Sydney. The two major mainland territories are the Northern Territory (which is huge) and the Australian Capital Territory (ACT) which is not muc"
+      },
+      {
+        "query": "what is Germany's capital?",
+        "expected": "ATTRIBUTE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "ATTRIBUTE",
+          "subject": "Germany",
+          "predicate": "capital",
+          "peak_attention": 0.603,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 128
+        },
+        "ok": true,
+        "latency_ms": 307.49,
+        "truth_wound": 0.0,
+        "reply": "Germany (capital): During this time, the capital city of Berlin was divided into a west and an east part. The capital city of Berlin was divided between the two by the Berlin Wall."
+      },
+      {
+        "query": "who discovered penicillin?",
+        "expected": "WHO",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "WHO",
+          "subject": "Penicillin",
+          "predicate": "discovered",
+          "peak_attention": 0.887,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": true,
+          "sentences_scanned": 24
+        },
+        "ok": true,
+        "latency_ms": 274.33,
+        "truth_wound": 0.0,
+        "reply": "Penicillin (discovered): Penicillin was discovered by Scottish scientist Sir Alexander Fleming in 1928, but it was not mass-produced until 1940 when it was first used widely during World War II."
+      },
+      {
+        "query": "who invented the telephone?",
+        "expected": "WHO",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "WHO",
+          "subject": "Telephone",
+          "predicate": "invented",
+          "peak_attention": 0.508,
+          "predicate_coverage": 0.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 32
+        },
+        "ok": true,
+        "latency_ms": 218.92,
+        "truth_wound": 0.0,
+        "reply": "Telephone (invented): Alexander Graham Bell was the first person to patent the telephone, in 1876."
+      },
+      {
+        "query": "when was Albert Einstein born?",
+        "expected": "WHEN",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "WHEN",
+          "subject": "Albert Einstein",
+          "predicate": "born",
+          "peak_attention": 0.919,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 126
+        },
+        "ok": true,
+        "latency_ms": 384.34,
+        "truth_wound": 0.0,
+        "reply": "Albert Einstein (born): Albert Einstein (14 March 1879 \u2013 18 April 1955) was a German-born American scientist."
+      },
+      {
+        "query": "when did World War II end?",
+        "expected": "WHEN",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "WHEN",
+          "subject": "World War II",
+          "predicate": "end",
+          "peak_attention": 0.624,
+          "predicate_coverage": 0.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 120
+        },
+        "ok": true,
+        "latency_ms": 354.0,
+        "truth_wound": 0.0,
+        "reply": "World War II (end): Most countries fought from 1939 to 1945, but some started fighting in 1937."
+      },
+      {
+        "query": "where is the Amazon River?",
+        "expected": "WHERE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "WHERE",
+          "subject": "Amazon River",
+          "predicate": "located",
+          "peak_attention": 0.185,
+          "predicate_coverage": 0.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 77
+        },
+        "ok": true,
+        "latency_ms": 518.48,
+        "truth_wound": 0.0,
+        "reply": "Amazon River (located): It flows through the tropical forests of South America, mainly in Brazil."
+      }
+    ]
+  },
+  "claim_spotlight_verification": {
+    "passed": 5,
+    "total": 5,
+    "pct": 100.0,
+    "mean_ms": 634.98,
+    "mean_peak_att": 0.612,
+    "rows": [
+      {
+        "query": "Isn't the Great Wall of China visible from space?",
+        "expected": "CORRECT_FALSE_BELIEF",
+        "actual_intent": "CORRECT_FALSE_BELIEF",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "Great Wall of China",
+          "predicate": "visible space",
+          "peak_attention": 0.734,
+          "predicate_coverage": 0.5,
+          "predicate_grounded": true,
+          "has_refutation": true,
+          "sentences_scanned": 45
+        },
+        "ok": true,
+        "latency_ms": 986.09,
+        "truth_wound": 0.0,
+        "reply": "Correction (Great Wall of China \u2014 visible space): The Great Wall has shown up in radar images taken from space, but scientists are sure it is not possible for astronauts to see the wall with a naked eye. One astronaut wh"
+      },
+      {
+        "query": "Isn't the Great Wall of China visible from the moon?",
+        "expected": "CORRECT_FALSE_BELIEF",
+        "actual_intent": "CORRECT_FALSE_BELIEF",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "Great Wall of China",
+          "predicate": "visible moon",
+          "peak_attention": 0.966,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": true,
+          "sentences_scanned": 45
+        },
+        "ok": true,
+        "latency_ms": 626.0,
+        "truth_wound": 0.0,
+        "reply": "Correction (Great Wall of China \u2014 visible moon): He said that on the moon, it was very clear that the wall was not visible."
+      },
+      {
+        "query": "Is the Amazon River in South America?",
+        "expected": "INFORM_SYNTHESIZE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "Amazon River",
+          "predicate": "south america",
+          "peak_attention": 0.248,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 77
+        },
+        "ok": true,
+        "latency_ms": 470.37,
+        "truth_wound": 0.0,
+        "reply": "Amazon River (south america): It flows through the tropical forests of South America, mainly in Brazil. Its headwaters are in the Andes Mountains in Peru, on the western edge of South America and flows eastward into the "
+      },
+      {
+        "query": "Did Alexander Fleming discover penicillin?",
+        "expected": "INFORM_SYNTHESIZE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "Alexander Fleming",
+          "predicate": "discover penicillin",
+          "peak_attention": 0.969,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 10
+        },
+        "ok": true,
+        "latency_ms": 610.96,
+        "truth_wound": 0.0,
+        "reply": "Alexander Fleming (discover penicillin): He is best known for discovering the antibiotic substance penicillin in 1928. He shared Nobel Prize in Physiology or Medicine in 1945 for this discovery with Howard Walter Florey "
+      },
+      {
+        "query": "Is Tokyo the capital of Japan?",
+        "expected": "INFORM_SYNTHESIZE",
+        "actual_intent": "INFORM_SYNTHESIZE",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "Capital of Japan",
+          "predicate": "tokyo",
+          "peak_attention": 0.141,
+          "predicate_coverage": 1.0,
+          "predicate_grounded": true,
+          "has_refutation": false,
+          "sentences_scanned": 20
+        },
+        "ok": true,
+        "latency_ms": 481.5,
+        "truth_wound": 0.0,
+        "reply": "Capital of Japan (tokyo): The capital of Japan is Tokyo. In the course of history, the national capital has been in many locations other than Tokyo."
+      }
+    ]
+  },
+  "predicate_gated_abstention": {
+    "passed": 5,
+    "total": 5,
+    "pct": 100.0,
+    "mean_ms": 9.35,
+    "rows": [
+      {
+        "query": "Isn't Albert Einstein famous for inventing the submarine?",
+        "actual_intent": "CURIOUS_ABSTAIN",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "Albert Einstein",
+          "predicate": "inventing submarine",
+          "peak_attention": 0.008,
+          "predicate_coverage": 0.0,
+          "predicate_grounded": false,
+          "has_refutation": false,
+          "sentences_scanned": 126
+        },
+        "abstained_cleanly": true,
+        "latency_ms": 3.65,
+        "reply": "I have verified facts on Albert Einstein, but none of my stored passages mention or verify `inventing submarine` \u2014 so I won't guess. If you'd like to teach me, say `Remember that Albert Einstein inven"
+      },
+      {
+        "query": "Did William Shakespeare build the Eiffel Tower?",
+        "actual_intent": "CURIOUS_ABSTAIN",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "William Shakespeare",
+          "predicate": "build eiffel tower",
+          "peak_attention": 0.446,
+          "predicate_coverage": 0.333,
+          "predicate_grounded": false,
+          "has_refutation": true,
+          "sentences_scanned": 42
+        },
+        "abstained_cleanly": true,
+        "latency_ms": 5.33,
+        "reply": "I have verified facts on William Shakespeare, but none of my stored passages mention or verify `build eiffel tower` \u2014 so I won't guess. If you'd like to teach me, say `Remember that William Shakespear"
+      },
+      {
+        "query": "Is Japan famous for mining kryptonite on Jupiter?",
+        "actual_intent": "CURIOUS_ABSTAIN",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "Japan",
+          "predicate": "mining kryptonite jupiter",
+          "peak_attention": 0.009,
+          "predicate_coverage": 0.0,
+          "predicate_grounded": false,
+          "has_refutation": false,
+          "sentences_scanned": 116
+        },
+        "abstained_cleanly": true,
+        "latency_ms": 18.54,
+        "reply": "I have verified facts on Japan, but none of my stored passages mention or verify `mining kryptonite jupiter` \u2014 so I won't guess. If you'd like to teach me, say `Remember that Japan mining kryptonite j"
+      },
+      {
+        "query": "Did Marie Curie invent the quantum skateboard?",
+        "actual_intent": "CURIOUS_ABSTAIN",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "Marie Curie",
+          "predicate": "invent quantum skateboard",
+          "peak_attention": 0.036,
+          "predicate_coverage": 0.0,
+          "predicate_grounded": false,
+          "has_refutation": false,
+          "sentences_scanned": 71
+        },
+        "abstained_cleanly": true,
+        "latency_ms": 15.44,
+        "reply": "I have verified facts on Marie Curie, but none of my stored passages mention or verify `invent quantum skateboard` \u2014 so I won't guess. If you'd like to teach me, say `Remember that Marie Curie invent "
+      },
+      {
+        "query": "Is the Amazon River located on Mars in 2099?",
+        "actual_intent": "CURIOUS_ABSTAIN",
+        "attention": {
+          "mode": "CLAIM_CHECK",
+          "subject": "Amazon River",
+          "predicate": "located mars 2099",
+          "peak_attention": 0.031,
+          "predicate_coverage": 0.0,
+          "predicate_grounded": false,
+          "has_refutation": false,
+          "sentences_scanned": 77
+        },
+        "abstained_cleanly": true,
+        "latency_ms": 3.81,
+        "reply": "I have verified facts on Amazon River, but none of my stored passages mention or verify `located mars 2099` \u2014 so I won't guess. If you'd like to teach me, say `Remember that Amazon River located mars "
+      }
+    ]
+  },
+  "overall": {
+    "passed": 24,
+    "total": 24,
+    "pct": 100.0,
+    "mean_latency_ms": 1015.06
+  }
+}

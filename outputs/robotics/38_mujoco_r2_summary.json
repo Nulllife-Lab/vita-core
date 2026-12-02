@@ -1,0 +1,132 @@
+{
+  "device": "AMD Radeon RX 9060 XT",
+  "total_runtime_sec": 491.0,
+  "nominal_dyna_curve": [
+    {
+      "round": 1,
+      "total_steps": 3000,
+      "mean_return": -68.2,
+      "ctrl_ms": 28.28
+    },
+    {
+      "round": 2,
+      "total_steps": 4000,
+      "mean_return": -34.9,
+      "ctrl_ms": 26.47
+    },
+    {
+      "round": 3,
+      "total_steps": 5000,
+      "mean_return": 61.3,
+      "ctrl_ms": 28.55
+    },
+    {
+      "round": 4,
+      "total_steps": 6000,
+      "mean_return": 3.2,
+      "ctrl_ms": 27.38
+    },
+    {
+      "round": 5,
+      "total_steps": 7000,
+      "mean_return": 40.1,
+      "ctrl_ms": 27.33
+    },
+    {
+      "round": 6,
+      "total_steps": 8000,
+      "mean_return": 128.2,
+      "ctrl_ms": 27.46
+    },
+    {
+      "round": 7,
+      "total_steps": 9000,
+      "mean_return": 248.5,
+      "ctrl_ms": 27.96
+    }
+  ],
+  "nominal_base": {
+    "total_params": 224725,
+    "ensemble_size": 5,
+    "total_train_steps": 9000,
+    "rollout_mse": 0.2015,
+    "mean_return": 295.5,
+    "ctrl_ms_per_step": 28.24
+  },
+  "shocks": {
+    "leg_damage": {
+      "n_adapt_steps": 800,
+      "dna_params_total": 8300,
+      "dna_params_per_member": 1660,
+      "adapt_gpu_sec": 5.34,
+      "mse_nominal_on_shock": 0.9675,
+      "mse_vita_on_shock": 0.0684,
+      "mse_ft_on_shock": 0.1004,
+      "rollout_err_reduction_pct": 92.9,
+      "ctrl_nom_on_shock_return": 89.4,
+      "ctrl_vita_on_shock_return": 26.1,
+      "ctrl_recovery_delta": -63.4,
+      "ctrl_ms_per_step": 43.74,
+      "vita_forgetting_mse_pct": 0.0,
+      "ft_forgetting_mse_pct": 472.9,
+      "nom_healthy_return": 295.5,
+      "ft_back_nominal_return": 32.5,
+      "vita_back_nominal_return": 295.5
+    },
+    "front_leg_flip": {
+      "n_adapt_steps": 800,
+      "dna_params_total": 8300,
+      "dna_params_per_member": 1660,
+      "adapt_gpu_sec": 0.52,
+      "mse_nominal_on_shock": 1.6814,
+      "mse_vita_on_shock": 0.0759,
+      "mse_ft_on_shock": 0.0788,
+      "rollout_err_reduction_pct": 95.5,
+      "ctrl_nom_on_shock_return": 21.2,
+      "ctrl_vita_on_shock_return": 73.7,
+      "ctrl_recovery_delta": 52.5,
+      "ctrl_ms_per_step": 44.01,
+      "vita_forgetting_mse_pct": 0.0,
+      "ft_forgetting_mse_pct": 871.0,
+      "nom_healthy_return": 295.5,
+      "ft_back_nominal_return": -33.7,
+      "vita_back_nominal_return": 295.5
+    },
+    "ice_payload": {
+      "n_adapt_steps": 800,
+      "dna_params_total": 8300,
+      "dna_params_per_member": 1660,
+      "adapt_gpu_sec": 0.52,
+      "mse_nominal_on_shock": 0.5359,
+      "mse_vita_on_shock": 0.4246,
+      "mse_ft_on_shock": 1.0923,
+      "rollout_err_reduction_pct": 20.8,
+      "ctrl_nom_on_shock_return": 54.9,
+      "ctrl_vita_on_shock_return": 69.3,
+      "ctrl_recovery_delta": 14.4,
+      "ctrl_ms_per_step": 43.75,
+      "vita_forgetting_mse_pct": 0.0,
+      "ft_forgetting_mse_pct": 296.5,
+      "nom_healthy_return": 295.5,
+      "ft_back_nominal_return": 95.9,
+      "vita_back_nominal_return": 295.5
+    }
+  },
+  "robot_physics_jepa": {
+    "n_train_regimes": 320,
+    "n_test_regimes": 80,
+    "train_sec": 1.7,
+    "r2_jepa": {
+      "torso_mass": 0.955,
+      "ground_friction": 0.512,
+      "rear_leg_health": 0.946
+    },
+    "r2_single_frame": {
+      "torso_mass": 0.0,
+      "ground_friction": 0.0,
+      "rear_leg_health": 0.0
+    },
+    "mean_r2_jepa": 0.804,
+    "mean_r2_single_frame": 0.0
+  }
+}

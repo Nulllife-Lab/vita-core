@@ -1,0 +1,105 @@
+{
+  "problem": "Wolfram W1.5: End-to-End Truth-Table -> Self-Healing Local CA",
+  "circuits": {
+    "mux_2to1": {
+      "name": "2-to-1 Multiplexer",
+      "n_inputs": 3,
+      "n_outputs": 1,
+      "n_truth_rows": 8,
+      "synthesized_gates": 3,
+      "auto_grid_shape": [
+        9,
+        14
+      ],
+      "synth_time_ms": 0.14,
+      "total_compile_ms": 34.67,
+      "compile_exactness": 1.0,
+      "tt_grown": 1.0,
+      "pct_destroyed": 56.4,
+      "tt_while_broken": 0.5,
+      "wound_spike": 12.0,
+      "tt_post_heal": 1.0,
+      "final_wound": 0.0
+    },
+    "maj3": {
+      "name": "3-Input Majority",
+      "n_inputs": 3,
+      "n_outputs": 1,
+      "n_truth_rows": 8,
+      "synthesized_gates": 4,
+      "auto_grid_shape": [
+        10,
+        17
+      ],
+      "synth_time_ms": 0.06,
+      "total_compile_ms": 77.99,
+      "compile_exactness": 1.0,
+      "tt_grown": 1.0,
+      "pct_destroyed": 48.1,
+      "tt_while_broken": 0.5,
+      "wound_spike": 18.0,
+      "tt_post_heal": 1.0,
+      "final_wound": 0.0
+    },
+    "random_3bit": {
+      "name": "Random 3-Bit Spec",
+      "n_inputs": 3,
+      "n_outputs": 1,
+      "n_truth_rows": 8,
+      "synthesized_gates": 4,
+      "auto_grid_shape": [
+        10,
+        15
+      ],
+      "synth_time_ms": 0.06,
+      "total_compile_ms": 67.79,
+      "compile_exactness": 1.0,
+      "tt_grown": 1.0,
+      "pct_destroyed": 50.0,
+      "tt_while_broken": 0.5,
+      "wound_spike": 14.0,
+      "tt_post_heal": 1.0,
+      "final_wound": 0.0
+    },
+    "parity4_auto": {
+      "name": "4-Bit Parity (Auto)",
+      "n_inputs": 4,
+      "n_outputs": 1,
+      "n_truth_rows": 16,
+      "synthesized_gates": 3,
+      "auto_grid_shape": [
+        10,
+        14
+      ],
+      "synth_time_ms": 0.08,
+      "total_compile_ms": 63.68,
+      "compile_exactness": 1.0,
+      "tt_grown": 1.0,
+      "pct_destroyed": 61.0,
+      "tt_while_broken": 0.5,
+      "wound_spike": 16.0,
+      "tt_post_heal": 1.0,
+      "final_wound": 0.0
+    },
+    "adder_2bit": {
+      "name": "2-Bit Binary Adder",
+      "n_inputs": 4,
+      "n_outputs": 3,
+      "n_truth_rows": 16,
+      "synthesized_gates": 8,
+      "auto_grid_shape": [
+        17,
+        31
+      ],
+      "synth_time_ms": 0.13,
+      "total_compile_ms": 143.26,
+      "compile_exactness": 1.0,
+      "tt_grown": 1.0,
+      "pct_destroyed": 53.2,
+      "tt_while_broken": 0.0625,
+      "wound_spike": 32.0,
+      "tt_post_heal": 1.0,
+      "final_wound": 0.0
+    }
+  }
+}

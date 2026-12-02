@@ -1,0 +1,146 @@
+{
+  "false_spawn_checks": [
+    {
+      "world_label": "Known Hybrid: 0.8x Grav + 1.0x Wind",
+      "spawned": false,
+      "new_dna_name": null,
+      "unexplained_wound_before": 0.09977568516559485,
+      "val_wound_before": 0.09977568516559485,
+      "val_wound_after": 0.09977568516559485,
+      "wound_reduction_frac": 0.0,
+      "n_rgb_samples": 65,
+      "compile_time_s": 0.0,
+      "inferred_known_w": {
+        "gravity": 0.7197292532318343,
+        "orbital_magnet": 0.0,
+        "crosswind": 0.8874665725503679
+      }
+    },
+    {
+      "world_label": "Known Hybrid: 0.6x Grav + 1.0x Orbit",
+      "spawned": false,
+      "new_dna_name": null,
+      "unexplained_wound_before": 0.05799625701799344,
+      "val_wound_before": 0.05799625701799344,
+      "val_wound_after": 0.05799625701799344,
+      "wound_reduction_frac": 0.0,
+      "n_rgb_samples": 53,
+      "compile_time_s": 0.0,
+      "inferred_known_w": {
+        "gravity": 0.5928408564545604,
+        "orbital_magnet": 0.871369963282163,
+        "crosswind": 0.0
+      }
+    }
+  ],
+  "autonomous_discoveries": [
+    {
+      "world_label": "Mystery Law #1: Swirl Vortex",
+      "spawned": true,
+      "new_dna_name": "auto_vortex",
+      "unexplained_wound_before": 0.2699108153120965,
+      "val_wound_before": 0.28416379939203396,
+      "val_wound_after": 0.14986731563630987,
+      "wound_reduction_frac": 0.4726023654070303,
+      "n_rgb_samples": 187,
+      "compile_time_s": 0.16166909993626177,
+      "inferred_known_w": {
+        "gravity": 0.1557750039018942,
+        "orbital_magnet": 0.11302776411534632,
+        "crosswind": 0.2883171012965962
+      }
+    },
+    {
+      "world_label": "Mystery Law #2: Viscous Drag",
+      "spawned": true,
+      "new_dna_name": "auto_drag",
+      "unexplained_wound_before": 0.10786123530709887,
+      "val_wound_before": 0.14114451397742545,
+      "val_wound_after": 0.05410839547403157,
+      "wound_reduction_frac": 0.6166454228416868,
+      "n_rgb_samples": 132,
+      "compile_time_s": 0.12128419999498874,
+      "inferred_known_w": {
+        "gravity": 0.019042702230812163,
+        "orbital_magnet": 0.0,
+        "crosswind": 0.03396372911064023,
+        "auto_vortex": 0.09301862402127595
+      }
+    }
+  ],
+  "final_dna_library": [
+    "gravity",
+    "orbital_magnet",
+    "crosswind",
+    "auto_vortex",
+    "auto_drag"
+  ],
+  "forgetting_showdown": {
+    "task1_monolithic": [
+      3.1270459589444934,
+      14.039288242161273,
+      12.104473881589042
+    ],
+    "task1_vita": [
+      2.825912180004848,
+      3.168650833393137,
+      3.1408904645591975
+    ],
+    "task2_monolithic": [
+      3.232978641779886,
+      12.747030257516439
+    ],
+    "task2_vita": [
+      3.9757170560045374,
+      4.010520947848757
+    ],
+    "task3_monolithic": 1.0079579504413738,
+    "task3_vita": 1.175605327222082
+  },
+  "discovered_plus_old_hybrids": {
+    "Discovered Vortex + 0.7x Grav": {
+      "pre_discovery_err_px": 12.196532239019872,
+      "monolithic_err_px": 13.81593378716045,
+      "stage5_vita_err_px": 4.908068922286232,
+      "inferred_w": {
+        "gravity": 0.5053833016439916,
+        "orbital_magnet": 0.5096882939337367,
+        "crosswind": 0.0,
+        "auto_vortex": 0.8031671760751449,
+        "auto_drag": 0.0
+      }
+    },
+    "Discovered Drag + 1.0x Wind": {
+      "pre_discovery_err_px": 8.77392055971755,
+      "monolithic_err_px": 4.519890393979019,
+      "stage5_vita_err_px": 2.049413993044032,
+      "inferred_w": {
+        "gravity": 0.0,
+        "orbital_magnet": 0.0,
+        "crosswind": 0.9590947099891103,
+        "auto_vortex": 0.09887882634382698,
+        "auto_drag": 0.7989403358399013
+      }
+    },
+    "Vortex + Drag (Both Discovered!)": {
+      "pre_discovery_err_px": 12.361770928071605,
+      "monolithic_err_px": 7.185683088501295,
+      "stage5_vita_err_px": 6.1280068400833345,
+      "inferred_w": {
+        "gravity": 0.16944142201598425,
+        "orbital_magnet": 0.0,
+        "crosswind": 0.0,
+        "auto_vortex": 0.8031814394121811,
+        "auto_drag": 0.7632614587650951
+      }
+    }
+  },
+  "vortex_gravity_mpc": {
+    "naive_miss_px": 13.61425998210907,
+    "pre_discovery_miss_px": 18.01662130355835,
+    "stage5_miss_px": 2.842151379585266,
+    "naive_hit_rate": 0.3,
+    "pre_discovery_hit_rate": 0.0,
+    "stage5_hit_rate": 1.0
+  }
+}

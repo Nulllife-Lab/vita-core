@@ -1,0 +1,189 @@
+{
+  "adapter": "AMD Radeon RX 9060 XT",
+  "backend": "Vulkan",
+  "projector_params": 926720,
+  "lora_params": 884736,
+  "n_train": 1650,
+  "n_val": 150,
+  "epochs": 4,
+  "total_sec": 470.4394,
+  "before_true_z_ppl": 1.095597,
+  "after_true_z_ppl": 1.0808167,
+  "after_wrong_z_ppl": 1.1403311,
+  "steering_nll_gap": 0.05360166,
+  "checkpoint_path": "data/models/vita_v5/rust_concept_broca\\concept_broca.safetensors",
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": 0.09129942,
+      "val_loss_true_z": 0.09129942,
+      "val_ppl_true_z": 1.095597,
+      "val_loss_wrong_z": 0.11090704,
+      "val_ppl_wrong_z": 1.1172911,
+      "steering_nll_gap": 0.019607618,
+      "epoch_sec": 0.0
+    },
+    {
+      "epoch": 1,
+      "train_loss": 0.17293938,
+      "val_loss_true_z": 0.09860077,
+      "val_ppl_true_z": 1.1036257,
+      "val_loss_wrong_z": 0.099672936,
+      "val_ppl_wrong_z": 1.1048095,
+      "steering_nll_gap": 0.0010721684,
+      "epoch_sec": 107.819626
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.15036778,
+      "val_loss_true_z": 0.09204689,
+      "val_ppl_true_z": 1.0964162,
+      "val_loss_wrong_z": 0.10277672,
+      "val_ppl_wrong_z": 1.108244,
+      "steering_nll_gap": 0.010729834,
+      "epoch_sec": 108.81854
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.12980811,
+      "val_loss_true_z": 0.082440466,
+      "val_ppl_true_z": 1.085934,
+      "val_loss_wrong_z": 0.10605994,
+      "val_ppl_wrong_z": 1.1118885,
+      "steering_nll_gap": 0.023619473,
+      "epoch_sec": 109.02473
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.10872803,
+      "val_loss_true_z": 0.07771703,
+      "val_ppl_true_z": 1.0808167,
+      "val_loss_wrong_z": 0.13131869,
+      "val_ppl_wrong_z": 1.1403311,
+      "steering_nll_gap": 0.05360166,
+      "epoch_sec": 109.11511
+    }
+  ],
+  "samples": [
+    {
+      "val_idx": 0,
+      "wrong_idx": 1,
+      "title": "Palais Modena",
+      "role": "PREMISE",
+      "target": "Today it houses offices of the Federal Ministry of the Interior.",
+      "wrong_target": "It was built and owned by the Habsburgs of the Austria-Este branch of the family.",
+      "generated_true_z": "Today it houses offices of the Federal Ministry of the Interior.",
+      "generated_wrong_z": "It was built and owned by the Habsburgs of the Austria-Este branch."
+    },
+    {
+      "val_idx": 3,
+      "wrong_idx": 4,
+      "title": "Bayer designation",
+      "role": "EVIDENCE",
+      "target": "Interestingly, the original list of Bayer designations contained 1,564 stars.",
+      "wrong_target": "Interestingly, the brighter stars were assigned their first systematic names by the German astronomer Johann Bayer in 1603, in his star atlas Uranometria.",
+      "generated_true_z": "Interestingly, the brighter stars were assigned their first systematic names by the German astronomer Johann Bayer in 1603.",
+      "generated_wrong_z": "Interestingly, the brighter stars were assigned their first systematic names by the German astronomer Johann Bayer in 1603."
+    },
+    {
+      "val_idx": 6,
+      "wrong_idx": 7,
+      "title": "Clay Wade Bailey Bridge",
+      "role": "CONCLUSION",
+      "target": "Key takeaway: The Clay Wade Bailey Bridge is a cantilever bridge carrying U.S.",
+      "wrong_target": "Key takeaway: Route 127 across the Ohio River, connecting Cincinnati, Ohio and Covington, Kentucky.",
+      "generated_true_z": "Key takeaway: Route 127 across the Ohio River, connecting Cincinnati, Kentucky.",
+      "generated_wrong_z": "Key takeaway: Route 127 across the Ohio River, connecting Cincinnati and Kentucky."
+    },
+    {
+      "val_idx": 9,
+      "wrong_idx": 10,
+      "title": "Eucalyptus melanophloia",
+      "role": "PREMISE",
+      "target": "Eucalyptus melanophloia, commonly known as silver-leaved ironbark, is a species of tree that is endemic to northeastern Australia.",
+      "wrong_target": "It is a small to medium-sized tree with rough, hard ironbark on the trunk and branches.",
+      "generated_true_z": "Eucalyptus melanophloia, commonly known as silver-leaved ironbark.",
+      "generated_wrong_z": "It is a small to medium-sized tree with rough, hard ironbark on the trunk and branches."
+    },
+    {
+      "val_idx": 12,
+      "wrong_idx": 13,
+      "title": "Reichsschule Feldafing",
+      "role": "EVIDENCE",
+      "target": "Specifically, the school was sponsored by the leadership of the Nazi Party.",
+      "wrong_target": "Specifically, in 1938, the school got a new building, designed by Alois Degano, and was renamed Reichsschule der NSDAP Feldafing.",
+      "generated_true_z": "Specifically, the school was sponsored by the leadership of Nazi Party.",
+      "generated_wrong_z": "Specifically, the school was sponsored by the leadership of Nazi Party."
+    },
+    {
+      "val_idx": 15,
+      "wrong_idx": 16,
+      "title": "Kiss (South Korean group)",
+      "role": "CONCLUSION",
+      "target": "Interestingly, Kiss (Korea International Super Star, stylized as KISS) was a South Korean female pop trio.",
+      "wrong_target": "Interestingly, the music video stars actress Goo Hye-Joo, and actor Shin Hyun-joon, which increased initial public interest in the song.",
+      "generated_true_z": "Interestingly, Kiss (Korea International Super Star, stylized as KISS) was a South Korean female pop trio.",
+      "generated_wrong_z": "Interestingly, Their debut single \"Because I'm a Girl\" () was a 2001 hit."
+    },
+    {
+      "val_idx": 18,
+      "wrong_idx": 19,
+      "title": "CHNI-FM",
+      "role": "PREMISE",
+      "target": "The station airs an classic/active rock format branded as Q88.9.",
+      "wrong_target": "CHNI-FM is a Canadian FM radio station in Saint John, New Brunswick.",
+      "generated_true_z": "CHNI-FM (88.9 MHz) is a Canadian FM radio station in Saint John, New Brunswick.",
+      "generated_wrong_z": "CHNI-FM (88.9 MHz) is a Canadian FM radio station in Saint John, New Brunswick."
+    },
+    {
+      "val_idx": 21,
+      "wrong_idx": 22,
+      "title": "NIR 80 Class",
+      "role": "EVIDENCE",
+      "target": "Interestingly, History By the early 1970s, the MEDs and units inherited from the Great Northern Railway (GNR) had been in service for 20 years, and the MPDs for 10 years.",
+      "wrong_target": "Interestingly, they were affectionately nicknamed 'Thumpers' by rail enthusiasts due to the thumping noise their engines produced.",
+      "generated_true_z": "Interestingly, the 80 Class is a type of diesel electric multiple unit formerly used by Northern Ireland Railways.",
+      "generated_wrong_z": "Interestingly, the 80 Class is a type of diesel electric multiple unit formerly used by Northern Ireland Railways."
+    },
+    {
+      "val_idx": 24,
+      "wrong_idx": 25,
+      "title": "Kitaguni",
+      "role": "CONCLUSION",
+      "target": "Key takeaway: Operated by West Japan Railway Company (JR West), it ran between and , taking approximately nine hours northbound and eight hours southbound.",
+      "wrong_target": "Key takeaway: Reduced to seasonal operations in March 2012, the service was officially discontinued in January 2013.",
+      "generated_true_z": "Key takeaway: The was an overnight train service that operated in Japan from October 1961 until January 2013.",
+      "generated_wrong_z": "Key takeaway: The was an overnight train service that operated in Japan from October 1961 until January 2013."
+    },
+    {
+      "val_idx": 27,
+      "wrong_idx": 28,
+      "title": "Université Nice-Sophia-Antipolis",
+      "role": "PREMISE",
+      "target": "It was founded in 1965 and was organized in eight faculties, two autonomous institutes and an engineering school.",
+      "wrong_target": "It was merged in 2019 into the Côte d'Azur University.",
+      "generated_true_z": "It was founded in 1965 and is organized in eight faculties, two autonomous institutes and an engineering school.",
+      "generated_wrong_z": "It was founded in 1965 and is organized in eight faculties, two autonomous institutes and an engineering school."
+    },
+    {
+      "val_idx": 30,
+      "wrong_idx": 31,
+      "title": "Larry Fleisher",
+      "role": "EVIDENCE",
+      "target": "Specifically, Lawrence Fleisher was an American attorney and sports agent.",
+      "wrong_target": "Specifically, for 19 additional years, Fleisher would continue to serve, without salary, as general counsel for the Players’ Association, arguing before U.S.",
+      "generated_true_z": "Specifically, Lawrence Fleisher (September 26, 1930 — May 4,...",
+      "generated_wrong_z": "Specifically, Lawrence Fleisher (September 26, 1930 — May 4,..."
+    },
+    {
+      "val_idx": 33,
+      "wrong_idx": 34,
+      "title": "Kambu Swayambhuva",
+      "role": "CONCLUSION",
+      "target": "Interestingly, Coedes suggests that the Kambu Swayambhuva legend has its origins in southern India, as a version of the Kanchi Pallava dynasty creation myth.",
+      "wrong_target": "Interestingly, Kambu Swayambhuva or Kambu Svayambhuva was an ancestor of the Kambuja tribe and king of Aryadesa.",
+      "generated_true_z": "Interestingly, Claimed to be the eponym of the Kambojas, Kambu Swayambhuva is characterized as a Brahmin chieftain.",
+      "generated_wrong_z": "Interestingly, Claimed to be the eponym of the Kambojas, Kambu Swayambhuva is characterized as a Brahmin chieftain."
+    }
+  ]
+}

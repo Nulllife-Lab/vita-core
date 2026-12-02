@@ -1,0 +1,65 @@
+{
+  "base_3d_dna": {
+    "val_dv_rmse": 0.13082382082939148,
+    "n_params": 5014
+  },
+  "zero_seed_3d_discovery": {
+    "exact_rate_pct": 100.0,
+    "mean_xy_err": 0.5106466839710871,
+    "mean_z_err": 0.6756304423014323,
+    "mean_xyz_err": 0.8978336408734322
+  },
+  "passive_video_distillation": {
+    "3d_gravity_y": {
+      "n_samples": 539,
+      "n_params": 1443,
+      "val_before": 0.19109134376049042,
+      "val_after": 0.12946240603923798,
+      "val_gain_pct": 32.25103581797863,
+      "accepted": true,
+      "grid_rmse": 0.017742911353707314,
+      "grid_cos_sim": 0.991788923740387,
+      "time_s": 1.82
+    },
+    "3d_wind_z": {
+      "n_samples": 469,
+      "n_params": 1443,
+      "val_before": 0.24253123998641968,
+      "val_after": 0.21323780715465546,
+      "val_gain_pct": 12.078210144558895,
+      "accepted": false,
+      "grid_rmse": 0.03657887876033783,
+      "grid_cos_sim": 0.959808349609375,
+      "time_s": 1.73
+    },
+    "3d_vortex_xy": {
+      "n_samples": 649,
+      "n_params": 1443,
+      "val_before": 0.1660022735595703,
+      "val_after": 0.12000756710767746,
+      "val_gain_pct": 27.707275006319442,
+      "accepted": true,
+      "grid_rmse": 0.036274608224630356,
+      "grid_cos_sim": 0.9470694661140442,
+      "time_s": 2.01
+    }
+  },
+  "unseen_3d_hybrid_occlusion_suite": {
+    "true_weights": {
+      "gravity_y": 0.8,
+      "wind_z": 1.0
+    },
+    "inferred_weights_mean": {
+      "3d_gravity_y": 0.7198789695567699,
+      "3d_wind_z": 1.6167232005342602,
+      "3d_vortex_xy": 0.0
+    },
+    "occ_err_world_model": 8.616485261917115,
+    "occ_err_vision_only": 20.822580337524414,
+    "occ_error_reduction_pct": 58.61951246076199,
+    "vis_err_world_model": 3.1841850757598875,
+    "hero_occ_wm_err": 6.42971658706665,
+    "hero_occ_vo_err": 17.74239730834961
+  },
+  "total_runtime_s": 20.59
+}

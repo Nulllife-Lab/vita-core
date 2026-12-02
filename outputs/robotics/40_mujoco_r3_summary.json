@@ -1,0 +1,150 @@
+{
+  "device": "AMD Radeon RX 9060 XT",
+  "total_runtime_sec": 610.2,
+  "nominal_base": {
+    "params": 231460,
+    "train_steps": 10000,
+    "rollout_mse": 0.01137
+  },
+  "nominal_manipulation": {
+    "flat_micro": {
+      "init_dist_cm": 23.28,
+      "final_dist_cm": 26.1,
+      "dist_improvement_cm": -2.81,
+      "success_pct": 0.0,
+      "mean_return": -35.7,
+      "mean_reflexes": 0.0,
+      "ctrl_ms_per_step": 33.21,
+      "mean_hyper_ms": 0.0
+    },
+    "vita_macro_micro": {
+      "init_dist_cm": 23.28,
+      "final_dist_cm": 23.57,
+      "dist_improvement_cm": -0.28,
+      "success_pct": 0.0,
+      "mean_return": -94.84,
+      "mean_reflexes": 3.7,
+      "ctrl_ms_per_step": 40.08,
+      "mean_hyper_ms": 0.0
+    }
+  },
+  "zeroshot_hyper_dna": {
+    "params": 87374,
+    "train_sec": 4.4,
+    "hidden_physics_probe": {
+      "r2_hyper_jepa": {
+        "shoulder_pan_polarity": 0.703,
+        "elbow_flex_health": 0.71,
+        "arm_damping_scale": 0.809,
+        "forearm_payload_mass": 0.003
+      },
+      "r2_single_frame": {
+        "shoulder_pan_polarity": 0.007,
+        "elbow_flex_health": 0.002,
+        "arm_damping_scale": 0.0,
+        "forearm_payload_mass": 0.0
+      },
+      "mean_r2": 0.556,
+      "mean_r2_single_frame": 0.002
+    },
+    "shocks": {
+      "shoulder_elbow_damage": {
+        "mse_nominal": 0.04014,
+        "mse_zeroshot": 0.0055,
+        "err_reduction_pct": 86.3,
+        "infer_ms": 1.492,
+        "vita_forgetting_pct": 0.0,
+        "ft_forgetting_pct": 323.2,
+        "discovered_W_diag": [
+          0.58,
+          0.7,
+          1.04,
+          0.55,
+          0.96,
+          1.12,
+          0.97
+        ]
+      },
+      "shoulder_flip": {
+        "mse_nominal": 0.03796,
+        "mse_zeroshot": 0.01179,
+        "err_reduction_pct": 68.9,
+        "infer_ms": 1.718,
+        "vita_forgetting_pct": 0.0,
+        "ft_forgetting_pct": 372.0,
+        "discovered_W_diag": [
+          -0.02,
+          0.82,
+          0.48,
+          1.07,
+          1.0,
+          1.09,
+          1.0
+        ]
+      },
+      "heavy_arm_damping": {
+        "mse_nominal": 0.06673,
+        "mse_zeroshot": 0.00399,
+        "err_reduction_pct": 94.0,
+        "infer_ms": 1.357,
+        "vita_forgetting_pct": 0.0,
+        "ft_forgetting_pct": 562.2,
+        "discovered_W_diag": [
+          0.78,
+          0.63,
+          1.05,
+          0.71,
+          0.94,
+          1.13,
+          0.97
+        ]
+      }
+    }
+  },
+  "live_shocks": {
+    "mid_reach_shoulder_flip": {
+      "unadapted": {
+        "init_dist_cm": 23.51,
+        "final_dist_cm": 23.04,
+        "dist_improvement_cm": 0.47,
+        "success_pct": 0.0,
+        "mean_return": -138.84,
+        "mean_reflexes": 0.0,
+        "ctrl_ms_per_step": 41.68,
+        "mean_hyper_ms": 0.0
+      },
+      "vita_zeroshot": {
+        "init_dist_cm": 23.51,
+        "final_dist_cm": 22.96,
+        "dist_improvement_cm": 0.55,
+        "success_pct": 0.0,
+        "mean_return": -118.82,
+        "mean_reflexes": 1.5,
+        "ctrl_ms_per_step": 48.43,
+        "mean_hyper_ms": 1.287
+      }
+    },
+    "mid_push_object_knock": {
+      "openloop_macro": {
+        "init_dist_cm": 24.95,
+        "final_dist_cm": 30.99,
+        "dist_improvement_cm": -6.04,
+        "success_pct": 0.0,
+        "mean_return": -73.31,
+        "mean_reflexes": 0.0,
+        "ctrl_ms_per_step": 41.01,
+        "mean_hyper_ms": 0.0
+      },
+      "vita_wound_reflex": {
+        "init_dist_cm": 24.95,
+        "final_dist_cm": 30.41,
+        "dist_improvement_cm": -5.46,
+        "success_pct": 0.0,
+        "mean_return": -99.15,
+        "mean_reflexes": 3.3,
+        "ctrl_ms_per_step": 40.06,
+        "mean_hyper_ms": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "problem": "Wolfram W4: Biological Evolution on Computationally Irreducible Landscapes",
+  "genome_bytes": {
+    "raw_ca": 420,
+    "vita_dna": 348
+  },
+  "task1_bilateral_organ": {
+    "raw_ca_mean_fitness": 0.3142,
+    "vita_dna_mean_fitness": 0.7468,
+    "raw_ca_viable_mutant_pct": 0.0,
+    "vita_dna_viable_mutant_pct": 100.0
+  },
+  "task2_softbody_walker": {
+    "raw_ca_mean_fitness": 0.3294,
+    "vita_dna_mean_fitness": 1.7984,
+    "raw_ca_amputation": {
+      "healthy_speed": 0.4142,
+      "amputated_speed": 0.3277,
+      "healed_speed": 0.2963,
+      "speed_recovery_pct": 71.5,
+      "body_iou_recovery_pct": 64.6
+    },
+    "vita_dna_amputation": {
+      "healthy_speed": 1.8215,
+      "amputated_speed": 0.603,
+      "healed_speed": 1.8215,
+      "speed_recovery_pct": 100.0,
+      "body_iou_recovery_pct": 100.0
+    }
+  },
+  "mutational_landscape": {
+    "raw_ca": [
+      {
+        "sigma": 0.02,
+        "viable_pct": 0.0,
+        "mean_fitness_retention": 1.0,
+        "fitness_std": 0.0
+      },
+      {
+        "sigma": 0.05,
+        "viable_pct": 0.0,
+        "mean_fitness_retention": 1.0,
+        "fitness_std": 0.0
+      },
+      {
+        "sigma": 0.1,
+        "viable_pct": 0.0,
+        "mean_fitness_retention": 1.0,
+        "fitness_std": 0.0
+      },
+      {
+        "sigma": 0.2,
+        "viable_pct": 0.0,
+        "mean_fitness_retention": 0.8487,
+        "fitness_std": 0.1086
+      },
+      {
+        "sigma": 0.4,
+        "viable_pct": 0.0,
+        "mean_fitness_retention": 0.7741,
+        "fitness_std": 0.1252
+      }
+    ],
+    "vita_dna": [
+      {
+        "sigma": 0.02,
+        "viable_pct": 100.0,
+        "mean_fitness_retention": 0.9884,
+        "fitness_std": 0.0062
+      },
+      {
+        "sigma": 0.05,
+        "viable_pct": 100.0,
+        "mean_fitness_retention": 0.9772,
+        "fitness_std": 0.0093
+      },
+      {
+        "sigma": 0.1,
+        "viable_pct": 100.0,
+        "mean_fitness_retention": 0.9629,
+        "fitness_std": 0.0114
+      },
+      {
+        "sigma": 0.2,
+        "viable_pct": 100.0,
+        "mean_fitness_retention": 0.9227,
+        "fitness_std": 0.0232
+      },
+      {
+        "sigma": 0.4,
+        "viable_pct": 100.0,
+        "mean_fitness_retention": 0.858,
+        "fitness_std": 0.0533
+      }
+    ]
+  }
+}

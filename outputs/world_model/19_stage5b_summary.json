@@ -1,0 +1,82 @@
+{
+  "foundation_backbone": {
+    "dino_params": 22056576,
+    "resnet18_fpn_params": 683072
+  },
+  "open_world_tracking_by_bg": {
+    "wood_desk": {
+      "stage3_color_err_px": 25.753367980321247,
+      "stage4a_ball_cnn_ood_err_px": 10.285303098149598,
+      "stage5b_dinov2_fpn_err_px": 0.652458310049648
+    },
+    "forest_moss": {
+      "stage3_color_err_px": 20.957895840207737,
+      "stage4a_ball_cnn_ood_err_px": 16.247370881959796,
+      "stage5b_dinov2_fpn_err_px": 0.7333806431076179
+    },
+    "ceramic_mosaic": {
+      "stage3_color_err_px": 19.57495331267516,
+      "stage4a_ball_cnn_ood_err_px": 12.430517969963452,
+      "stage5b_dinov2_fpn_err_px": 0.6965975987259299
+    },
+    "sunlit_granite": {
+      "stage3_color_err_px": 22.201118455578882,
+      "stage4a_ball_cnn_ood_err_px": 7.497326927880446,
+      "stage5b_dinov2_fpn_err_px": 0.7619199530842403
+    }
+  },
+  "unknown_occluders_224": {
+    "brick_pillar": {
+      "visible_err_px": 0.8378447622877278,
+      "behind_occluder_wm_px": 5.718637935046492,
+      "behind_occluder_vision_only_px": 10.079844478903146,
+      "zero_shot_occluder_det_acc": 0.9803921568627451,
+      "inferred_w": {
+        "gravity": 0.8549508152926533,
+        "orbital_magnet": 0.0,
+        "crosswind": 0.4272120860801917
+      }
+    },
+    "wood_plank": {
+      "visible_err_px": 0.6004402421806988,
+      "behind_occluder_wm_px": 9.709026002883911,
+      "behind_occluder_vision_only_px": 14.325634713967641,
+      "zero_shot_occluder_det_acc": 1.0,
+      "inferred_w": {
+        "gravity": 0.42407106023341545,
+        "orbital_magnet": 1.2171249942541427,
+        "crosswind": 0.23023808498883339
+      }
+    }
+  },
+  "open_world_autonomous_discovery": {
+    "world_label": "Open-World 224x224 Swirl Vortex",
+    "spawned": true,
+    "new_dna_name": "auto_vortex",
+    "unexplained_wound_before": 0.2521841062959981,
+    "val_wound_before": 0.23018348818788162,
+    "val_wound_after": 0.1449169902345882,
+    "wound_reduction_frac": 0.37042838573936604,
+    "n_rgb_samples": 132,
+    "compile_time_s": 0.1478219999698922,
+    "inferred_known_w": {
+      "gravity": 0.1337242008150939,
+      "orbital_magnet": 0.16,
+      "crosswind": 0.33724416747759073
+    }
+  },
+  "grand_unified_mpc": {
+    "inferred_w": {
+      "gravity": 0.483240041043275,
+      "orbital_magnet": 1.3983083538267986,
+      "crosswind": 0.19416824130050497,
+      "auto_vortex": 0.6629351666933985
+    },
+    "naive_miss_px": 15.808992004394531,
+    "pre_discovery_miss_px": 17.249604511260987,
+    "stage5b_miss_px": 4.5189992666244505,
+    "naive_hit_rate": 0.1,
+    "pre_discovery_hit_rate": 0.0,
+    "stage5b_hit_rate": 0.7
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "hybrid_hierarchical": {
+    "size_16": {
+      "mean_path_cost": 54.8,
+      "flat_opt": 1.0,
+      "hier_acc": 1.0,
+      "hier_near_opt": 1.0,
+      "flat_steps": 61.9,
+      "hier_macro_steps": 16.0,
+      "hier_micro_steps": 6.8,
+      "flat_updates": 448.6,
+      "hier_total_updates": 126.5,
+      "step_speedup": 2.7149122807017543,
+      "update_savings": 0.7180115916183683
+    },
+    "size_32": {
+      "mean_path_cost": 208.0,
+      "flat_opt": 1.0,
+      "hier_acc": 1.0,
+      "hier_near_opt": 1.0,
+      "flat_steps": 204.875,
+      "hier_macro_steps": 48.5,
+      "hier_micro_steps": 6.75,
+      "flat_updates": 3436.125,
+      "hier_total_updates": 654.25,
+      "step_speedup": 3.7081447963800906,
+      "update_savings": 0.8095965658990869
+    },
+    "shock_minor_32": {
+      "acc": 1.0,
+      "macro_escalation_rate": 0.0,
+      "mean_updates": 21.0,
+      "savings_vs_flat": 0.9938121546961326
+    },
+    "shock_major_32": {
+      "acc": 1.0,
+      "macro_escalation_rate": 1.0,
+      "mean_updates": 324.5,
+      "savings_vs_flat": 0.9043830570902394
+    }
+  },
+  "learned_hierarchical": {
+    "macro_params": 1112,
+    "micro_params": 2072,
+    "results": {
+      "easy": {
+        "flat_learned_acc": 1.0,
+        "hier_learned_acc": 1.0,
+        "hier_learned_near_opt": 1.0,
+        "flat_mae": 1.958282361427943,
+        "hier_macro_mae": 1.5487787922223408,
+        "macro_steps": 10.5,
+        "micro_steps": 8.0
+      },
+      "medium": {
+        "flat_learned_acc": 0.9166666666666666,
+        "hier_learned_acc": 1.0,
+        "hier_learned_near_opt": 0.9166666666666666,
+        "flat_mae": 2.899871051311493,
+        "hier_macro_mae": 1.9966589510440826,
+        "macro_steps": 12.5,
+        "micro_steps": 7.916666666666667
+      },
+      "hard": {
+        "flat_learned_acc": 0.0,
+        "hier_learned_acc": 1.0,
+        "hier_learned_near_opt": 1.0,
+        "flat_mae": 7.210856715838115,
+        "hier_macro_mae": 2.99983682235082,
+        "macro_steps": 25.416666666666668,
+        "micro_steps": 8.0
+      }
+    }
+  }
+}

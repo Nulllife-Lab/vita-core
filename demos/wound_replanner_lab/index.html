@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wound Re-Planner — VITA</title>
+  <link rel="stylesheet" href="../assets/theme.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header id="vita-topbar"></header>
+
+  <main class="page-wrap">
+    <h1 class="maze-title">Wound Re-Planner</h1>
+
+    <div class="maze-stage">
+      <!-- Left: 520x520 Crisp Maze Plate + Compact Icon Toolbar -->
+      <div class="canvas-col">
+        <div class="canvas-frame" id="canvas-frame" title="Click or drag to drop shock blockades or open shortcuts">
+          <canvas id="maze-canvas" width="520" height="520"></canvas>
+          <div class="split-handle" id="split-handle">
+            <div class="split-handle-knob" id="split-knob" title="Drag X-Ray split">&harr;</div>
+          </div>
+        </div>
+
+        <div class="icon-bar">
+          <!-- Playback & Auto-Blockade Showcase Icons -->
+          <div class="icon-group">
+            <button class="icon-btn" id="btn-play-pause" title="Pause / Resume" aria-label="Play or pause">
+              <svg id="icon-pause" viewBox="0 0 24 24"><line x1="9" y1="6" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="18"/></svg>
+              <svg id="icon-play" viewBox="0 0 24 24" style="display:none;"><polygon points="7,5 19,12 7,19" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-step-once" title="Step +1 (Bellman S2 wave)" aria-label="Step forward">
+              <svg viewBox="0 0 24 24"><polygon points="6,6 15,12 6,18" fill="currentColor" stroke="none"/><line x1="18" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-auto-showcase" title="Auto-Blockade Showcase — live mid-walk shocks in Split X-Ray" aria-label="Toggle auto-blockade showcase">
+              <svg viewBox="0 0 24 24"><path d="M12 3l2.2 6.2L20 12l-5.8 2.8L12 21l-2.2-6.2L4 12l5.8-2.8z"/></svg>
+            </button>
+          </div>
+
+          <!-- View Switcher -->
+          <div class="seg-group" id="view-mode-tabs">
+            <button class="icon-btn active" data-view="maze" title="Maze & Optimal Path" aria-label="Maze view">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h9v6h9"/><path d="M15 3v6"/></svg>
+            </button>
+            <button class="icon-btn" data-view="split" title="Split X-Ray (Maze / Wound S2)" aria-label="Split X-Ray view">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+            </button>
+            <button class="icon-btn" data-view="wound" title="Wound S2 Repair Bubble" aria-label="Wound S2 view">
+              <svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </button>
+            <button class="icon-btn" data-view="value" title="Bellman Value Field V(x, y)" aria-label="Value field view">
+              <svg viewBox="0 0 24 24"><polygon points="12,3 3,8 12,13 21,8"/><polyline points="3,13 12,18 21,13"/><polyline points="3,17 12,22 21,17"/></svg>
+            </button>
+          </div>
+
+          <span class="quiet-stat" id="sparse-stat" title="System-1 frozen sparse compute saved">100% sparse</span>
+        </div>
+      </div>
+
+      <!-- Right: Borderless Minimal Control Rail -->
+      <div class="rail">
+        <!-- Live Status Pill + Slim Sparkline -->
+        <div class="rail-block">
+          <div class="status-pill state-optimal" id="status-pill" title="Live System-1 / System-2 optimality & sparse compute saved">
+            <span class="status-dot"></span>
+            <span class="status-text" id="status-text">100% saved &middot; 60 hops</span>
+            <span class="status-meta" id="status-meta">S1</span>
+          </div>
+          <canvas id="sparkline-canvas" width="320" height="40" title="Sparse saved % (emerald) · S2 wound bubble % (vermilion)"></canvas>
+        </div>
+
+        <!-- Shock & Labyrinth Icon Actions + Size Pills -->
+        <div class="rail-block">
+          <div class="action-row">
+            <button class="icon-btn danger" id="btn-drop-blockade" title="Drop surgical blockade ahead on live path" aria-label="Drop blockade ahead">
+              <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="9" y1="5" x2="9" y2="12"/><line x1="15" y1="12" x2="15" y2="19"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-new-maze" title="Generate new braided labyrinth" aria-label="New maze">
+              <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2.5"/><circle cx="9" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="9" r="1.2" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="1.2" fill="currentColor" stroke="none"/><circle cx="15" cy="15" r="1.2" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-reset-agent" title="Reset agent to Start" aria-label="Reset agent">
+              <svg viewBox="0 0 24 24"><line x1="6" y1="6" x2="6" y2="18"/><polygon points="18,6 9,12 18,18" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-clear-blocks" title="Clear all dropped blockades" aria-label="Clear blockades">
+              <svg viewBox="0 0 24 24"><path d="M20 20H7L3 16l9-9 8 8-4 5z"/><line x1="11" y1="8" x2="18" y2="15"/></svg>
+            </button>
+          </div>
+
+          <div class="seg-group size-bar" id="size-pills" role="group" aria-label="Maze grid size">
+            <button class="pill-btn" data-size="25" title="25×25 labyrinth">25&times;25</button>
+            <button class="pill-btn active" data-size="31" title="31×31 labyrinth">31&times;31</button>
+            <button class="pill-btn" data-size="41" title="41×41 labyrinth">41&times;41</button>
+          </div>
+        </div>
+
+        <!-- Silent Collapsible Sliders Drawer -->
+        <details class="more-controls" open>
+          <summary title="Speed, braiding, S1/S2 toggle & export">
+            <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#fff"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#fff"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="11" cy="18" r="2" fill="#fff"/></svg>
+            <span class="mono" id="drawer-summary-stat">0 / 520 cells</span>
+          </summary>
+
+          <div class="more-body">
+            <div class="mini-slider" title="Simulation speed (wavefront & walk rate)">
+              <span>Speed</span>
+              <input type="range" id="slider-speed" min="1" max="6" step="1" value="2" />
+              <strong id="val-speed">2&times;</strong>
+            </div>
+
+            <div class="mini-slider" title="Corridor loop braiding density">
+              <span>Braid</span>
+              <input type="range" id="slider-braiding" min="0.10" max="0.55" step="0.05" value="0.30" />
+              <strong id="val-braiding">0.30</strong>
+            </div>
+
+            <div class="toggle-pills">
+              <div class="icon-group">
+                <button class="icon-btn active" id="btn-sparse" title="Wound-triggered S1/S2 sparsity (toggle off to compare full dense Bellman)" aria-label="Toggle S1/S2 sparse gate">
+                  <span class="mono">S1/S2</span>
+                </button>
+              </div>
+              <div class="icon-group">
+                <button class="icon-btn" id="btn-export-png" title="Save maze snapshot PNG" aria-label="Save PNG">
+                  <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 15l-5-5L5 20"/></svg>
+                </button>
+                <button class="icon-btn" id="btn-reset-all" title="Reset defaults" aria-label="Reset">
+                  <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/bg_automaton.js"></script>
+  <script src="../assets/demos-registry.js"></script>
+  <script src="./maze_engine.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

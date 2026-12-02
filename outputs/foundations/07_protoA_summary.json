@@ -1,0 +1,98 @@
+{
+  "maze": {
+    "train_s": 2.4170551999704912,
+    "n_params": 3713,
+    "stats": {
+      "easy": {
+        "s1_path_acc": 1.0,
+        "s2_path_acc": 1.0,
+        "s2_optimal_acc": 1.0,
+        "s1_halt_rate": 0.0,
+        "mean_s2_steps": 4.5,
+        "mean_sparse_ratio": 0.06762152777777779,
+        "s1_val_mae": 0.06306360056623816,
+        "s2_val_mae": 0.00128534131605799
+      },
+      "medium": {
+        "s1_path_acc": 0.4166666666666667,
+        "s2_path_acc": 1.0,
+        "s2_optimal_acc": 1.0,
+        "s1_halt_rate": 0.0,
+        "mean_s2_steps": 18.75,
+        "mean_sparse_ratio": 0.2531888352184371,
+        "s1_val_mae": 2.031003624200821,
+        "s2_val_mae": 0.01034842881684502
+      },
+      "hard": {
+        "s1_path_acc": 0.0,
+        "s2_path_acc": 1.0,
+        "s2_optimal_acc": 1.0,
+        "s1_halt_rate": 0.0,
+        "mean_s2_steps": 58.416666666666664,
+        "mean_sparse_ratio": 0.24591959500505756,
+        "s1_val_mae": 3.0061996380488076,
+        "s2_val_mae": 0.04752911860123277
+      },
+      "shock_shortcut": {
+        "optimal_rate": 1.0,
+        "mean_steps": 25.2,
+        "mean_sparse_ratio": 0.04406293955610362
+      },
+      "shock_new_wall": {
+        "optimal_rate": 1.0,
+        "mean_steps": 7.7,
+        "mean_sparse_ratio": 0.020271408279220776
+      }
+    }
+  },
+  "sudoku": {
+    "train_s": 1.4463020000839606,
+    "n_params": 4521,
+    "stats": {
+      "easy": {
+        "s1_cell_acc": 0.9818181818181818,
+        "s1_board_acc": 0.8,
+        "s2_board_acc": 1.0,
+        "modes": {
+          "system1_only": 12,
+          "system2_local": 3,
+          "system2_macro": 0
+        },
+        "mean_s2_steps": 0.2,
+        "mean_macro_branches": 0.0,
+        "mean_sparse_ratio": 0.027160493827160494
+      },
+      "medium": {
+        "s1_cell_acc": 0.598095238095238,
+        "s1_board_acc": 0.0,
+        "s2_board_acc": 1.0,
+        "modes": {
+          "system1_only": 0,
+          "system2_local": 11,
+          "system2_macro": 4
+        },
+        "mean_s2_steps": 5.533333333333333,
+        "mean_macro_branches": 0.6,
+        "mean_sparse_ratio": 0.2135645487895587
+      },
+      "hard": {
+        "s1_cell_acc": 0.24999999999999997,
+        "s1_board_acc": 0.0,
+        "s2_board_acc": 1.0,
+        "modes": {
+          "system1_only": 0,
+          "system2_local": 0,
+          "system2_macro": 15
+        },
+        "mean_s2_steps": 107.33333333333333,
+        "mean_macro_branches": 19.933333333333334,
+        "mean_sparse_ratio": 0.4038161142840398
+      },
+      "corruption_heal": {
+        "valid_rate": 1.0,
+        "mean_steps": 1.6,
+        "mean_sparse_ratio": 0.18606701940035272
+      }
+    }
+  }
+}

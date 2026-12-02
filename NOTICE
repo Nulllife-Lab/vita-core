@@ -1,0 +1,25 @@
+VITA
+Copyright (C) 2026 Francis Renzaho <frank@nulllife.dev>
+
+This software is dual-licensed:
+  1. GNU Affero General Public License v3.0 (AGPL-3.0-only) — see LICENSE.
+  2. Commercial License — available from Francis Renzaho for proprietary or
+     closed-source commercial deployment without AGPLv3 copyleft obligations
+     (see COMMERCIAL_LICENSE.md).
+
+OPEN-RESEARCH & HUMANITARIAN PLEDGE
+===================================
+To ensure this work accelerates scientific discovery and never hinders human
+progress, Francis Renzaho pledges that VITA — together with any future patents
+or commercial extensions directly derived from this research by Francis Renzaho
+— shall remain available on a royalty-free basis for:
+  - Universities, academic institutions, students, and independent researchers
+    conducting non-commercial open scientific research;
+  - Registered non-profit organizations and open-source educational projects;
+  - Humanitarian, environmental protection, and disaster search-and-rescue
+    deployments operating on a non-commercial basis.
+
+This pledge does not restrict the open-source rights already granted under
+GNU AGPLv3 (LICENSE), nor does it waive commercial licensing requirements for
+for-profit proprietary products, commercial SaaS services, or closed-source
+industrial deployments (see COMMERCIAL_LICENSE.md).

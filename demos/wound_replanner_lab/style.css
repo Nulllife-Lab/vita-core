@@ -1,0 +1,297 @@
+/* ==========================================================================
+   Wound Re-Planner — Ultra-Minimalist Distill Icon-First Stylesheet
+   ========================================================================== */
+
+.maze-title {
+  margin: 4px 0 22px;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.maze-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 520px) minmax(260px, 1fr);
+  gap: 36px;
+  align-items: start;
+}
+
+@media (max-width: 820px) {
+  .maze-stage {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* Left: 520x520 Crisp White Plate + Compact Icon Toolbar */
+.canvas-col {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.canvas-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  touch-action: none;
+  cursor: crosshair;
+  user-select: none;
+}
+
+.canvas-frame canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.split-handle {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--accent);
+  pointer-events: none;
+  display: none;
+}
+
+.split-handle.visible {
+  display: block;
+}
+
+.split-handle-knob {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid var(--accent);
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  font-size: 11px;
+  pointer-events: auto;
+  cursor: ew-resize;
+}
+
+.icon-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.icon-group {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.seg-group {
+  display: inline-flex;
+  align-items: center;
+  background: var(--bg-soft);
+  padding: 2px;
+  border-radius: var(--radius);
+  gap: 2px;
+}
+
+.seg-group .icon-btn {
+  height: 28px;
+  min-width: 28px;
+  background: transparent;
+}
+
+.seg-group .icon-btn:hover {
+  background: var(--bg-hover);
+}
+
+.seg-group .icon-btn.active {
+  background: #ffffff;
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.quiet-stat {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-3);
+}
+
+/* Right: Borderless Minimal Rail */
+.rail {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rail-block {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+/* Live Status Pill + Slim Sparkline */
+.status-pill {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 10px;
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ok);
+  flex-shrink: 0;
+}
+
+.status-pill.state-repairing .status-dot {
+  background: var(--accent);
+}
+
+.status-pill.state-blocked .status-dot {
+  background: var(--danger);
+}
+
+.status-text {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--ink);
+}
+
+.status-pill.state-blocked .status-text {
+  color: var(--danger);
+}
+
+.status-meta {
+  color: var(--ink-2);
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+#sparkline-canvas {
+  width: 100%;
+  height: 40px;
+  display: block;
+}
+
+/* Action Row & Size Pills */
+.action-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+}
+
+.action-row .icon-btn {
+  width: 100%;
+  height: 34px;
+}
+
+.size-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  width: 100%;
+}
+
+.pill-btn {
+  border: none;
+  background: transparent;
+  padding: 5px 8px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.pill-btn:hover {
+  color: var(--ink);
+}
+
+.pill-btn.active {
+  background: #ffffff;
+  color: var(--ink);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+/* Silent Collapsible Sliders Drawer */
+.more-controls summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  list-style: none;
+  cursor: pointer;
+  color: var(--ink-3);
+  font-size: 12px;
+  padding: 4px 0;
+  user-select: none;
+}
+
+.more-controls summary::-webkit-details-marker {
+  display: none;
+}
+
+.more-controls summary:hover,
+.more-controls[open] summary {
+  color: var(--ink);
+}
+
+.more-controls summary svg {
+  width: 14px;
+  height: 14px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.more-body {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.mini-slider {
+  display: grid;
+  grid-template-columns: 44px 1fr 38px;
+  align-items: center;
+  gap: 10px;
+  font-size: 11.5px;
+  color: var(--ink-2);
+}
+
+.mini-slider strong {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--ink);
+  text-align: right;
+}
+
+.toggle-pills {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+}

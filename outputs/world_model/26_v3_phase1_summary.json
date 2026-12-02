@@ -1,0 +1,26 @@
+{
+  "n_params": 57548,
+  "hidden_property_discovery_r2": {
+    "mass_jepa": 0.7099,
+    "mass_single_frame": -0.0138,
+    "damping_jepa": 0.7652,
+    "damping_single_frame": -0.0038,
+    "charge_coupling_jepa": 0.9049,
+    "charge_sign_accuracy_pct": 93.5,
+    "charge_coupling_single_frame": -0.0091,
+    "mean_jepa_r2": 0.7933,
+    "mean_single_frame_r2": 0.0
+  },
+  "multistep_3d_rollout": {
+    "horizon": 14,
+    "jepa_mean_err": 2.048,
+    "kinematic_only_mean_err": 4.158,
+    "error_reduction_pct": 50.7
+  },
+  "latent_dna_router": {
+    "n_archetypes": 16,
+    "top4_recall_pct": 97.9,
+    "top1_recall_pct": 79.2
+  },
+  "total_runtime_s": 56.6
+}

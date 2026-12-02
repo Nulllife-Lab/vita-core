@@ -1,0 +1,202 @@
+{
+  "problem": "Wolfram W5: Metric-Free Asynchronous Causal Invariance & Continuum Limits",
+  "pillar_5a_emergent_dimensions": [
+    {
+      "name": "H1: Wolfram 1D Filament",
+      "n_nodes": 257,
+      "n_edges": 256,
+      "radii": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "d_eff_curve": [
+        0.737,
+        0.83,
+        0.874,
+        0.899,
+        0.916
+      ],
+      "ball_volumes": [
+        1.0,
+        3.0,
+        5.0,
+        7.0,
+        9.0,
+        11.0,
+        13.0
+      ],
+      "estimated_dimension": 0.868
+    },
+    {
+      "name": "H2: Wolfram 2D Spatial Sheet",
+      "n_nodes": 545,
+      "n_edges": 1568,
+      "radii": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "d_eff_curve": [
+        1.421,
+        1.603,
+        1.683,
+        1.723,
+        1.708
+      ],
+      "ball_volumes": [
+        1.0,
+        7.0,
+        18.75,
+        35.92,
+        58.29,
+        85.62,
+        116.92
+      ],
+      "estimated_dimension": 1.67
+    },
+    {
+      "name": "H3: 3D Volumetric Complex",
+      "n_nodes": 1000,
+      "n_edges": 3000,
+      "radii": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "d_eff_curve": [
+        1.837,
+        2.28,
+        2.491,
+        2.552,
+        2.444
+      ],
+      "ball_volumes": [
+        1.0,
+        7.0,
+        25.0,
+        63.0,
+        129.0,
+        228.0,
+        356.0
+      ],
+      "estimated_dimension": 2.441
+    },
+    {
+      "name": "H4: Hyperbolic Branching Tree",
+      "n_nodes": 382,
+      "n_edges": 381,
+      "radii": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "d_eff_curve": [
+        1.322,
+        1.945,
+        2.564,
+        3.203,
+        3.86
+      ],
+      "ball_volumes": [
+        1.0,
+        4.0,
+        10.0,
+        22.0,
+        46.0,
+        94.0,
+        190.0
+      ],
+      "estimated_dimension": 2.57
+    }
+  ],
+  "pillar_5b_causal_invariance": [
+    {
+      "name": "H2: Wolfram 2D Spatial Sheet",
+      "n_nodes": 545,
+      "n_schedules": 8,
+      "max_schedule_divergence": 5.3e-05,
+      "mean_schedule_divergence": 1.1e-05,
+      "empirical_contraction_rho": 0.9905
+    },
+    {
+      "name": "H3: 3D Volumetric Complex",
+      "n_nodes": 1000,
+      "n_schedules": 8,
+      "max_schedule_divergence": 2e-06,
+      "mean_schedule_divergence": 0.0,
+      "empirical_contraction_rho": 0.99101
+    },
+    {
+      "name": "H4: Hyperbolic Branching Tree",
+      "n_nodes": 382,
+      "n_schedules": 8,
+      "max_schedule_divergence": 0.13926,
+      "mean_schedule_divergence": 0.012379,
+      "empirical_contraction_rho": 0.99745
+    },
+    {
+      "name": "Metric-Free Delaunay (N=256)",
+      "n_nodes": 256,
+      "n_schedules": 8,
+      "max_schedule_divergence": 0.0,
+      "mean_schedule_divergence": 0.0,
+      "empirical_contraction_rho": 0.97776
+    }
+  ],
+  "pillar_5c_continuum_pde": {
+    "convergence_exponent": -0.506,
+    "scaling": [
+      {
+        "n_nodes": 64,
+        "n_edges": 161,
+        "l2_pde_error": 0.05384,
+        "linf_pde_error": 0.17317,
+        "pde_correlation": 0.98873
+      },
+      {
+        "n_nodes": 144,
+        "n_edges": 385,
+        "l2_pde_error": 0.03701,
+        "linf_pde_error": 0.15392,
+        "pde_correlation": 0.99552
+      },
+      {
+        "n_nodes": 256,
+        "n_edges": 705,
+        "l2_pde_error": 0.03055,
+        "linf_pde_error": 0.11806,
+        "pde_correlation": 0.996552
+      },
+      {
+        "n_nodes": 576,
+        "n_edges": 1633,
+        "l2_pde_error": 0.01624,
+        "linf_pde_error": 0.07042,
+        "pde_correlation": 0.998472
+      },
+      {
+        "n_nodes": 1024,
+        "n_edges": 2945,
+        "l2_pde_error": 0.0142,
+        "linf_pde_error": 0.06135,
+        "pde_correlation": 0.999206
+      }
+    ]
+  },
+  "pillar_5c_metric_free_healing": {
+    "n_nodes": 320,
+    "wipe_fraction": 0.75,
+    "grown_acc": 0.9906,
+    "damaged_acc": 0.6375,
+    "healed_acc": 0.9906
+  }
+}

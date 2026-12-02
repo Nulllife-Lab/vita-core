@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Healing Circuits — VITA</title>
+  <link rel="stylesheet" href="../assets/theme.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header id="vita-topbar"></header>
+
+  <main class="page-wrap">
+    <h1 class="circuit-title">Self-Healing Circuits</h1>
+
+    <div class="circuit-stage">
+      <!-- Left: Living Schematic Plate + Compact Icon Toolbar -->
+      <div class="canvas-col">
+        <div class="canvas-frame" id="canvas-frame" title="Drag across wires or gates to sever live silicon">
+          <canvas id="circuit-canvas" width="520" height="520"></canvas>
+          <div class="split-handle" id="split-handle">
+            <div class="split-handle-knob" id="split-knob" title="Drag X-Ray split">&harr;</div>
+          </div>
+        </div>
+
+        <div class="icon-bar">
+          <!-- Playback & Auto-Slash Showcase -->
+          <div class="icon-group">
+            <button class="icon-btn" id="btn-play-pause" title="Pause / Resume" aria-label="Play or pause">
+              <svg id="icon-pause" viewBox="0 0 24 24"><line x1="9" y1="6" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="18"/></svg>
+              <svg id="icon-play" viewBox="0 0 24 24" style="display:none;"><polygon points="7,5 19,12 7,19" fill="currentColor" stroke="none"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-step-once" title="Step +1" aria-label="Step forward">
+              <svg viewBox="0 0 24 24"><polygon points="6,6 15,12 6,18" fill="currentColor" stroke="none"/><line x1="18" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-auto-showcase" title="Auto-Slash Self-Healing Showcase" aria-label="Run automated slash and heal showcase">
+              <svg viewBox="0 0 24 24"><path d="M12 3l2.2 6.2L20 12l-5.8 2.8L12 21l-2.2-6.2L4 12l5.8-2.8z"/></svg>
+            </button>
+          </div>
+
+          <!-- View Mode Icon Switcher -->
+          <div class="seg-group" id="view-mode-tabs">
+            <button class="icon-btn active" data-view="circuit" title="Circuit Schematic (Live Signals)" aria-label="Circuit view">
+              <svg viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="1.5"/><path d="M3 10h4M3 14h4M17 12h4M12 3v4M12 17v4"/></svg>
+            </button>
+            <button class="icon-btn" data-view="split" title="Split X-Ray (Circuit / Wound ch 7)" aria-label="Split X-Ray view">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+            </button>
+            <button class="icon-btn" data-view="wound" title="Wound Frontier (ch 7)" aria-label="Wound ch 7 view">
+              <svg viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg>
+            </button>
+            <button class="icon-btn" data-view="uv" title="Morphogen GPS (u, v)" aria-label="GPS coordinate view">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5"/></svg>
+            </button>
+          </div>
+
+          <span class="quiet-stat" id="quiet-acc-label" title="Live truth-table accuracy">100%</span>
+        </div>
+      </div>
+
+      <!-- Right: Borderless Minimal Control Rail -->
+      <div class="rail">
+        <!-- Live Zero-Peeking Truth-Table Accuracy Pill + Sparkline -->
+        <div class="rail-block">
+          <div class="accuracy-pill state-exact" id="accuracy-banner" title="Live zero-peeking truth-table verification on active cellular gates">
+            <span class="acc-dot"></span>
+            <span class="acc-text" id="accuracy-status-text">100% &middot; 4/4</span>
+            <span class="acc-pct" id="accuracy-pct-text">100%</span>
+          </div>
+          <canvas id="sparkline-canvas" width="320" height="40" title="Alive (teal) · Accuracy (emerald) · Wound (vermilion)"></canvas>
+        </div>
+
+        <!-- Interactive Input Toggle Pills + Live Output LEDs -->
+        <div class="rail-block">
+          <div class="io-strip" id="io-strip">
+            <div class="io-inputs" id="input-toggles">
+              <button class="io-pill" id="btn-in-0" data-in="0" title="Toggle input A">
+                <span class="io-key" id="in-label-0">A</span>
+                <span class="io-bit mono" id="in-bit-0">1</span>
+              </button>
+              <button class="io-pill" id="btn-in-1" data-in="1" title="Toggle input B">
+                <span class="io-key" id="in-label-1">B</span>
+                <span class="io-bit mono" id="in-bit-1">0</span>
+              </button>
+              <button class="io-pill" id="btn-in-2" data-in="2" title="Toggle input C" style="display:none;">
+                <span class="io-key" id="in-label-2">C</span>
+                <span class="io-bit mono" id="in-bit-2">1</span>
+              </button>
+              <button class="io-pill" id="btn-in-3" data-in="3" title="Toggle input D" style="display:none;">
+                <span class="io-key" id="in-label-3">D</span>
+                <span class="io-bit mono" id="in-bit-3">0</span>
+              </button>
+              <span class="osc-tag mono" id="osc-badge" style="display:none;" title="Autonomous odd-NOT ring feedback loop">3&times;NOT</span>
+            </div>
+
+            <span class="io-arrow" aria-hidden="true">&rarr;</span>
+
+            <div class="io-outputs" id="output-leds">
+              <div class="out-led" id="out-led-0" title="Live cellular OUTPUT_0 readout">
+                <span class="out-dot"></span>
+                <span class="out-key" id="out-label-0">Sum</span>
+                <span class="out-bit mono" id="out-val-0">1</span>
+              </div>
+              <div class="out-led" id="out-led-1" title="Live cellular OUTPUT_1 readout">
+                <span class="out-dot"></span>
+                <span class="out-key" id="out-label-1">Carry</span>
+                <span class="out-bit mono" id="out-val-1">0</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sabotage Icon Row + Brush Slider -->
+        <div class="rail-block">
+          <div class="action-row">
+            <button class="icon-btn danger" id="btn-lazarus" title="Wipe 99.9% — leave 1 single surviving cell" aria-label="99.9% single-cell wipe">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4"/></svg>
+              <span class="mono">1 cell</span>
+            </button>
+            <button class="icon-btn" id="btn-wipe-50" title="50% blast across circuit core" aria-label="50% blast">
+              <span class="mono">50%</span>
+            </button>
+            <button class="icon-btn" id="btn-slash" title="Slash live wires & gates" aria-label="Slash wires">
+              <svg viewBox="0 0 24 24"><line x1="4" y1="20" x2="20" y2="4"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-cosmic-storm" title="Toggle Cosmic-Ray Storm (radiation bit-flips & micro-cuts)" aria-label="Cosmic storm">
+              <svg viewBox="0 0 24 24"><polygon points="13,2 4,14 11,14 10,22 20,10 13,10"/></svg>
+            </button>
+            <button class="icon-btn" id="btn-seed-fresh" title="Grow fresh circuit from 1 single seed cell" aria-label="Grow from 1 seed">
+              <svg viewBox="0 0 24 24"><path d="M12 21V11"/><path d="M12 13c-4 0-6-3-6-7 4 0 6 3 6 7z"/><path d="M12 11c4 0 6-3 6-7-4 0-6 3-6 7z"/></svg>
+            </button>
+          </div>
+
+          <div class="brush-row" title="Silicon slicer brush radius (cells)">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7" stroke-dasharray="3 2"/></svg>
+            <input type="range" id="slider-brush" min="1" max="5" step="0.5" value="1.5" aria-label="Slicer brush size" />
+            <span class="mono" style="font-size:11px; min-width:26px; text-align:right;" id="val-brush">1.5</span>
+          </div>
+        </div>
+
+        <!-- Circuit Selector Pills + Compact 4-Row Custom Truth-Table Synthesizer -->
+        <div class="rail-block">
+          <div class="seg-group preset-bar" id="preset-pills" title="Select self-healing circuit architecture">
+            <button class="pill-btn active" data-preset="half_adder" title="Half-Adder: Sum (XOR), Carry (AND)">Adder</button>
+            <button class="pill-btn" data-preset="mux2" title="2-to-1 MUX: Sel ? B : A">MUX</button>
+            <button class="pill-btn" data-preset="majority3" title="3-Majority Vote">Maj</button>
+            <button class="pill-btn" data-preset="parity4" title="4-Bit Parity XOR Tree">Parity</button>
+            <button class="pill-btn" data-preset="ring_oscillator" title="Clockless 3-NOT Ring Oscillator">Osc</button>
+          </div>
+
+          <div class="tt-grid" id="truth-table-grid" title="Click any row to flip output bit & auto-synthesize custom 2-input circuit">
+            <button class="tt-row" id="tt-row-0" data-tt-idx="0" aria-label="Truth table 00 output">
+              <span class="tt-in mono">00</span>
+              <span class="tt-arr">&rarr;</span>
+              <span class="tt-bit mono" id="tt-bit-0">0</span>
+            </button>
+            <button class="tt-row" id="tt-row-1" data-tt-idx="1" aria-label="Truth table 01 output">
+              <span class="tt-in mono">01</span>
+              <span class="tt-arr">&rarr;</span>
+              <span class="tt-bit mono" id="tt-bit-1">1</span>
+            </button>
+            <button class="tt-row" id="tt-row-2" data-tt-idx="2" aria-label="Truth table 10 output">
+              <span class="tt-in mono">10</span>
+              <span class="tt-arr">&rarr;</span>
+              <span class="tt-bit mono" id="tt-bit-2">1</span>
+            </button>
+            <button class="tt-row" id="tt-row-3" data-tt-idx="3" aria-label="Truth table 11 output">
+              <span class="tt-in mono">11</span>
+              <span class="tt-arr">&rarr;</span>
+              <span class="tt-bit mono" id="tt-bit-3">0</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Collapsible Sliders-Icon Physics Drawer -->
+        <details class="more-controls" open>
+          <summary title="Physics, H10 brake knockout & sparsity">
+            <svg viewBox="0 0 24 24"><line x1="4" y1="6" x2="20" y2="6"/><circle cx="9" cy="6" r="2" fill="#fff"/><line x1="4" y1="12" x2="20" y2="12"/><circle cx="15" cy="12" r="2" fill="#fff"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="11" cy="18" r="2" fill="#fff"/></svg>
+            <span class="mono" id="m-compile-ms">0.4 ms &middot; 2g</span>
+          </summary>
+
+          <div class="more-body">
+            <div class="mini-slider" title="Asynchronous morphogenesis update rate (no global clock)">
+              <span>Fire</span>
+              <input type="range" id="slider-fire-rate" min="0.20" max="1.00" step="0.05" value="0.60" />
+              <strong id="val-fire-rate">0.60</strong>
+            </div>
+
+            <div class="mini-slider" title="Simulation cadence (cellular steps per second)">
+              <span>Speed</span>
+              <input type="range" id="slider-speed" min="1" max="6" step="1" value="2" />
+              <strong id="val-speed">2&times;</strong>
+            </div>
+
+            <div class="toggle-pills">
+              <div class="icon-group">
+                <button class="icon-btn active" id="btn-h10" title="H10 Boundary Brake (click to knock out -> runaway silicon overgrowth)">
+                  <span class="mono">H10</span>
+                </button>
+                <button class="icon-btn active" id="btn-sparse" title="S1/S2 Wound-Gated Sparsity (skip quiescent cells)">
+                  <span class="mono">S1/S2</span>
+                </button>
+              </div>
+              <div class="icon-group">
+                <button class="icon-btn" id="btn-reset-physics" title="Reset physics & restore circuit">
+                  <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </div>
+  </main>
+
+  <script src="../assets/bg_automaton.js"></script>
+  <script src="../assets/demos-registry.js"></script>
+  <script src="./circuit_engine.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

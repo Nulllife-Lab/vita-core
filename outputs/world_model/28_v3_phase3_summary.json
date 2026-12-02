@@ -1,0 +1,34 @@
+{
+  "standalone_cores_before": {
+    "air": 0.00134,
+    "liquid": 0.3361,
+    "magnet": 0.0512
+  },
+  "standalone_cores_after": {
+    "air": 0.00134,
+    "liquid": 0.3361,
+    "magnet": 0.0512
+  },
+  "max_forgetting_drift": 0.0,
+  "forgetting_pct": 0.0,
+  "gates_and_coupling": {
+    "gate_liq_acc_pct": 99.1,
+    "gate_mag_acc_pct": 99.9,
+    "gate_params": 1082,
+    "coupling_params": 1411
+  },
+  "contractive_stability": {
+    "mean_spectral_radius": 0.9547,
+    "max_spectral_radius": 0.9947,
+    "pct_strictly_contractive": 100.0
+  },
+  "multiphase_rollout_40": {
+    "horizon": 22,
+    "flat_linear_mean_err": 10.49,
+    "gated_only_mean_err": 3.08,
+    "vita_recursive_coupled_mean_err": 2.394,
+    "improvement_vs_linear_x": 4.38,
+    "improvement_vs_gated_only_x": 1.29
+  },
+  "total_runtime_s": 7.53
+}

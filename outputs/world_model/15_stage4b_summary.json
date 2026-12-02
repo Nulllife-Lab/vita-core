@@ -1,0 +1,115 @@
+{
+  "primitive_dna_params": {
+    "billiards_clean": 2756,
+    "gravity": 1380,
+    "orbital_clean": 706,
+    "crosswind": 1380
+  },
+  "unseen_hybrids": {
+    "Gravity + Crosswind": {
+      "true_w": {
+        "gravity": 1.0,
+        "orbital_magnet": 0.0,
+        "crosswind": 1.0
+      },
+      "inferred_w": {
+        "gravity": 1.0772551299059865,
+        "orbital_magnet": 0.5435593445735285,
+        "crosswind": 1.112358005157228
+      },
+      "w_mae": 0.12276939803647897,
+      "composed_rollout_err_px": 3.4126431352976296,
+      "best_single_dna_err_px": 6.443441869401269
+    },
+    "Moon 0.6x Grav + Orbit": {
+      "true_w": {
+        "gravity": 0.6,
+        "orbital_magnet": 1.0,
+        "crosswind": 0.0
+      },
+      "inferred_w": {
+        "gravity": 0.034892512648934046,
+        "orbital_magnet": 0.5215356628904534,
+        "crosswind": 0.0
+      },
+      "w_mae": 0.1939405453615338,
+      "composed_rollout_err_px": 4.330367751585112,
+      "best_single_dna_err_px": 4.8671141158375475
+    },
+    "Crosswind + Orbit": {
+      "true_w": {
+        "gravity": 0.0,
+        "orbital_magnet": 1.0,
+        "crosswind": 1.0
+      },
+      "inferred_w": {
+        "gravity": 0.04308810885894153,
+        "orbital_magnet": 0.7417687511923209,
+        "crosswind": 1.0370522781707021
+      },
+      "w_mae": 0.17453026142496214,
+      "composed_rollout_err_px": 3.2404399855683246,
+      "best_single_dna_err_px": 5.514814335273372
+    },
+    "Triple: Grav+Orb+Wind": {
+      "true_w": {
+        "gravity": 0.7,
+        "orbital_magnet": 0.9,
+        "crosswind": 0.8
+      },
+      "inferred_w": {
+        "gravity": 0.11985342056936789,
+        "orbital_magnet": 0.2399512837539313,
+        "crosswind": 0.224958178634349
+      },
+      "w_mae": 0.2898527643430377,
+      "composed_rollout_err_px": 5.0374745077970955,
+      "best_single_dna_err_px": 5.761087701966366
+    }
+  },
+  "unseen_hybrid_curtain": {
+    "composed_err_px": 3.320364021062851,
+    "single_dna_err_px": 4.21671569108963,
+    "naive_err_px": 15.316693439483643
+  },
+  "mid_video_hybrid_shock": {
+    "t14_pre": {
+      "gravity": 0.004201892375296798,
+      "orbital_magnet": 0.0,
+      "crosswind": 0.0
+    },
+    "t23_7f_post": {
+      "gravity": 0.6233914481883043,
+      "orbital_magnet": 0.0,
+      "crosswind": 0.9678177442785553
+    },
+    "t41_final": {
+      "gravity": 0.7568642178106298,
+      "orbital_magnet": 0.0,
+      "crosswind": 1.0980769281941865
+    },
+    "true_post": {
+      "gravity": 0.8,
+      "orbital_magnet": 0.0,
+      "crosswind": 1.0
+    }
+  },
+  "bumper_graft_mpc": {
+    "factual_miss_px": 20.81267890930176,
+    "single_dna_miss_px": 18.554114627838135,
+    "composed_dna_miss_px": 6.232506635785103,
+    "factual_hit_rate": 0.0,
+    "single_dna_hit_rate": 0.1,
+    "composed_dna_hit_rate": 0.4
+  },
+  "curved_launch_mpc": {
+    "naive_miss_px": 18.24181918303172,
+    "single_grav_miss_px": 5.016043516496818,
+    "single_orb_miss_px": 8.83142203092575,
+    "composed_dna_miss_px": 4.517497966686885,
+    "naive_hit_rate": 0.16666666666666666,
+    "single_grav_hit_rate": 0.5833333333333334,
+    "single_orb_hit_rate": 0.16666666666666666,
+    "composed_dna_hit_rate": 0.6666666666666666
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "dna_params": {
+    "billiards": 2756,
+    "gravity_bounce": 2756,
+    "orbital_magnet": 2756
+  },
+  "occlusion_and_auto_id": {
+    "billiards": {
+      "auto_id_acc": 0.875,
+      "visible_pos_err_px": 1.2030190433972257,
+      "occluded_pos_err_px": 6.702909455870442,
+      "naive_occluded_err_px": 16.758303676805298,
+      "active_edge_frac": 0.12916666666666665
+    },
+    "gravity_bounce": {
+      "auto_id_acc": 1.0,
+      "visible_pos_err_px": 1.7090342488045867,
+      "occluded_pos_err_px": 6.775660454080564,
+      "naive_occluded_err_px": 21.781921195518194,
+      "active_edge_frac": 0.25052083333333336
+    },
+    "orbital_magnet": {
+      "auto_id_acc": 0.5,
+      "visible_pos_err_px": 0.09546582613972428,
+      "occluded_pos_err_px": 5.287620819531954,
+      "naive_occluded_err_px": 16.29606316639827,
+      "active_edge_frac": 0.4450520833333333
+    }
+  },
+  "mid_video_shock": {
+    "pre_id": "billiards",
+    "post_id": "gravity_bounce",
+    "shock_frame": 18,
+    "detected_frame": 20
+  },
+  "counterfactuals": {
+    "bumper_graft_err_px": 2.0783997916626022,
+    "bumper_graft_divergence_px": 40.09453582763672,
+    "star_delete_err_px": 5.875895977020264,
+    "star_delete_divergence_px": 15.723945617675781
+  }
+}

@@ -1,0 +1,1028 @@
+{
+  "problem": "Wolfram W2: Computationally Bounded Observer Theory",
+  "gate1_scale_sweep": {
+    "rule_184": [
+      {
+        "rule": 184,
+        "block_size": 1,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.5305,
+        "macro_wound": 0.2508,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 4,
+        "mass_law_corr": 0.9999,
+        "block_std": 0.4807
+      },
+      {
+        "rule": 184,
+        "block_size": 2,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.3188,
+        "macro_wound": 0.1546,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 2,
+        "mass_law_corr": 1.0,
+        "block_std": 0.1969
+      },
+      {
+        "rule": 184,
+        "block_size": 4,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.4534,
+        "macro_wound": 0.1159,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 2,
+        "mass_law_corr": 1.0,
+        "block_std": 0.1535
+      },
+      {
+        "rule": 184,
+        "block_size": 8,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.5958,
+        "macro_wound": 0.087,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 2,
+        "mass_law_corr": 1.0,
+        "block_std": 0.127
+      },
+      {
+        "rule": 184,
+        "block_size": 16,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.8903,
+        "macro_wound": 0.0392,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 3,
+        "mass_law_corr": 1.0,
+        "block_std": 0.1026
+      },
+      {
+        "rule": 184,
+        "block_size": 32,
+        "latent_dim": 4,
+        "horizon": 4,
+        "macro_r2": 0.9545,
+        "macro_wound": 0.0242,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 3,
+        "mass_law_corr": 1.0,
+        "block_std": 0.0742
+      }
+    ],
+    "rule_54": [
+      {
+        "rule": 54,
+        "block_size": 1,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.1157,
+        "macro_wound": 0.4391,
+        "top_persistence": 0.9806,
+        "n_conserved_modes": 2,
+        "mass_law_corr": 0.2169,
+        "block_std": 0.4896
+      },
+      {
+        "rule": 54,
+        "block_size": 2,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.1999,
+        "macro_wound": 0.2653,
+        "top_persistence": 0.9429,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.0705,
+        "block_std": 0.3548
+      },
+      {
+        "rule": 54,
+        "block_size": 4,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.2452,
+        "macro_wound": 0.1855,
+        "top_persistence": 0.9116,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.9572,
+        "block_std": 0.2429
+      },
+      {
+        "rule": 54,
+        "block_size": 8,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.364,
+        "macro_wound": 0.1382,
+        "top_persistence": 0.9124,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.9542,
+        "block_std": 0.192
+      },
+      {
+        "rule": 54,
+        "block_size": 16,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.5601,
+        "macro_wound": 0.0923,
+        "top_persistence": 0.91,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.9629,
+        "block_std": 0.1406
+      },
+      {
+        "rule": 54,
+        "block_size": 32,
+        "latent_dim": 4,
+        "horizon": 4,
+        "macro_r2": 0.6873,
+        "macro_wound": 0.0627,
+        "top_persistence": 0.9086,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.9693,
+        "block_std": 0.0925
+      }
+    ],
+    "rule_110": [
+      {
+        "rule": 110,
+        "block_size": 1,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.023,
+        "macro_wound": 0.4673,
+        "top_persistence": 0.4335,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.1131,
+        "block_std": 0.4942
+      },
+      {
+        "rule": 110,
+        "block_size": 2,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.0499,
+        "macro_wound": 0.298,
+        "top_persistence": 0.45,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.1217,
+        "block_std": 0.3699
+      },
+      {
+        "rule": 110,
+        "block_size": 4,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.0755,
+        "macro_wound": 0.2046,
+        "top_persistence": 0.4189,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.1336,
+        "block_std": 0.2575
+      },
+      {
+        "rule": 110,
+        "block_size": 8,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.0172,
+        "macro_wound": 0.1371,
+        "top_persistence": 0.417,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.0838,
+        "block_std": 0.1637
+      },
+      {
+        "rule": 110,
+        "block_size": 16,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": -0.0088,
+        "macro_wound": 0.0834,
+        "top_persistence": 0.1955,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.5558,
+        "block_std": 0.0968
+      },
+      {
+        "rule": 110,
+        "block_size": 32,
+        "latent_dim": 4,
+        "horizon": 4,
+        "macro_r2": -0.0192,
+        "macro_wound": 0.0565,
+        "top_persistence": 0.1649,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.8389,
+        "block_std": 0.0573
+      }
+    ],
+    "rule_232": [
+      {
+        "rule": 232,
+        "block_size": 1,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.1315,
+        "macro_wound": 0.3507,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 5,
+        "mass_law_corr": 0.0821,
+        "block_std": 0.4473
+      },
+      {
+        "rule": 232,
+        "block_size": 2,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.2034,
+        "macro_wound": 0.3048,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 5,
+        "mass_law_corr": 0.0734,
+        "block_std": 0.4085
+      },
+      {
+        "rule": 232,
+        "block_size": 4,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.3675,
+        "macro_wound": 0.2444,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 5,
+        "mass_law_corr": 0.0335,
+        "block_std": 0.3584
+      },
+      {
+        "rule": 232,
+        "block_size": 8,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.6378,
+        "macro_wound": 0.1431,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 5,
+        "mass_law_corr": 0.0282,
+        "block_std": 0.2671
+      },
+      {
+        "rule": 232,
+        "block_size": 16,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 1.0,
+        "macro_wound": 0.0003,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 5,
+        "mass_law_corr": 0.0103,
+        "block_std": 0.2066
+      },
+      {
+        "rule": 232,
+        "block_size": 32,
+        "latent_dim": 4,
+        "horizon": 4,
+        "macro_r2": 1.0,
+        "macro_wound": 0.0002,
+        "top_persistence": 1.0,
+        "n_conserved_modes": 4,
+        "mass_law_corr": 0.0131,
+        "block_std": 0.1742
+      }
+    ],
+    "rule_30": [
+      {
+        "rule": 30,
+        "block_size": 1,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": -0.0029,
+        "macro_wound": 0.5,
+        "top_persistence": 0.1057,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.106,
+        "block_std": 0.4981
+      },
+      {
+        "rule": 30,
+        "block_size": 2,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": -0.0017,
+        "macro_wound": 0.2559,
+        "top_persistence": 0.1612,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.0055,
+        "block_std": 0.35
+      },
+      {
+        "rule": 30,
+        "block_size": 4,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": -0.0006,
+        "macro_wound": 0.1903,
+        "top_persistence": 0.2499,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.1102,
+        "block_std": 0.2431
+      },
+      {
+        "rule": 30,
+        "block_size": 8,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.0024,
+        "macro_wound": 0.138,
+        "top_persistence": 0.2715,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.1037,
+        "block_std": 0.1676
+      },
+      {
+        "rule": 30,
+        "block_size": 16,
+        "latent_dim": 8,
+        "horizon": 4,
+        "macro_r2": 0.009,
+        "macro_wound": 0.0995,
+        "top_persistence": 0.297,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.297,
+        "block_std": 0.1127
+      },
+      {
+        "rule": 30,
+        "block_size": 32,
+        "latent_dim": 4,
+        "horizon": 4,
+        "macro_r2": 0.0196,
+        "macro_wound": 0.0705,
+        "top_persistence": 0.2415,
+        "n_conserved_modes": 0,
+        "mass_law_corr": 0.5521,
+        "block_std": 0.0711
+      }
+    ]
+  },
+  "gate2_multi_observer_invariance": {
+    "rule_184": {
+      "rule": 184,
+      "observer_names": [
+        "B1",
+        "B2",
+        "B4",
+        "B8",
+        "B16",
+        "B32"
+      ],
+      "persistences": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mass_corrs": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "agreement_matrix": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "mean_cross_observer_agreement": 1.0,
+      "mean_persistence": 1.0,
+      "invariance_index": 1.0,
+      "regime_classification": "OBSERVER-INVARIANT LAW"
+    },
+    "rule_54": {
+      "rule": 54,
+      "observer_names": [
+        "B1",
+        "B2",
+        "B4",
+        "B8",
+        "B16",
+        "B32"
+      ],
+      "persistences": [
+        0.9882,
+        0.9377,
+        0.8762,
+        0.8781,
+        0.8758,
+        0.8736
+      ],
+      "mass_corrs": [
+        0.1765,
+        0.0038,
+        0.9717,
+        0.9706,
+        0.9791,
+        0.9851
+      ],
+      "agreement_matrix": [
+        [
+          1.0,
+          0.018400000408291817,
+          0.12710000574588776,
+          0.11829999834299088,
+          0.12630000710487366,
+          0.13979999721050262
+        ],
+        [
+          0.018400000408291817,
+          1.0,
+          0.008200000040233135,
+          0.008700000122189522,
+          0.0071000000461936,
+          0.006399999838322401
+        ],
+        [
+          0.12710000574588776,
+          0.008200000040233135,
+          1.0,
+          0.9987000226974487,
+          0.9973999857902527,
+          0.9926999807357788
+        ],
+        [
+          0.11829999834299088,
+          0.008700000122189522,
+          0.9987000226974487,
+          1.0,
+          0.9976000189781189,
+          0.9923999905586243
+        ],
+        [
+          0.12630000710487366,
+          0.0071000000461936,
+          0.9973999857902527,
+          0.9976000189781189,
+          1.0,
+          0.996999979019165
+        ],
+        [
+          0.13979999721050262,
+          0.006399999838322401,
+          0.9926999807357788,
+          0.9923999905586243,
+          0.996999979019165,
+          1.0
+        ]
+      ],
+      "mean_cross_observer_agreement": 0.4357,
+      "mean_persistence": 0.9049,
+      "invariance_index": 0.3943,
+      "regime_classification": "SCALE-THRESHOLD EFFECTIVE LAW"
+    },
+    "rule_232": {
+      "rule": 232,
+      "observer_names": [
+        "B1",
+        "B2",
+        "B4",
+        "B8",
+        "B16",
+        "B32"
+      ],
+      "persistences": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mass_corrs": [
+        0.0738,
+        0.0009,
+        0.0044,
+        0.0118,
+        0.0247,
+        0.0291
+      ],
+      "agreement_matrix": [
+        [
+          1.0,
+          0.1143999993801117,
+          0.23280000686645508,
+          0.08869999647140503,
+          0.3961000144481659,
+          0.11819999665021896
+        ],
+        [
+          0.1143999993801117,
+          1.0,
+          0.24250000715255737,
+          0.7328000068664551,
+          0.17190000414848328,
+          0.2070000022649765
+        ],
+        [
+          0.23280000686645508,
+          0.24250000715255737,
+          1.0,
+          0.4036000072956085,
+          0.19869999587535858,
+          0.2696000039577484
+        ],
+        [
+          0.08869999647140503,
+          0.7328000068664551,
+          0.4036000072956085,
+          1.0,
+          0.0697999969124794,
+          0.37290000915527344
+        ],
+        [
+          0.3961000144481659,
+          0.17190000414848328,
+          0.19869999587535858,
+          0.0697999969124794,
+          1.0,
+          0.4616999924182892
+        ],
+        [
+          0.11819999665021896,
+          0.2070000022649765,
+          0.2696000039577484,
+          0.37290000915527344,
+          0.4616999924182892,
+          1.0
+        ]
+      ],
+      "mean_cross_observer_agreement": 0.272,
+      "mean_persistence": 1.0,
+      "invariance_index": 0.272,
+      "regime_classification": "OBSERVER-DEPENDENT LOCAL MEMORY"
+    },
+    "rule_110": {
+      "rule": 110,
+      "observer_names": [
+        "B1",
+        "B2",
+        "B4",
+        "B8",
+        "B16",
+        "B32"
+      ],
+      "persistences": [
+        0.048,
+        0.4239,
+        0.3843,
+        0.3596,
+        0.1537,
+        0.1981
+      ],
+      "mass_corrs": [
+        0.0118,
+        0.0509,
+        0.0061,
+        0.0461,
+        0.0123,
+        0.4842
+      ],
+      "agreement_matrix": [
+        [
+          1.0,
+          0.5540000200271606,
+          0.427700012922287,
+          0.14990000426769257,
+          0.12300000339746475,
+          0.025800000876188278
+        ],
+        [
+          0.5540000200271606,
+          1.0,
+          0.6043000221252441,
+          0.4341999888420105,
+          0.04749999940395355,
+          0.18400000035762787
+        ],
+        [
+          0.427700012922287,
+          0.6043000221252441,
+          1.0,
+          0.15700000524520874,
+          0.01640000008046627,
+          0.14830000698566437
+        ],
+        [
+          0.14990000426769257,
+          0.4341999888420105,
+          0.15700000524520874,
+          1.0,
+          0.2702000141143799,
+          0.24199999868869781
+        ],
+        [
+          0.12300000339746475,
+          0.04749999940395355,
+          0.01640000008046627,
+          0.2702000141143799,
+          1.0,
+          0.6255000233650208
+        ],
+        [
+          0.025800000876188278,
+          0.18400000035762787,
+          0.14830000698566437,
+          0.24199999868869781,
+          0.6255000233650208,
+          1.0
+        ]
+      ],
+      "mean_cross_observer_agreement": 0.2673,
+      "mean_persistence": 0.2612,
+      "invariance_index": 0.0698,
+      "regime_classification": "NO CONSERVED DYNAMICAL LAW (CHAOS)"
+    },
+    "rule_30": {
+      "rule": 30,
+      "observer_names": [
+        "B1",
+        "B2",
+        "B4",
+        "B8",
+        "B16",
+        "B32"
+      ],
+      "persistences": [
+        0.0866,
+        0.0965,
+        0.1676,
+        0.2321,
+        0.2381,
+        0.1957
+      ],
+      "mass_corrs": [
+        0.0282,
+        0.1276,
+        0.0901,
+        0.4064,
+        0.5679,
+        0.8793
+      ],
+      "agreement_matrix": [
+        [
+          1.0,
+          0.33719998598098755,
+          0.1363999992609024,
+          0.06369999796152115,
+          0.11069999635219574,
+          0.019300000742077827
+        ],
+        [
+          0.33719998598098755,
+          1.0,
+          0.36649999022483826,
+          0.20319999754428864,
+          0.28459998965263367,
+          0.14890000224113464
+        ],
+        [
+          0.1363999992609024,
+          0.36649999022483826,
+          1.0,
+          0.732699990272522,
+          0.48330000042915344,
+          0.19449999928474426
+        ],
+        [
+          0.06369999796152115,
+          0.20319999754428864,
+          0.732699990272522,
+          1.0,
+          0.8165000081062317,
+          0.5942000150680542
+        ],
+        [
+          0.11069999635219574,
+          0.28459998965263367,
+          0.48330000042915344,
+          0.8165000081062317,
+          1.0,
+          0.6929000020027161
+        ],
+        [
+          0.019300000742077827,
+          0.14890000224113464,
+          0.19449999928474426,
+          0.5942000150680542,
+          0.6929000020027161,
+          1.0
+        ]
+      ],
+      "mean_cross_observer_agreement": 0.3456,
+      "mean_persistence": 0.1694,
+      "invariance_index": 0.0586,
+      "regime_classification": "NO CONSERVED DYNAMICAL LAW (CHAOS)"
+    }
+  },
+  "gate3_particle_emergence": {
+    "rule_54": {
+      "optimal_window_L": 4,
+      "best_coherence": 0.4267,
+      "sweep": [
+        {
+          "window_L": 1,
+          "n_vacuum_tiles": 1,
+          "vacuum_fraction": 0.533,
+          "particle_density": 0.467,
+          "track_persistence": 0.6819,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 2,
+          "n_vacuum_tiles": 1,
+          "vacuum_fraction": 0.3166,
+          "particle_density": 0.6834,
+          "track_persistence": 0.9259,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 3,
+          "n_vacuum_tiles": 2,
+          "vacuum_fraction": 0.3301,
+          "particle_density": 0.6699,
+          "track_persistence": 0.9539,
+          "excess_persistence": 0.3478,
+          "particle_coherence": 0.1148
+        },
+        {
+          "window_L": 4,
+          "n_vacuum_tiles": 4,
+          "vacuum_fraction": 0.4267,
+          "particle_density": 0.5733,
+          "track_persistence": 1.0,
+          "excess_persistence": 1.0,
+          "particle_coherence": 0.4267
+        },
+        {
+          "window_L": 6,
+          "n_vacuum_tiles": 12,
+          "vacuum_fraction": 0.5726,
+          "particle_density": 0.4274,
+          "track_persistence": 0.9065,
+          "excess_persistence": 0.7251,
+          "particle_coherence": 0.4152
+        },
+        {
+          "window_L": 8,
+          "n_vacuum_tiles": 16,
+          "vacuum_fraction": 0.4049,
+          "particle_density": 0.5951,
+          "track_persistence": 0.9628,
+          "excess_persistence": 0.7103,
+          "particle_coherence": 0.2876
+        },
+        {
+          "window_L": 10,
+          "n_vacuum_tiles": 20,
+          "vacuum_fraction": 0.2983,
+          "particle_density": 0.7017,
+          "track_persistence": 0.9669,
+          "excess_persistence": 0.3689,
+          "particle_coherence": 0.1101
+        }
+      ]
+    },
+    "rule_110": {
+      "optimal_window_L": 8,
+      "best_coherence": 0.3425,
+      "sweep": [
+        {
+          "window_L": 1,
+          "n_vacuum_tiles": 1,
+          "vacuum_fraction": 0.5606,
+          "particle_density": 0.4394,
+          "track_persistence": 0.4055,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 2,
+          "n_vacuum_tiles": 1,
+          "vacuum_fraction": 0.3537,
+          "particle_density": 0.6463,
+          "track_persistence": 0.685,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 3,
+          "n_vacuum_tiles": 2,
+          "vacuum_fraction": 0.3537,
+          "particle_density": 0.6463,
+          "track_persistence": 0.685,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 4,
+          "n_vacuum_tiles": 4,
+          "vacuum_fraction": 0.3705,
+          "particle_density": 0.6295,
+          "track_persistence": 0.557,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 6,
+          "n_vacuum_tiles": 12,
+          "vacuum_fraction": 0.5102,
+          "particle_density": 0.4898,
+          "track_persistence": 0.7934,
+          "excess_persistence": 0.1666,
+          "particle_coherence": 0.085
+        },
+        {
+          "window_L": 8,
+          "n_vacuum_tiles": 16,
+          "vacuum_fraction": 0.4442,
+          "particle_density": 0.5558,
+          "track_persistence": 0.9616,
+          "excess_persistence": 0.771,
+          "particle_coherence": 0.3425
+        },
+        {
+          "window_L": 10,
+          "n_vacuum_tiles": 20,
+          "vacuum_fraction": 0.3699,
+          "particle_density": 0.6301,
+          "track_persistence": 0.9751,
+          "excess_persistence": 0.7479,
+          "particle_coherence": 0.2767
+        }
+      ]
+    },
+    "rule_30": {
+      "optimal_window_L": 1,
+      "best_coherence": 0.1041,
+      "sweep": [
+        {
+          "window_L": 1,
+          "n_vacuum_tiles": 1,
+          "vacuum_fraction": 0.5039,
+          "particle_density": 0.4961,
+          "track_persistence": 0.8099,
+          "excess_persistence": 0.2065,
+          "particle_coherence": 0.1041
+        },
+        {
+          "window_L": 2,
+          "n_vacuum_tiles": 1,
+          "vacuum_fraction": 0.258,
+          "particle_density": 0.742,
+          "track_persistence": 0.933,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 3,
+          "n_vacuum_tiles": 2,
+          "vacuum_fraction": 0.258,
+          "particle_density": 0.742,
+          "track_persistence": 0.9545,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 4,
+          "n_vacuum_tiles": 4,
+          "vacuum_fraction": 0.2601,
+          "particle_density": 0.7399,
+          "track_persistence": 0.9754,
+          "excess_persistence": 0.2952,
+          "particle_coherence": 0.0768
+        },
+        {
+          "window_L": 6,
+          "n_vacuum_tiles": 12,
+          "vacuum_fraction": 0.2112,
+          "particle_density": 0.7888,
+          "track_persistence": 0.9667,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 8,
+          "n_vacuum_tiles": 16,
+          "vacuum_fraction": 0.0838,
+          "particle_density": 0.9162,
+          "track_persistence": 0.9913,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        },
+        {
+          "window_L": 10,
+          "n_vacuum_tiles": 20,
+          "vacuum_fraction": 0.0363,
+          "particle_density": 0.9637,
+          "track_persistence": 0.9986,
+          "excess_persistence": 0.0,
+          "particle_coherence": 0.0
+        }
+      ]
+    }
+  },
+  "gate4_coarse_entropy_second_law": {
+    "rule_30": {
+      "initial_entropy_bits": 0.825,
+      "final_entropy_bits": 3.695,
+      "delta_entropy_bits": 2.87,
+      "max_possible_bits": 4.0,
+      "thermalization_ratio": 0.9238
+    },
+    "rule_110": {
+      "initial_entropy_bits": 0.825,
+      "final_entropy_bits": 3.341,
+      "delta_entropy_bits": 2.516,
+      "max_possible_bits": 4.0,
+      "thermalization_ratio": 0.8352
+    },
+    "rule_54": {
+      "initial_entropy_bits": 0.825,
+      "final_entropy_bits": 1.938,
+      "delta_entropy_bits": 1.113,
+      "max_possible_bits": 4.0,
+      "thermalization_ratio": 0.4846
+    },
+    "rule_184": {
+      "initial_entropy_bits": 0.825,
+      "final_entropy_bits": 0.741,
+      "delta_entropy_bits": -0.084,
+      "max_possible_bits": 4.0,
+      "thermalization_ratio": 0.1852
+    },
+    "rule_232": {
+      "initial_entropy_bits": 0.825,
+      "final_entropy_bits": 0.825,
+      "delta_entropy_bits": 0.0,
+      "max_possible_bits": 4.0,
+      "thermalization_ratio": 0.2063
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "stage6a_baseline": {
+    "overall_acc": 0.43333333333333335,
+    "by_cat": {
+      "Metaphor/Physics": 0.3333333333333333,
+      "Colloquial/Code": 0.625,
+      "Trap": 0.4
+    },
+    "hallucinations": 5,
+    "hallucination_rate": 0.5
+  },
+  "stage6b_scaling_curve": {
+    "48": {
+      "overall_acc": 0.6,
+      "by_cat": {
+        "Metaphor/Physics": 0.5,
+        "Colloquial/Code": 0.75,
+        "Trap": 0.6
+      },
+      "hallucinations": 2,
+      "hallucination_rate": 0.2,
+      "train_time_s": 3.1594214000506327,
+      "n_params": 159708
+    },
+    "150": {
+      "overall_acc": 0.9,
+      "by_cat": {
+        "Metaphor/Physics": 0.9166666666666666,
+        "Colloquial/Code": 1.0,
+        "Trap": 0.8
+      },
+      "hallucinations": 2,
+      "hallucination_rate": 0.2,
+      "train_time_s": 0.37353039998561144,
+      "n_params": 159708
+    },
+    "500": {
+      "overall_acc": 0.9666666666666667,
+      "by_cat": {
+        "Metaphor/Physics": 0.9166666666666666,
+        "Colloquial/Code": 1.0,
+        "Trap": 1.0
+      },
+      "hallucinations": 0,
+      "hallucination_rate": 0.0,
+      "train_time_s": 1.3282552000600845,
+      "n_params": 159708
+    },
+    "2000": {
+      "overall_acc": 0.9666666666666667,
+      "by_cat": {
+        "Metaphor/Physics": 0.9166666666666666,
+        "Colloquial/Code": 1.0,
+        "Trap": 1.0
+      },
+      "hallucinations": 0,
+      "hallucination_rate": 0.0,
+      "train_time_s": 4.479007999994792,
+      "n_params": 159708
+    }
+  },
+  "continual_alias_and_coref_acc": 1.0,
+  "continual_alias_turns": [
+    {
+      "turn": 1,
+      "utterance": "Send flutter-bot to sector-alpha",
+      "status": "REJECTED_UNGROUNDED",
+      "expected": "REJECTED_UNGROUNDED",
+      "ok": true,
+      "reply": "Grounding wound (hallucination blocked): `sector` not in live `vita` AST."
+    },
+    {
+      "turn": 2,
+      "utterance": "Remember that flutter-bot means butterfly and sector-alpha means top-left",
+      "status": "BELIEF_UPDATED",
+      "expected": "BELIEF_UPDATED",
+      "ok": true,
+      "reply": "Compiled Continual Linguistic Alias DNA: {'flutter-bot': 'butterfly', 'sector-alpha': 'top-left'}."
+    },
+    {
+      "turn": 3,
+      "utterance": "Send flutter-bot to sector-alpha avoiding that twisted snack",
+      "status": "EXECUTED",
+      "expected": "EXECUTED",
+      "ok": true,
+      "reply": "Launched `butterfly` -> top-left (real miss=1.29px)."
+    },
+    {
+      "turn": 4,
+      "utterance": "Actually move the target to the southeast corner instead",
+      "status": "BELIEF_UPDATED",
+      "expected": "BELIEF_UPDATED",
+      "ok": true,
+      "reply": "Belief updated: {'physics:target_xy': (51.0, 51.0), 'physics:target_label': 'bottom-right'}"
+    },
+    {
+      "turn": 5,
+      "utterance": "Fling it while staying clear of the salty knot",
+      "status": "EXECUTED",
+      "expected": "EXECUTED",
+      "ok": true,
+      "reply": "Launched `butterfly` -> bottom-right (real miss=5.00px)."
+    },
+    {
+      "turn": 6,
+      "utterance": "Define core-struct as BodyState",
+      "status": "BELIEF_UPDATED",
+      "expected": "BELIEF_UPDATED",
+      "ok": true,
+      "reply": "Compiled Continual Linguistic Alias DNA: {'core-struct': 'BodyState'}."
+    },
+    {
+      "turn": 7,
+      "utterance": "What blows up if we rip out core-struct?",
+      "status": "EXECUTED",
+      "expected": "EXECUTED",
+      "ok": true,
+      "reply": "Deleting `src.continuous_world:BodyState` triggers 46 AST wounds (89.9% sparse savings)."
+    },
+    {
+      "turn": 8,
+      "utterance": "Safely introduce a device flag onto that class",
+      "status": "EXECUTED",
+      "expected": "EXECUTED",
+      "ok": true,
+      "reply": "Recommended `4. Default-Shim Facade Graft` for `src.continuous_world:BodyState` (+`device`, 0 wounds)."
+    }
+  ],
+  "turn3_alias_mpc_miss_px": 1.2901345491409302,
+  "turn5_coref_mpc_miss_px": 5.001468181610107
+}

@@ -1,0 +1,113 @@
+{
+  "workspace_mount_ms": 898.89,
+  "workspace_stats": {
+    "n_cartridges": 5,
+    "cartridges": {
+      "personal_memory": {
+        "domain": "personal",
+        "nodes": 0,
+        "edges": 0
+      },
+      "codebase_ast": {
+        "domain": "software_engineering",
+        "nodes": 761,
+        "edges": 4929
+      },
+      "workspace_docs": {
+        "domain": "documentation",
+        "nodes": 57,
+        "edges": 51
+      },
+      "science_physics": {
+        "domain": "science_physics",
+        "nodes": 12,
+        "edges": 6
+      },
+      "general_knowledge": {
+        "domain": "multi_domain",
+        "nodes": 22,
+        "edges": 11
+      }
+    },
+    "total_nodes": 852,
+    "total_vocab": 4539,
+    "total_aliases": 0
+  },
+  "multidomain_qa_24": {
+    "passed": 24,
+    "total": 24,
+    "accuracy_pct": 100.0,
+    "mean_latency_ms": 0.971,
+    "by_category": {
+      "code": {
+        "passed": 4,
+        "total": 4
+      },
+      "docs": {
+        "passed": 4,
+        "total": 4
+      },
+      "compute": {
+        "passed": 5,
+        "total": 5
+      },
+      "general": {
+        "passed": 7,
+        "total": 7
+      },
+      "personal": {
+        "passed": 4,
+        "total": 4
+      }
+    }
+  },
+  "adversarial_hallucination_12": {
+    "abstained": 12,
+    "total": 12,
+    "hallucination_rate_pct": 0.0
+  },
+  "continual_forgetting_zero": true,
+  "scale_50k_nodes": [
+    {
+      "N": 1000,
+      "E": 5563,
+      "sparse_ms": 0.792,
+      "full_ms": 0.225,
+      "speedup_x": 0.28,
+      "savings_pct": 85.691,
+      "recall_pct": 100.0
+    },
+    {
+      "N": 5000,
+      "E": 27890,
+      "sparse_ms": 0.595,
+      "full_ms": 0.767,
+      "speedup_x": 1.29,
+      "savings_pct": 97.145,
+      "recall_pct": 100.0
+    },
+    {
+      "N": 20000,
+      "E": 111832,
+      "sparse_ms": 0.752,
+      "full_ms": 3.029,
+      "speedup_x": 4.03,
+      "savings_pct": 99.025,
+      "recall_pct": 100.0
+    },
+    {
+      "N": 50000,
+      "E": 279807,
+      "sparse_ms": 1.184,
+      "full_ms": 10.529,
+      "speedup_x": 8.89,
+      "savings_pct": 99.606,
+      "recall_pct": 100.0
+    }
+  ],
+  "mcp_stdio_verification": {
+    "passed": 5,
+    "total": 5
+  },
+  "total_runtime_s": 10.88
+}

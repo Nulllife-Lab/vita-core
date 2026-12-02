@@ -1,0 +1,174 @@
+{
+  "experiment": "P1.5: Embodied Robotics \u2014 Adaptive-Horizon S1/S2 & Real-Time Gait-Law Discovery",
+  "gate1_microduck": {
+    "nominal_speedup": 1.7,
+    "nominal_r4": {
+      "mode": "Always S2 (R4)",
+      "n_arenas": 6,
+      "goal_success_pct": 50.0,
+      "collision_free_pct": 100.0,
+      "clean_success_pct": 50.0,
+      "mean_final_dist_m": 0.827,
+      "mean_latency_ms": 2.965,
+      "control_hz": 337.3,
+      "s2_wake_pct": 100.0,
+      "s1_savings_pct": 0.0,
+      "post_shock_s2_pct": null
+    },
+    "nominal_p15": {
+      "mode": "Adaptive S1/S2",
+      "n_arenas": 6,
+      "goal_success_pct": 83.3,
+      "collision_free_pct": 100.0,
+      "clean_success_pct": 83.3,
+      "mean_final_dist_m": 0.427,
+      "mean_latency_ms": 1.745,
+      "control_hz": 573.1,
+      "s2_wake_pct": 45.0,
+      "s1_savings_pct": 55.0,
+      "post_shock_s2_pct": null
+    },
+    "shock_r4": {
+      "mode": "Always S2 (R4)",
+      "n_arenas": 6,
+      "goal_success_pct": 50.0,
+      "collision_free_pct": 100.0,
+      "clean_success_pct": 50.0,
+      "mean_final_dist_m": 0.85,
+      "mean_latency_ms": 4.094,
+      "control_hz": 244.3,
+      "s2_wake_pct": 100.0,
+      "s1_savings_pct": 0.0,
+      "post_shock_s2_pct": 100.0
+    },
+    "shock_p15": {
+      "mode": "Adaptive S1/S2",
+      "n_arenas": 6,
+      "goal_success_pct": 50.0,
+      "collision_free_pct": 100.0,
+      "clean_success_pct": 50.0,
+      "mean_final_dist_m": 0.85,
+      "mean_latency_ms": 3.733,
+      "control_hz": 267.9,
+      "s2_wake_pct": 85.5,
+      "s1_savings_pct": 14.5,
+      "post_shock_s2_pct": 96.6
+    }
+  },
+  "gate2_halfcheetah": {
+    "nominal_speedup": 2.61,
+    "nominal_r4": {
+      "mode": "Always S2 (R4)",
+      "mean_return": 129.19,
+      "mean_post_shock_return": 53.95,
+      "mean_latency_ms": 3.273,
+      "control_hz": 305.5,
+      "s2_wake_pct": 100.0,
+      "s1_savings_pct": 0.0,
+      "post_shock_s2_pct": null
+    },
+    "nominal_p15": {
+      "mode": "Adaptive S1/S2",
+      "mean_return": 101.95,
+      "mean_post_shock_return": 48.76,
+      "mean_latency_ms": 1.253,
+      "control_hz": 798.0,
+      "s2_wake_pct": 26.9,
+      "s1_savings_pct": 73.1,
+      "post_shock_s2_pct": null
+    },
+    "shock_r4": {
+      "mode": "Always S2 (R4)",
+      "mean_return": 81.35,
+      "mean_post_shock_return": 19.52,
+      "mean_latency_ms": 4.027,
+      "control_hz": 248.3,
+      "s2_wake_pct": 100.0,
+      "s1_savings_pct": 0.0,
+      "post_shock_s2_pct": 100.0
+    },
+    "shock_p15": {
+      "mode": "Adaptive S1/S2",
+      "mean_return": 49.04,
+      "mean_post_shock_return": -7.26,
+      "mean_latency_ms": 2.217,
+      "control_hz": 451.1,
+      "s2_wake_pct": 58.8,
+      "s1_savings_pct": 41.2,
+      "post_shock_s2_pct": 80.1
+    }
+  },
+  "gate3_gait_law_discovery": {
+    "temporal_scales": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "scale_slow_persistences": [
+      0.991,
+      0.9706,
+      0.9026,
+      0.694
+    ],
+    "cross_scale_law_agreement": 0.9986,
+    "agreement_matrix": [
+      [
+        1.0,
+        0.9995999932289124,
+        0.998199999332428,
+        0.9965999722480774
+      ],
+      [
+        0.9995999932289124,
+        1.0,
+        0.9994000196456909,
+        0.9983000159263611
+      ],
+      [
+        0.998199999332428,
+        0.9994000196456909,
+        1.0,
+        0.9997000098228455
+      ],
+      [
+        0.9965999722480774,
+        0.9983000159263611,
+        0.9997000098228455,
+        1.0
+      ]
+    ],
+    "discovered_law1_weights": {
+      "v_fwd": 0.714,
+      "wz": 0.065,
+      "z_height": 0.032,
+      "v_cmd": -0.693,
+      "yaw_cmd": -0.064
+    },
+    "discovered_law2_weights": {
+      "v_fwd": 0.094,
+      "wz": -0.707,
+      "z_height": 0.161,
+      "v_cmd": -0.025,
+      "yaw_cmd": 0.681
+    },
+    "regime_symmetry_breaking": {
+      "nominal": {
+        "mean_law_violation": 0.0962,
+        "ratio_vs_nominal": 1.0
+      },
+      "slippery_backpack": {
+        "mean_law_violation": 2.2395,
+        "ratio_vs_nominal": 23.28
+      },
+      "left_leg_servo_damage": {
+        "mean_law_violation": 1.0198,
+        "ratio_vs_nominal": 10.6
+      },
+      "steering_flip": {
+        "mean_law_violation": 0.8885,
+        "ratio_vs_nominal": 9.23
+      }
+    }
+  }
+}

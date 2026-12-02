@@ -1,0 +1,19 @@
+[project]
+name = "vita"
+version = "0.1.0"
+description = "VITA: Living World-Model AI, Zero-Forgetting Robotics, Pure Rust + Vulkan Concept-JEPA, and Trillion-Scale Discrete Spacetime Ruliology"
+readme = "README.md"
+authors = [{ name = "Francis Renzaho", email = "frank@nulllife.dev" }]
+license = { text = "AGPL-3.0-only" }
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "matplotlib>=3.9",
+    "pillow>=10.0",
+    "scikit-learn>=1.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/Nulllife-Lab/vita-core"
+Repository = "https://github.com/Nulllife-Lab/vita-core"
